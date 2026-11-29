@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-29 12:31 UTC** - last 14 days - 62 confirmed, 123 reported, 703 claimed
+Last run **2026-11-29 13:38 UTC** - last 14 days - 62 confirmed, 123 reported, 705 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,10 +15,12 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-11-29
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (9)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (11)</summary>
 
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - beast | **Cansure** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/beast)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Foxxcon** | Stolen: personal data (PII), employee/HR data, government IDs, contracts/internal docs (12 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Garcia Law, LLC** | Stolen: government IDs, financial data (669.4 GB) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Ghana Civil Aviation Authority** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **GMG Group** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/rhysida)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Legacy Group Holdings** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Bulgaria** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy)
