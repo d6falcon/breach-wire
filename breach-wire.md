@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-29 20:31 UTC** - last 14 days - 62 confirmed, 124 reported, 709 claimed
+Last run **2026-11-29 22:46 UTC** - last 14 days - 62 confirmed, 124 reported, 709 claimed
 
 | Status | Meaning |
 |---|---|
@@ -26,7 +26,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Ghana Civil Aviation Authority** (GH, Government & Defense) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse), [ransomware.live](https://www.ransomware.live/id/R2hhbmEgQ2l2aWwgQXZpYXRpb24gQXV0aG9yaXR5QEVjbGlwc2U=)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **GMG Group** (GB, Other) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/R01HIEdyb3VwQHJoeXNpZGE=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17759)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **High Rise Financial LLC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Illinois Telephone** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Illinois Telephone** (US, Energy & Utilities) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/SWxsaW5vaXMgVGVsZXBob25lQHFpbGlu)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Legacy Group Holdings** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17754), [ransomware.live](https://www.ransomware.live/id/TGVnYWN5IEdyb3VwIEhvbGRpbmdzQHFpbGlu)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Bulgaria** (Bulgaria) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17757)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - China** (China) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17758)
