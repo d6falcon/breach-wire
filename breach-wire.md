@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-29 04:31 UTC** - last 14 days - 62 confirmed, 122 reported, 694 claimed
+Last run **2026-11-29 08:31 UTC** - last 14 days - 62 confirmed, 123 reported, 694 claimed
 
 | Status | Meaning |
 |---|---|
@@ -70,6 +70,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-27 | **REPORTED** | not disclosed | ? "UK pensions department hit by 'serious' cyber incident, minister says - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxNckw3Wmx5TkduWUdyNE9qUS1vMDJLNjZjbnMzUURXdWt2NjdCdFYxWldNekg3WkJORWl1bkRva3BsSDVLN3FldzlQTmNLNnVnbVZrOWVxQ0NyX2N5SWRFaVpJaDBXeTM3Z2NzZDlxTzJaOENxWWZRYkl0VmpwZnFVYlZyYjdSLXg1OGpVNko1UHhKSEhWcDdhb0ZZaHpLdw?oc=5)
 - 2026-11-27 | **REPORTED** | not disclosed | ? "UK pensions minister says no evidence personal data comprised in cyber incident - Reuters" | Stolen: personal data (PII) | via [Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMUl1NlVnLXhKR2lWWjJUUFMzdjJLYXpfelRGOWFWN0tEdjMxWGxfQjFxN2ZQblFHNE54VTlRY0RIUXZQT096RGY3SHBUQVJIbklxQTRvQkszaG5OT2kzWVVydmpYYUZKcDlvNDVkVHh3UlRueWZ3Qk5zMW9lYUNydHpwdUlwMXlJVUdCY1RsSzg4SHRRODVHS2tITUFXQ3B5ZWxZQ3Jld3g2cGtwWmFZSDAyZkExODV4QlE?oc=5)
 - 2026-11-27 | **REPORTED** | not disclosed | ? "US Air Force cloud platform reportedly hacked in latest federal breach" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
+- 2026-11-27 | **REPORTED** | not disclosed | ? "US strikes a merchant ship trying to breach its blockade of Iranian ports, military says - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTZNR0tfZHB4Qm11eFRLSFJNQjZNejlab0p2TVUzdjBwR1Bsby0xbkZXNVdGbGlBSmJVWGRrVFRhaDVmcW9OTllRcHdYa2VOUjczdkdlQmFGZFZsMm9iUlVKcDZsZkZUYVVFLWFucUlzTnhPYUFpNXlESWd0cDJHbjlMVjlpdVhEX21fSGZLZzlmYks4a21YRUpJSnhDYVFNNlR1MVVld3o?oc=5)
 - 2026-11-27 | **REPORTED** | not disclosed | **Air Force Cloud One** | Stolen: employee/HR data | via [DataBreaches.net](https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/), [Security Affairs](https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html)
 - 2026-11-27 | **REPORTED** | Exploited public-facing app \[T1190\] | **Hex Package Manager** | Stolen: databases/backups | via [SecurityWeek](https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/)
 - 2026-11-27 | **REPORTED** | not disclosed | **New Boston Scientific** | Stolen: health data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
