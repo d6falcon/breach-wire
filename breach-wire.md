@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-28 20:31 UTC** - last 14 days - 62 confirmed, 122 reported, 694 claimed
+Last run **2026-11-29 00:31 UTC** - last 14 days - 62 confirmed, 122 reported, 694 claimed
 
 | Status | Meaning |
 |---|---|
@@ -18,7 +18,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-28 | **CONFIRMED** | not disclosed | ? "Pensions and benefits services still down after 'cyber incident'" | Stolen: not disclosed | via [BBC](https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss)
 - 2026-11-28 | **CONFIRMED** | not disclosed | ? "UK’s biggest-spending government department confirms it was hit by a cyberattack - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5)
 - 2026-11-28 | **CONFIRMED** | Vishing/help-desk social engineering \[T1566.004\] + Phishing \[T1566\] | **Boston Scientific** | Stolen: personal data (PII), health data | via [DataBreaches.net](https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/)
-- 2026-11-28 | **CONFIRMED** | not disclosed | **College Board** | Stolen: financial data, credentials, student records | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
+- 2026-11-28 | **CONFIRMED** | not disclosed | **College Board** | Stolen: financial data, credentials, student records, customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/), [Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "Cyber incident disrupting services for Pacific Blue Cross members" | Stolen: customer data, health data | via [DataBreaches.net](https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "How gamers are using AI and leaked files to clone Grand Theft Auto 6" | Stolen: health data | via [BBC](https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
@@ -30,22 +30,23 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-28 | **REPORTED** | not disclosed | **Hong Kong’s Octopus** | Stolen: customer data, financial data (30K customers) | via [DataBreaches.net](https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/)
 - 2026-11-28 | **REPORTED** | not disclosed | **Hong Kong’s SmartPLAY** | Stolen: personal data (PII) (90K users) | via [DataBreaches.net](https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (15)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (16)</summary>
 
-- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Chaparral Software** (Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/Q2hhcGFycmFsIFNvZnR3YXJlQHJoeXNpZGE=)
-- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Decor-rest Furniture** (CA, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/RGVjb3ItcmVzdCBGdXJuaXR1cmVAcWlsaW4=)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Chaparral Software** (Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/Q2hhcGFycmFsIFNvZnR3YXJlQHJoeXNpZGE=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17746)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Decor-rest Furniture** (CA, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/RGVjb3ItcmVzdCBGdXJuaXR1cmVAcWlsaW4=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17748)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Dirjen Imigrasi Hendarsam Marantoko membantah** (ID, Government & Defense) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/RGlyamVuIEltaWdyYXNpIEhlbmRhcnNhbSBNYXJhbnRva28gbWVtYmFudGFoQEhZRkxPQ0s=)
-- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **GAIA Group Srl** (IT, Other) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/R0FJQSBHcm91cCBTcmxAcGF5bG9hZA==)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **GAIA Group Srl** (IT, Other) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/R0FJQSBHcm91cCBTcmxAcGF5bG9hZA==), [TG RansomFeedNews](https://t.me/RansomFeedNews/17749)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Gibson Hill, P.C. law firm** | Stolen: customer data, health data, government IDs, credentials (1.1 TB) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Konicom, Inc** (USA) | Stolen: databases/backups | via [RansomLook](https://www.ransomlook.io/group/pear), [TG RansomFeedNews](https://t.me/RansomFeedNews/17744), [ransomware.live](https://www.ransomware.live/id/S29uaWNvbSwgSW5jLkBwZWFy)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - netrunner | **Main Place Mall** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/netrunner)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Marietta Dermatology Associates, PA** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/pear), [TG RansomFeedNews](https://t.me/RansomFeedNews/17745), [ransomware.live](https://www.ransomware.live/id/TWFyaWV0dGEgRGVybWF0b2xvZ3kgQXNzb2NpYXRlcywgUEFAcGVhcg==)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **McGlynn & McGlynn** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/pear), [TG RansomFeedNews](https://t.me/RansomFeedNews/17743), [ransomware.live](https://www.ransomware.live/id/TWNHbHlubiAmIE1jR2x5bm5AcGVhcg==)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - netrunner | **Mid Atlantic Gynecologic Oncology and Pelvic Surgery Associates** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/netrunner)
-- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Multotec** (ZA, Manufacturing) | Stolen: financial data, contracts/internal docs (175.9 GB) | via [ransomware.live](https://www.ransomware.live/id/TXVsdG90ZWNAcmh5c2lkYQ==), [RansomLook](https://www.ransomlook.io/group/rhysida)
-- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - puppeteer | **netprevencion.app** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/puppeteer)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Multotec** (ZA, Manufacturing) | Stolen: financial data, contracts/internal docs (175.9 GB) | via [ransomware.live](https://www.ransomware.live/id/TXVsdG90ZWNAcmh5c2lkYQ==), [RansomLook](https://www.ransomlook.io/group/rhysida), [TG RansomFeedNews](https://t.me/RansomFeedNews/17751)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - puppeteer | **netprevencion.app** (AR, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/puppeteer), [ransomware.live](https://www.ransomware.live/id/bmV0cHJldmVuY2lvbi5hcHBAUHVwcGV0ZWVy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17747)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - netrunner | **Precon Marine Inc** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/netrunner)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **Samlut & Company, P.A** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/17740)
-- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Servicios Integrales de Salud SiSalud** (MX, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/U2VydmljaW9zIEludGVncmFsZXMgZGUgU2FsdWQgU2lTYWx1ZEByaHlzaWRh)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Servicios Integrales de Salud SiSalud** (MX, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/U2VydmljaW9zIEludGVncmFsZXMgZGUgU2FsdWQgU2lTYWx1ZEByaHlzaWRh), [TG RansomFeedNews](https://t.me/RansomFeedNews/17750)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Thomas More University of Applied Sciences** (BE, Education) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/VGhvbWFzIE1vcmUgVW5pdmVyc2l0eSBvZiBBcHBsaWVkIFNjaWVuY2VzQHFpbGlu), [TG RansomFeedNews](https://t.me/RansomFeedNews/17739)
 
 </details>
@@ -250,7 +251,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Real Time Data Services** (India) | Stolen: customer data (600 people) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/17655)
 - 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Red Sea Marine Services** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Reliable Parts** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17680)
-- 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Restaurant Brands International, Inc** (CA, Hospitality) | Stolen: customer data, personal data (PII), employee/HR data, financial data (PII), employee/HR data, financial data (234 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/UmVzdGF1cmFudCBCcmFuZHMgSW50ZXJuYXRpb25hbCwgSW5jLkBJbmNlcHRpb24=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17690)
+- 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Restaurant Brands International, Inc** (CA, Hospitality) | Stolen: customer data, personal data, personal data (PII), employee/HR data, financial data (PII), employee/HR data, financial data (PII), employee/HR data, financial data (234 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/UmVzdGF1cmFudCBCcmFuZHMgSW50ZXJuYXRpb25hbCwgSW5jLkBJbmNlcHRpb24=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17690)
 - 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Route2Health** (Pakistan) | Stolen: health data (235 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/17657)
 - 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Safety Plus** (Canada) | Stolen: employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/17641)
 - 2026-11-25 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Scanbuy** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
@@ -998,15 +999,6 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **SPI Corp / SPI Energy group (spicorp-invest.com)** (US, Energy & Utilities) | Stolen: customer data, employee/HR data, financial data | via [ransomware.live](https://www.ransomware.live/id/U1BJIENvcnAgLyBTUEkgRW5lcmd5IGdyb3VwIChzcGljb3JwLWludmVzdC5jb20pQFBpeGVsTGVha3M=)
 - 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **TDS Tech (tdstech.com.vn)** (VN, Technology) | Stolen: customer data, personal data (PII), employee/HR data, government IDs | via [ransomware.live](https://www.ransomware.live/id/VERTIFRlY2ggKHRkc3RlY2guY29tLnZuKUBQaXhlbExlYWtz)
 - 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **The Heartland Construction Group** (US, Manufacturing) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/VGhlIEhlYXJ0bGFuZCBDb25zdHJ1Y3Rpb24gR3JvdXBAcWlsaW4=)
-
-</details>
-
-## 2026-11-14
-
-
-<details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
-
-- 2026-11-14 | CLAIMED | Exfiltration + extortion \[T1657\] - Scarlettgroup | **fittleworth.com** (GB, Retail & E-Commerce) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Zml0dGxld29ydGguY29tQFNjYXJsZXR0Z3JvdXA=), [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
 
 </details>
 
