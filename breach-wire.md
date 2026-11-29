@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-29 01:27 UTC** - last 14 days - 62 confirmed, 122 reported, 694 claimed
+Last run **2026-11-29 04:31 UTC** - last 14 days - 62 confirmed, 122 reported, 694 claimed
 
 | Status | Meaning |
 |---|---|
@@ -36,7 +36,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Decor-rest Furniture** (CA, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/RGVjb3ItcmVzdCBGdXJuaXR1cmVAcWlsaW4=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17748)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Dirjen Imigrasi Hendarsam Marantoko membantah** (ID, Government & Defense) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/RGlyamVuIEltaWdyYXNpIEhlbmRhcnNhbSBNYXJhbnRva28gbWVtYmFudGFoQEhZRkxPQ0s=)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **GAIA Group Srl** (IT, Other) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/R0FJQSBHcm91cCBTcmxAcGF5bG9hZA==), [TG RansomFeedNews](https://t.me/RansomFeedNews/17749)
-- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Gibson Hill, P.C. law firm** | Stolen: customer data, health data, government IDs, credentials (1.1 TB) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
+- 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Gibson Hill, P.C. law firm** (US, Professional Services) | Stolen: customer data, health data, government IDs, credentials (1.1 TB) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/R2lic29uIEhpbGwsIFAuQy4gbGF3IGZpcm0gKEhvdXN0b24sIFRleGFzKUByaHlzaWRh)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Konicom, Inc** (USA) | Stolen: databases/backups | via [RansomLook](https://www.ransomlook.io/group/pear), [TG RansomFeedNews](https://t.me/RansomFeedNews/17744), [ransomware.live](https://www.ransomware.live/id/S29uaWNvbSwgSW5jLkBwZWFy)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - netrunner | **Main Place Mall** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/netrunner)
 - 2026-11-28 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Marietta Dermatology Associates, PA** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/pear), [TG RansomFeedNews](https://t.me/RansomFeedNews/17745), [ransomware.live](https://www.ransomware.live/id/TWFyaWV0dGEgRGVybWF0b2xvZ3kgQXNzb2NpYXRlcywgUEFAcGVhcg==)
