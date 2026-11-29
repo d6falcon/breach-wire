@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-29 16:31 UTC** - last 14 days - 62 confirmed, 124 reported, 706 claimed
+Last run **2026-11-29 20:31 UTC** - last 14 days - 62 confirmed, 124 reported, 709 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,20 +16,23 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-11-29 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **New Balance Japan** | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (12)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (15)</summary>
 
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - beast | **Cansure** (Canada) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/beast), [TG RansomFeedNews](https://t.me/RansomFeedNews/17752)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Foxxcon** | Stolen: personal data (PII), employee/HR data, government IDs, contracts/internal docs (12 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Garcia Law, LLC** | Stolen: government IDs, financial data (669.4 GB) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Ghana Civil Aviation Authority** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - Eclipse | **cfm.com.mx** (MX, Energy & Utilities) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Y2ZtLmNvbS5teEBFY2xpcHNl)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Digital Software & Solutions** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Foxxcon** (Technology) | Stolen: personal data (PII), employee/HR data, government IDs, contracts/internal docs (12 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [ransomware.live](https://www.ransomware.live/id/Rm94eGNvbkBXaGl0ZWFybW9y)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Garcia Law, LLC** (US, Professional Services) | Stolen: government IDs, financial data (669.4 GB) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/R2FyY2lhIExhdywgTExDQHJoeXNpZGE=)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Ghana Civil Aviation Authority** (GH, Government & Defense) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse), [ransomware.live](https://www.ransomware.live/id/R2hhbmEgQ2l2aWwgQXZpYXRpb24gQXV0aG9yaXR5QEVjbGlwc2U=)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **GMG Group** (GB, Other) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/R01HIEdyb3VwQHJoeXNpZGE=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17759)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **High Rise Financial LLC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Illinois Telephone** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Legacy Group Holdings** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17754)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Legacy Group Holdings** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17754), [ransomware.live](https://www.ransomware.live/id/TGVnYWN5IEdyb3VwIEhvbGRpbmdzQHFpbGlu)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Bulgaria** (Bulgaria) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17757)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - China** (China) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17758)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Germany** (Germany) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17756)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Italy** (Italy) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17755)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **WRLD Capital Holdings Inc** (Philippines) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17753)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **WRLD Capital Holdings Inc** (Philippines) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17753), [ransomware.live](https://www.ransomware.live/id/V1JMRCBDYXBpdGFsIEhvbGRpbmdzIEluYy5AcWlsaW4=)
 
 </details>
 
