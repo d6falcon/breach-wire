@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-29 22:46 UTC** - last 14 days - 62 confirmed, 124 reported, 709 claimed
+Last run **2026-11-30 00:31 UTC** - last 14 days - 62 confirmed, 123 reported, 683 claimed
 
 | Status | Meaning |
 |---|---|
@@ -12,20 +12,32 @@ Last run **2026-11-29 22:46 UTC** - last 14 days - 62 confirmed, 124 reported, 7
 
 TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: triage hints, not attribution. "What was stolen" lists data categories and volumes only; no leaked values are copied here. `?` = company not parsed from the headline; follow the source.
 
+## 2026-11-30
+
+
+<details><summary>Claimed on leak sites / dark web / Telegram (4)</summary>
+
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Foxconn** | Stolen: personal data (PII), employee/HR data, government IDs, contracts/internal docs (12 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Koba Kensetsu Co., Ltd** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Myler & Szczypka** | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NeedThese** | Stolen: student records | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+
+</details>
+
 ## 2026-11-29
 
 - 2026-11-29 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **New Balance Japan** | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (15)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (16)</summary>
 
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - beast | **Cansure** (Canada) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/beast), [TG RansomFeedNews](https://t.me/RansomFeedNews/17752)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - Eclipse | **cfm.com.mx** (MX, Energy & Utilities) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Y2ZtLmNvbS5teEBFY2xpcHNl)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Digital Software & Solutions** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Digital Software & Solutions** (ES, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/RGlnaXRhbCBTb2Z0d2FyZSAmIFNvbHV0aW9uc0BxaWxpbg==)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Foxxcon** (Technology) | Stolen: personal data (PII), employee/HR data, government IDs, contracts/internal docs (12 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [ransomware.live](https://www.ransomware.live/id/Rm94eGNvbkBXaGl0ZWFybW9y)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Garcia Law, LLC** (US, Professional Services) | Stolen: government IDs, financial data (669.4 GB) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/R2FyY2lhIExhdywgTExDQHJoeXNpZGE=)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Ghana Civil Aviation Authority** (GH, Government & Defense) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse), [ransomware.live](https://www.ransomware.live/id/R2hhbmEgQ2l2aWwgQXZpYXRpb24gQXV0aG9yaXR5QEVjbGlwc2U=)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **GMG Group** (GB, Other) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/R01HIEdyb3VwQHJoeXNpZGE=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17759)
-- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **High Rise Financial LLC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **High Rise Financial LLC** (US, Financial Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/SGlnaCBSaXNlIEZpbmFuY2lhbCBMTENAcWlsaW4=)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Illinois Telephone** (US, Energy & Utilities) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/SWxsaW5vaXMgVGVsZXBob25lQHFpbGlu)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Legacy Group Holdings** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17754), [ransomware.live](https://www.ransomware.live/id/TGVnYWN5IEdyb3VwIEhvbGRpbmdzQHFpbGlu)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Bulgaria** (Bulgaria) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17757)
@@ -33,6 +45,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Germany** (Germany) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17756)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Italy** (Italy) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/17755)
 - 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **WRLD Capital Holdings Inc** (Philippines) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17753), [ransomware.live](https://www.ransomware.live/id/V1JMRCBDYXBpdGFsIEhvbGRpbmdzIEluYy5AcWlsaW4=)
+- 2026-11-29 | CLAIMED | Exfiltration + extortion \[T1657\] - Eclipse | **www.laalaalkuwait.com** (KW, Retail & E-Commerce) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/d3d3LmxhYWxhYWxrdXdhaXQuY29tQEVjbGlwc2U=)
 
 </details>
 
@@ -984,46 +997,6 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-16 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Vrio Corp** | Stolen: customer data, employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-11-16 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Waterman Group** (GB, Professional Services) | Stolen: customer data, personal data (PII), employee/HR data, government IDs (784.22 GB, 70 accounts) | via [ransomware.live](https://www.ransomware.live/id/V2F0ZXJtYW4gR3JvdXBAcmh5c2lkYQ==), [RansomLook](https://www.ransomlook.io/group/rhysida)
 - 2026-11-16 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Wise Advisory Group** (CA, Professional Services) | Stolen: customer data, personal data (PII), government IDs, financial data | via [ransomware.live](https://www.ransomware.live/id/V2lzZSBBZHZpc29yeSBHcm91cEBOMG4=)
-
-</details>
-
-## 2026-11-15
-
-- 2026-11-15 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **Coles** | Stolen: customer data, credentials | via [Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUozZVlTVHJkcG5vekViSUtBcWJQTXZ2UzVCZUVuazg3UFRwNXdlLVoxUmw0bTk3cWY2RUhsaE81VVFhMmtTb0RtTjVXZ09OTkVCbk94cldiZDJrcFBMTF9KNjJ5OVlGRnV0MjFETlZodTRUTUU1OHpRUk9uRkd2R21Gb1RDekJUQ2oyRjk3aUZ0MnZjSkdhdEk2ek05MkxaU3FGQkFXc0VBTnBmYWFYa0RpX0JpazNQd3M1Y3c1Y2lYQzN1dUFHb2EzZE8?oc=5), [The Guardian](https://www.theguardian.com/business/2026/nov/16/coles-cyber-attack-incident-data)
-
-<details><summary>Claimed on leak sites / dark web / Telegram (31)</summary>
-
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Al Enaya General Trading (SERVERTALLY)** (Other) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/QWwgRW5heWEgR2VuZXJhbCBUcmFkaW5nIChTRVJWRVJUQUxMWSlAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **AMD Capital** (Financial Services) | Stolen: customer data, financial data | via [ransomware.live](https://www.ransomware.live/id/QU1EIENhcGl0YWxAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Apex** (US) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/QXBleEBxaWxpbg==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Atlas Evaluation & Inspection Services** (US, Professional Services) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/QXRsYXMgRXZhbHVhdGlvbiAmIEluc3BlY3Rpb24gU2VydmljZXNAcWlsaW4=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **BEAM Society (iBeam platform, www.ibeam.hk)** (HK, Technology) | Stolen: customer data, financial data | via [ransomware.live](https://www.ransomware.live/id/QkVBTSBTb2NpZXR5IChpQmVhbSBwbGF0Zm9ybSwgd3d3LmliZWFtLmhrKUBQaXhlbExlYWtz)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Boston Institute of Finance (CRC designation, ex-InFRE, Colibri Group)** (Financial Services) | Stolen: employee/HR data | via [ransomware.live](https://www.ransomware.live/id/Qm9zdG9uIEluc3RpdHV0ZSBvZiBGaW5hbmNlIChDUkMgZGVzaWduYXRpb24sIGV4LUluRlJFLCBDb2xpYnJpIEdyb3VwKUBQaXhlbExlYWtz)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Clinica Suiza Lab** (CH, Healthcare) | Stolen: personal data (PII), employee/HR data, health data | via [ransomware.live](https://www.ransomware.live/id/Q2xpbmljYSBTdWl6YSBMYWJAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Cole Manufacturing** (US, Manufacturing) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29sZSBNYW51ZmFjdHVyaW5nQHFpbGlu)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Connectwell Industries Pvt Ltd (connectwell.com)** (IN) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29ubmVjdHdlbGwgSW5kdXN0cmllcyBQdnQgTHRkIChjb25uZWN0d2VsbC5jb20pQFBpeGVsTGVha3M=), [RansomLook](https://www.ransomlook.io/group/pixelleaks)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Eagle Fire Extinguisher Company** (US, Manufacturing) | Stolen: customer data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/RWFnbGUgRmlyZSBFeHRpbmd1aXNoZXIgQ29tcGFueUBQaXhlbExlYWtz)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Four Points Financial Solutions Inc** (US, Financial Services) | Stolen: customer data, financial data | via [ransomware.live](https://www.ransomware.live/id/Rm91ciBQb2ludHMgRmluYW5jaWFsIFNvbHV0aW9ucyBJbmMuQFBpeGVsTGVha3M=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Godrej & Boyce Mfg Co Ltd (Vikhroli campus systems, godrej.com)** (IN, Manufacturing) | Stolen: customer data, employee/HR data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/R29kcmVqICYgQm95Y2UgTWZnIENvIEx0ZCAoVmlraHJvbGkgY2FtcHVzIHN5c3RlbXMsIGdvZHJlai5jb20pQFBpeGVsTGVha3M=), [RansomLook](https://www.ransomlook.io/group/pixelleaks)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Hofstetter Business Technologies** (Professional Services) | Stolen: customer data, health data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/SG9mc3RldHRlciBCdXNpbmVzcyBUZWNobm9sb2dpZXNAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Huangshi Medical Laboratory (黄石医养医学检验) / Ezong Medical Group x Getein JV** (CN, Healthcare) | Stolen: customer data, employee/HR data, health data, financial data | via [ransomware.live](https://www.ransomware.live/id/SHVhbmdzaGkgTWVkaWNhbCBMYWJvcmF0b3J5ICjpu4Tnn7PljLvlhbvljLvlrabmo4DpqowpIC8gRXpvbmcgTWVkaWNhbCBHcm91cCB4IEdldGVpbiBKVkBQaXhlbExlYWtz)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **International Utility Specialists Inc** (Energy & Utilities) | Stolen: customer data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/SW50ZXJuYXRpb25hbCBVdGlsaXR5IFNwZWNpYWxpc3RzIEluYy5AUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Jiangsu Hengsheng Information Technology (江苏恒盛信息技术 / hensun.com)** (CN, Technology) | Stolen: personal data (PII), employee/HR data, government IDs, databases/backups (725 employees) | via [ransomware.live](https://www.ransomware.live/id/SmlhbmdzdSBIZW5nc2hlbmcgSW5mb3JtYXRpb24gVGVjaG5vbG9neSAo5rGf6IuP5oGS55ub5L+h5oGv5oqA5pyvIC8gaGVuc3VuLmNvbSlAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Kessler Soils Engineering Products** (US, Manufacturing) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/S2Vzc2xlciBTb2lscyBFbmdpbmVlcmluZyBQcm9kdWN0c0BxaWxpbg==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **King International Investment Ltd (HKEX: 00928, Lianhe Medical subsidiary)** (HK, Healthcare) | Stolen: customer data, health data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/S2luZyBJbnRlcm5hdGlvbmFsIEludmVzdG1lbnQgTHRkIChIS0VYOiAwMDkyOCwgTGlhbmhlIE1lZGljYWwgc3Vic2lkaWFyeSlAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Koehler Financial Group Inc** (US, Financial Services) | Stolen: customer data, employee/HR data, financial data | via [ransomware.live](https://www.ransomware.live/id/S29laGxlciBGaW5hbmNpYWwgR3JvdXAgSW5jQFBpeGVsTGVha3M=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Missouri Welding Institute (missouriweldinginstitute.com)** (US, Education) | Stolen: employee/HR data | via [ransomware.live](https://www.ransomware.live/id/TWlzc291cmkgV2VsZGluZyBJbnN0aXR1dGUgKG1pc3NvdXJpd2VsZGluZ2luc3RpdHV0ZS5jb20pQFBpeGVsTGVha3M=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Oregon Linen** (US, Manufacturing) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/T3JlZ29uIExpbmVuQHFpbGlu)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Orion Communications Inc** (US, Technology) | Stolen: customer data | via [ransomware.live](https://www.ransomware.live/id/T3Jpb24gQ29tbXVuaWNhdGlvbnMgSW5jQFBpeGVsTGVha3M=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **pah.com.my** (MY, Healthcare) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/cGFoLmNvbS5teUBsb2NrYml0NQ==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **PC Express (Multimedia Informatica)** (PH, Technology) | Stolen: customer data, mailboxes, contracts/internal docs, databases/backups | via [ransomware.live](https://www.ransomware.live/id/UEMgRXhwcmVzcyAoTXVsdGltZWRpYSBJbmZvcm1hdGljYSlAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **PlasmaGen Biosciences Pvt Ltd (plasmagen.co.in)** (IN, Healthcare) | Stolen: customer data, employee/HR data, financial data | via [ransomware.live](https://www.ransomware.live/id/UGxhc21hR2VuIEJpb3NjaWVuY2VzIFB2dCBMdGQgKHBsYXNtYWdlbi5jby5pbilAUGl4ZWxMZWFrcw==), [RansomLook](https://www.ransomlook.io/group/pixelleaks)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **Products Group International Inc** (Other) | Stolen: customer data, employee/HR data | via [ransomware.live](https://www.ransomware.live/id/UHJvZHVjdHMgR3JvdXAgSW50ZXJuYXRpb25hbCBJbmNAUGl4ZWxMZWFrcw==)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **PT. Fiber Networks Indonesia (AltosDLP surveillance platform, fiber.net.id)** (ID, Technology) | Stolen: customer data, employee/HR data, financial data | via [ransomware.live](https://www.ransomware.live/id/UFQuIEZpYmVyIE5ldHdvcmtzIEluZG9uZXNpYSAoQWx0b3NETFAgc3VydmVpbGxhbmNlIHBsYXRmb3JtLCBmaWJlci5uZXQuaWQpQFBpeGVsTGVha3M=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **Sarimelati Kencana Tbk PT** (ID, Manufacturing) | Stolen: customer data | via [ransomware.live](https://www.ransomware.live/id/U2FyaW1lbGF0aSBLZW5jYW5hIFRiayBQVEBpbmNyYW5zb20=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **SPI Corp / SPI Energy group (spicorp-invest.com)** (US, Energy & Utilities) | Stolen: customer data, employee/HR data, financial data | via [ransomware.live](https://www.ransomware.live/id/U1BJIENvcnAgLyBTUEkgRW5lcmd5IGdyb3VwIChzcGljb3JwLWludmVzdC5jb20pQFBpeGVsTGVha3M=)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - PixelLeaks | **TDS Tech (tdstech.com.vn)** (VN, Technology) | Stolen: customer data, personal data (PII), employee/HR data, government IDs | via [ransomware.live](https://www.ransomware.live/id/VERTIFRlY2ggKHRkc3RlY2guY29tLnZuKUBQaXhlbExlYWtz)
-- 2026-11-15 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **The Heartland Construction Group** (US, Manufacturing) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/VGhlIEhlYXJ0bGFuZCBDb25zdHJ1Y3Rpb24gR3JvdXBAcWlsaW4=)
 
 </details>
 

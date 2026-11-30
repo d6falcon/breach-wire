@@ -1,120 +1,6 @@
 {
 "observations": [
 {
-"src": "CISA KEV",
-"date": "2026-10-30",
-"title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-"text": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111357",
-"cves": [
-"CVE-2026-111357"
-],
-"nick": "",
-"product": "Ivanti Connect Secure",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-02",
-"ransomware": false
-},
-"extra_link": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935?language=en_US"
-},
-{
-"src": "CISA KEV",
-"date": "2026-10-30",
-"title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-"text": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-118527",
-"cves": [
-"CVE-2026-118527"
-],
-"nick": "",
-"product": "Ivanti Connect Secure",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-13",
-"ransomware": false
-},
-"extra_link": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935?language=en_US"
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-10-30",
-"title": "Signal K resources API path traversal can disclose the JWT signing secret and enable remote code execution",
-"text": "### Summary\n\nPath traversal in the Signal K resources and applicationData APIs lets an\nunauthenticated or low-privileged user read, write and delete files outside\nthe storage root. Reading <config>/security.json discloses the JWT signing\nsecret, enabling admin token forgery and remote code execution. \n\n### Details\n\n## Description\n\nThe v2 REST resources API `GET /signalk/v2/api/resources/:resourceType/:resourceId` passes `resourceId` to `FileStore.getResource()` without validation. `getResource()` builds the file path with `path.join(this.resources[type].path, itemUuid)` followed by `readFile` + `JSON.parse`, so a `%2F`-encoded multi-level traversal (`..%2F..%2F..%2F..%2F`) escapes the resource storage directory and returns any JSON file on the server (source: `src/api/resources/index.ts:55",
-"link": "https://github.com/advisories/GHSA-4xm8-rg9h-jhq2",
-"cves": [
-"CVE-2026-123807"
-],
-"nick": "",
-"product": "npm/signalk-server, npm/@signalk/resources-provider",
-"fix": "upgrade signalk-server to 2.34.0; upgrade @signalk/resources-provider to 1.5.3",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-10-30",
-"title": "pypi-publish action revocation of CA in the chain that Sigstore uses in Trusted Publishing and Digital Attestations for PyPI",
-"text": "### Summary\n\nThe [pypi-publish action][pypi-publish] versions before 1.14.2 used to bundle the `emSign` root CA trust store certificate through the `certifi` distribution. It has since been removed through the bundle and the new version no longer includes them.\n\n[pypi-publish]: https://github.com/marketplace/actions/pypi-publish\n\n### Details\n\nThe `certifi`-provided TLS trust store is typically used by many projects in the Python ecosystem, including Sigstore that [pypi-publish] relies on for Trusted Publishing and Digital Attestations.\n\n### Related\n\nThe external compromise is being tracked at https://emudhra.we-have-a-problem.com Improper Certificate Validation",
-"link": "https://github.com/advisories/GHSA-5xjx-3w67-w9x9",
-"cves": [
-"GHSA-5xjx-3w67-w9x9"
-],
-"nick": "",
-"product": "actions/pypa/gh-action-pypi-publish",
-"fix": "upgrade pypa/gh-action-pypi-publish to 1.14.3",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-10-30",
-"title": "imgproxy has integer overflow in imgproxy ICO loader that causes denial of service and may permit remote code execution",
-"text": "## Summary\n\nThe ICO loader allocates `data_size + BMP_FILE_HEADER_LEN` bytes after reading a 32-bit attacker-controlled `data_size`. For `data_size > UINT32_MAX - BMP_FILE_HEADER_LEN`, the addition wraps before allocation. imgproxy then writes the ICO prefix and reads up to the original declared size starting 14 bytes into the undersized allocation. A network client can turn this heap overflow into remote denial of service or remote code execution.\n\n## Technical details\n\nThe vulnerable path is in [`vips/icoload.c` at commit `f4fedbb`](https://github.com/imgproxy/imgproxy/blob/f4fedbb5c7f6684e7a8e0a9bb7e666773f3c40c0/vips/icoload.c#L154-L164):\n\n```c\nuint32_t data_size = GUINT32_FROM_LE(largest_image_header.data_size);\n\nVipsPel *data = (VipsPel *) VIPS_MALLOC(NULL, data_size + BMP_FILE_HEADE",
-"link": "https://github.com/advisories/GHSA-hff9-5pqw-6w9f",
-"cves": [
-"GHSA-hff9-5pqw-6w9f"
-],
-"nick": "",
-"product": "go/github.com/imgproxy/imgproxy/v3, go/github.com/imgproxy/imgproxy/v2",
-"fix": "upgrade github.com/imgproxy/imgproxy/v3 to 4.0.16; upgrade github.com/imgproxy/imgproxy/v2 to 4.0.16",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "Rapid7",
-"date": "2026-10-30",
-"title": "Rapid7 Analysis: Unauthenticated File Upload to RCE in BeyondTrust Remote Support (CVE-2026-102764)",
-"text": "Overview An origin-validation flaw in BeyondTrust Remote Support lets an unauthenticated attacker write files on the appliance and execute code as the site's operating-system user. The entry point is the public customer connection used to start a support session. No account credentials or user interaction are required. The flaw sits between the internal message router, brain , and an appliance-side customer worker, thin-scc . An attacker can put a reserved local router ID into a message's source address. The router forwards the message, and the worker accepts that address as proof that the request came from a local component. This gives the attacker access to an internal file-transfer service, including its native filesystem provider. We first confirmed the file write then used the primiti",
-"link": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-unauthenticated-file-upload-to-rce-in-beyondtrust-remote-support-cve-2026-102764",
-"cves": [
-"CVE-2026-102764"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "Fortinet PSIRT",
 "date": "2026-11-02",
 "title": "Linux kernel RCE CVE-2026-98432",
@@ -2810,13 +2696,13 @@
 }
 ],
 "cve_cache": {
-"CVE-2026-102764": {
-"product": "BeyondTrust Remote Support",
-"title": "Improper Origin Validation in Internal Messaging Components of BeyondTrust Remote Support"
-},
 "CVE-2026-109618": {
 "product": "PHP",
 "title": "RCE via OOM corruption"
+},
+"CVE-2026-111357": {
+"product": "Ivanti Connect Secure",
+"title": "Ivanti Connect Secure 22.8R2.4 mishandles the manner in which the dsinvoked broker trusts DSCache configuration data, leading to privilege escalation to root, as exploited in the wild in October 2026."
 },
 "CVE-2026-114938": {
 "product": "Oracle Java SE",

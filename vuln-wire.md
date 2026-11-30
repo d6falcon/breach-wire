@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-11-29 22:46 UTC** - 50 exploited or zero-day, 54 critical or high
+Last run **2026-11-30 00:31 UTC** - 50 exploited or zero-day, 51 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -63,9 +63,9 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-04 | **EXPLOITED** (EPSS 18%) | CVE-2026-55040, CVE-2026-63520 | Microsoft SharePoint Enterprise Server 2016, security feature bypass | Exploitation for stealth \[T1211\] | Fix: apply vendor patch; keep compensating controls (MotW, SmartScreen, EDR) enforced | via [Rapid7](https://www.rapid7.com/blog/post/it-racing-the-three-day-clock-cisa-bod-26-04)
 - 2026-11-04 | **EXPLOITED** (KEV, EPSS 0.8%) | CVE-2024-27834 | Apple Multiple Products, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-11-18 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834), [Vendor advisory](https://support.apple.com/en-us/120896)
 - 2026-11-03 | **EXPLOITED** (KEV, EPSS 2%) | CVE-2026-119977 | WordPress Core | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-06 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-119977), [Vendor advisory](https://wordpress.org/news/2026/10/wordpress-7-1-4)
-- 2026-10-30 | **EXPLOITED** (KEV, EPSS 0.8%) | CVE-2026-111357, CVE-2026-118527 | Ivanti Connect Secure, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-11-02 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111357), [Vendor advisory](https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935?language=en_US), [Rapid7](https://www.rapid7.com/blog/post/etr-additional-ivanti-connect-secure-zero-days-exploited-in-the-wild-cve-2026-111357-cve-2026-118527)
+- 2026-11-02 | **EXPLOITED** (EPSS 0.8%) | CVE-2026-111357, CVE-2026-118527 | Ivanti Connect Secure, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [Rapid7](https://www.rapid7.com/blog/post/etr-additional-ivanti-connect-secure-zero-days-exploited-in-the-wild-cve-2026-111357-cve-2026-118527)
 
-## Critical and high, not known exploited (54)
+## Critical and high, not known exploited (51)
 
 <details><summary>Show</summary>
 
@@ -120,8 +120,5 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-03 | CRITICAL (EPSS 1%) | CVE-2026-44266 | npm/@enspirit/elo, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade @enspirit/elo to 1.0.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-7w38-ggh5-v542)
 - 2026-11-03 | CRITICAL (EPSS 0.8%) | CVE-2026-44267 | npm/@enspirit/elo, RCE | Exploitation for client execution \[T1203\] | Fix: upgrade @enspirit/elo to 1.0.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-33r5-xmm8-v6x5)
 - 2026-11-02 | CRITICAL (EPSS 85%) | CVE-2026-98432 | Linux, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Fortinet PSIRT](https://fortiguard.fortinet.com/psirt/FG-IR-26-188)
-- 2026-10-30 | CRITICAL (EPSS 2%) | CVE-2026-123807 | npm/signalk-server, npm/@signalk/resources-provider, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade signalk-server to 2.34.0; upgrade @signalk/resources-provider to 1.5.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-4xm8-rg9h-jhq2)
-- 2026-10-30 | CRITICAL | GHSA-5xjx-3w67-w9x9 | actions/pypa/gh-action-pypi-publish | Exploit public-facing application \[T1190\] | Fix: upgrade pypa/gh-action-pypi-publish to 1.14.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-5xjx-3w67-w9x9)
-- 2026-10-30 | CRITICAL | GHSA-hff9-5pqw-6w9f | go/github.com/imgproxy/imgproxy/v3, go/github.com/imgproxy/imgproxy/v2, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/imgproxy/imgproxy/v3 to 4.0.16; upgrade github.com/imgproxy/imgproxy/v2 to 4.0.16 | via [GitHub Advisory](https://github.com/advisories/GHSA-hff9-5pqw-6w9f)
 
 </details>
