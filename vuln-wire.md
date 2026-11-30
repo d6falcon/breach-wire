@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-11-30 16:31 UTC** - 50 exploited or zero-day, 51 critical or high
+Last run **2026-11-30 20:31 UTC** - 52 exploited or zero-day, 52 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,8 +12,10 @@ Last run **2026-11-30 16:31 UTC** - 50 exploited or zero-day, 51 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (50)
+## Exploited or zero-day (52)
 
+- 2026-11-30 | **EXPLOITED** (KEV, EPSS 2%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
+- 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.5%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
 - 2026-11-27 | **EXPLOITED** (KEV) | CVE-2026-120705 | OSGeo GeoServer, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705), [Vendor advisory](https://geoserver.org/vulnerability/2026/11/23/cve-update.html)
 - 2026-11-27 | **EXPLOITED** (KEV) | CVE-2026-129243 | OSGeo GeoServer, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243), [Vendor advisory](https://geoserver.org/vulnerability/2026/11/23/cve-update.html)
 - 2026-11-25 | **EXPLOITED** (KEV, EPSS 12%) | CVE-2026-133323 | Mitel MiCollab, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-28 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133323), [Vendor advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012)
@@ -65,10 +67,11 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-03 | **EXPLOITED** (KEV, EPSS 2%) | CVE-2026-119977 | WordPress Core | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-06 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-119977), [Vendor advisory](https://wordpress.org/news/2026/10/wordpress-7-1-4)
 - 2026-11-02 | **EXPLOITED** (EPSS 0.8%) | CVE-2026-111357, CVE-2026-118527 | Ivanti Connect Secure, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [Rapid7](https://www.rapid7.com/blog/post/etr-additional-ivanti-connect-secure-zero-days-exploited-in-the-wild-cve-2026-111357-cve-2026-118527)
 
-## Critical and high, not known exploited (51)
+## Critical and high, not known exploited (52)
 
 <details><summary>Show</summary>
 
+- 2026-11-30 | CRITICAL | CVE-2026-137182 | go/github.com/tinyauthapp/tinyauth, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/tinyauthapp/tinyauth to 1.0.1-0.20260825140756-847d8325c70b | via [GitHub Advisory](https://github.com/advisories/GHSA-vx8c-f5hh-c8pf)
 - 2026-11-25 | CRITICAL (EPSS 0.4%) | CVE-2026-64670 | npm/@waline/client, XSS | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-crj3-q72p-ggqm)
 - 2026-11-25 | CRITICAL | CVE-2026-69178 | composer/tastyigniter/tastyigniter, code injection | Exploitation for client execution \[T1203\] | Fix: upgrade tastyigniter/tastyigniter to 4.3.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-743w-g9pf-8p94)
 - 2026-11-25 | CRITICAL | CVE-2026-69179 | composer/tastyigniter/tastyigniter, RCE | Exploitation for client execution \[T1203\] | Fix: upgrade tastyigniter/tastyigniter to 4.3.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-7wwv-x6mc-pxqx)

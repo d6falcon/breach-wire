@@ -2616,7 +2616,7 @@
 "src": "The Hacker News",
 "date": "2026-11-26",
 "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-"text": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
+"text": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
 "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
 "cves": [
 "CVE-2026-136716",
@@ -2711,6 +2711,66 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-11-30",
+"title": "TYPO3 CMS Information Disclosure Vulnerability",
+"text": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
+"cves": [
+"CVE-2026-125160"
+],
+"nick": "",
+"product": "TYPO3 CMS",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-14",
+"ransomware": false
+},
+"extra_link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
+},
+{
+"src": "CISA KEV",
+"date": "2026-11-30",
+"title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+"text": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500",
+"cves": [
+"CVE-2026-61500"
+],
+"nick": "",
+"product": "Rejetto HTTP File Server (HFS)",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-03",
+"ransomware": false
+},
+"extra_link": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-11-30",
+"title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+"text": "**Summary**\n\nTinyauth's Nginx forward-auth endpoint trusts the client-supplied `X-Original-URL` header when determining which application's access controls to enforce. This allows an attacker to bypass authentication by referencing another application's public path or bypass application-specific access restrictions by referencing an application they are authorized to access.\n\n**Who is impacted**\n\nInstances using Tinyauth's `/api/auth/nginx` endpoint with Nginx or Nginx Proxy Manager configurations that do not explicitly overwrite or remove the `X-Original-URL` header. Both unauthenticated users and authenticated users with restricted application access may exploit this vulnerability.\n\n**Temporary mitigation**\n\nAdministrators should configure Nginx to remove the client-supplied `X-Original-",
+"link": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf",
+"cves": [
+"CVE-2026-137182"
+],
+"nick": "",
+"product": "go/github.com/tinyauthapp/tinyauth",
+"fix": "upgrade github.com/tinyauthapp/tinyauth to 1.0.1-0.20260825140756-847d8325c70b",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Rapid7",
 "date": "2026-11-30",
 "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
@@ -2720,6 +2780,22 @@
 "CVE-2026-125958"
 ],
 "nick": "",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-11-30",
+"title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+"text": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+"link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+"cves": [],
+"nick": "Weight2Shell",
 "product": "",
 "fix": "",
 "sev": "",
