@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-30 08:31 UTC** - last 14 days - 64 confirmed, 123 reported, 687 claimed
+Last run **2026-11-30 08:46 UTC** - last 14 days - 64 confirmed, 123 reported, 687 claimed
 
 | Status | Meaning |
 |---|---|
