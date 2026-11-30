@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-30 00:31 UTC** - last 14 days - 62 confirmed, 123 reported, 683 claimed
+Last run **2026-11-30 04:31 UTC** - last 14 days - 63 confirmed, 123 reported, 685 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,19 +14,22 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-11-30
 
+- 2026-11-30 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | ? "AU: Hi-View Resources loses $1.64 million in cyberattack" | Stolen: funds/crypto | via [DataBreaches.net](https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (4)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
 
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Arrows Corporation Co., Ltd** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Foxconn** | Stolen: personal data (PII), employee/HR data, government IDs, contracts/internal docs (12 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Koba Kensetsu Co., Ltd** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Myler & Szczypka** | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NeedThese** | Stolen: student records | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Sakurai Trading Co., Ltd** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
 
 </details>
 
 ## 2026-11-29
 
-- 2026-11-29 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **New Balance Japan** | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
+- 2026-11-29 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **New Balance Japan** | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/), [DataBreaches.net](https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/)
 
 <details><summary>Claimed on leak sites / dark web / Telegram (16)</summary>
 
@@ -55,7 +58,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-28 | **CONFIRMED** | not disclosed | ? "Pensions and benefits services still down after 'cyber incident'" | Stolen: not disclosed | via [BBC](https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss)
 - 2026-11-28 | **CONFIRMED** | not disclosed | ? "UK’s biggest-spending government department confirms it was hit by a cyberattack - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5)
 - 2026-11-28 | **CONFIRMED** | Vishing/help-desk social engineering \[T1566.004\] + Phishing \[T1566\] | **Boston Scientific** | Stolen: personal data (PII), health data | via [DataBreaches.net](https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/)
-- 2026-11-28 | **CONFIRMED** | not disclosed | **College Board** | Stolen: financial data, credentials, student records, customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/), [Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5)
+- 2026-11-28 | **CONFIRMED** | not disclosed | **College Board** | Stolen: financial data, credentials, student records, customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/), [Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5), [DataBreaches.net](https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "Cyber incident disrupting services for Pacific Blue Cross members" | Stolen: customer data, health data | via [DataBreaches.net](https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "How gamers are using AI and leaked files to clone Grand Theft Auto 6" | Stolen: health data | via [BBC](https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
