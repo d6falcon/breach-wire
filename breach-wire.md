@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-11-30 04:31 UTC** - last 14 days - 63 confirmed, 123 reported, 685 claimed
+Last run **2026-11-30 08:31 UTC** - last 14 days - 64 confirmed, 123 reported, 687 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,14 +16,16 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-11-30 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | ? "AU: Hi-View Resources loses $1.64 million in cyberattack" | Stolen: funds/crypto | via [DataBreaches.net](https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (8)</summary>
 
-- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Arrows Corporation Co., Ltd** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Arrows Corporation Co., Ltd** (JP, Manufacturing) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20=)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Foxconn** | Stolen: personal data (PII), employee/HR data, government IDs, contracts/internal docs (12 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor)
-- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Koba Kensetsu Co., Ltd** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Myler & Szczypka** | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NeedThese** | Stolen: student records | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Sakurai Trading Co., Ltd** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Koba Kensetsu Co., Ltd** (JP, Manufacturing) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Myler & Szczypka** (US, Professional Services) | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/TXlsZXIgJiBTemN6eXBrYUBpbmNyYW5zb20=)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NeedThese** (US) | Stolen: student records | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/TmVlZFRoZXNlQGluY3JhbnNvbQ==)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Sakurai Trading Co., Ltd** (JP, Other) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/U2FrdXJhaSBUcmFkaW5nIENvLiwgTHRkLkBpbmNyYW5zb20=)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - nightspire | **Servertize** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/nightspire)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Walmart, Inc** | Stolen: employee/HR data, health data (58 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
 
 </details>
 
@@ -59,6 +61,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-28 | **CONFIRMED** | not disclosed | ? "UK’s biggest-spending government department confirms it was hit by a cyberattack - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5)
 - 2026-11-28 | **CONFIRMED** | Vishing/help-desk social engineering \[T1566.004\] + Phishing \[T1566\] | **Boston Scientific** | Stolen: personal data (PII), health data | via [DataBreaches.net](https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/)
 - 2026-11-28 | **CONFIRMED** | not disclosed | **College Board** | Stolen: financial data, credentials, student records, customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/), [Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd01wS0VHbmZVUGZNcE5YTHN5WTVYUVB0eWpvN0JxZGhwbmN6Yng2eENUMWlnTDdQOUQwZ05nNGd1RXlhUExUeHVIdmxhY1J5c2dDMVZpZE9zVUczXzZGUHVRaTJ4YlpZV1E1eDlCeks2eV9jNTdTaDBlcVlGcmhSSXI2TlUyVDlXVklaU1lsZU1ydVdvU2t3TnhtUGVFRF9CM3lZajhWOVdNbHkwNjBpZTJVMjh0aFFsUkxWY0xzMFNBUQ?oc=5), [DataBreaches.net](https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/)
+- 2026-11-28 | **CONFIRMED** | not disclosed | **UK’s Biggest-Spending Government Department** | Stolen: not disclosed | via [SecurityWeek](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/), [AP](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "Cyber incident disrupting services for Pacific Blue Cross members" | Stolen: customer data, health data | via [DataBreaches.net](https://databreaches.net/2026/11/27/cyber-incident-disrupting-services-for-pacific-blue-cross-members/)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "How gamers are using AI and leaked files to clone Grand Theft Auto 6" | Stolen: health data | via [BBC](https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss)
 - 2026-11-28 | **REPORTED** | not disclosed | ? "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
