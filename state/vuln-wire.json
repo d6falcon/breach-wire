@@ -2913,6 +2913,42 @@
 "extra_link": ""
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-01",
+"title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+"text": "### Summary\n\nAn unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.\n\n### Details\n\nThe `websocket-driver` library supports earlier versions of the WebSocket protocol from before the RFC was standardised, particularly the `draft75` and `draft76` versions. There is a bug in the parsing of messages in these versions that can lead to the server duplicating received messages or crashing when a client sends a specific sequence of bytes over a connection being handled by this parser. No special conditions are required and the input message that triggers this behaviour is very short, so",
+"link": "https://github.com/advisories/GHSA-pf93-24xc-xgxc",
+"cves": [
+"CVE-2026-140016"
+],
+"nick": "",
+"product": "rubygems/websocket-driver",
+"fix": "upgrade websocket-driver to 0.9.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-01",
+"title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+"text": "### Summary\n\nAn unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.\n\n### Details\n\nThe `websocket-driver` library supports earlier versions of the WebSocket protocol from before the RFC was standardised, particularly the `draft75` and `draft76` versions. There is a bug in the parsing of messages in these versions that can lead to the server duplicating received messages or crashing when a client sends a specific sequence of bytes over a connection being handled by this parser. No special conditions are required and the input message that triggers this behaviour is very short, so",
+"link": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
+"cves": [
+"CVE-2026-140004"
+],
+"nick": "",
+"product": "npm/websocket-driver",
+"fix": "upgrade websocket-driver to 0.8.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "SecurityWeek",
 "date": "2026-12-01",
 "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
