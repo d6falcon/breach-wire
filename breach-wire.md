@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-01 02:48 UTC** - last 14 days - 63 confirmed, 131 reported, 636 claimed
+Last run **2026-12-01 04:31 UTC** - last 14 days - 63 confirmed, 131 reported, 638 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,12 +16,13 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-01 | **REPORTED** | not disclosed | ? "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (4)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (5)</summary>
 
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **ampex.com** | Stolen: data (90 GB) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Baya Data Breach** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Costco Wholesale Corporation** | Stolen: customer data, personal data (PII), employee/HR data (38 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **familydaycare.com** | Stolen: customer data, personal data (PII), employee/HR data, health data (71 GB, 136 rows) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - leakeddata | **Hirschler Fleischer** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/leakeddata)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Ningbo Gaofa** | Stolen: customer data, employee/HR data, contracts/internal docs (300 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks)
 
 </details>
 
@@ -42,7 +43,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-30 | **REPORTED** | not disclosed | ? "UK says cyberattack on pensions department was ‘AI-enabled’" | Stolen: not disclosed | via [TechCrunch](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/)
 - 2026-11-30 | **REPORTED** | not disclosed | **PM Burnham** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (43)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (44)</summary>
 
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - black x | **Accenture** | Stolen: employee/HR data, government IDs | via [RansomLook](https://www.ransomlook.io/group/black%20x)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **adorsys** (DE, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/YWRvcnN5c0BxaWxpbg==)
@@ -62,6 +63,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **GIM Living Spaces** (BR, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/R0lNIExpdmluZyBTcGFjZXNAcWlsaW4=)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **grupodapsa.com** (ES, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [ransomware.live](https://www.ransomware.live/id/Z3J1cG9kYXBzYS5jb21AbG9ja2JpdDU=)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - leakeddata | **H... F** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/leakeddata)
+- 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - leakeddata | **Hirschler Fleischer** (DE, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/leakeddata), [ransomware.live](https://www.ransomware.live/id/SGlyc2NobGVyIEZsZWlzY2hlckBTaWxlbnRSYW5zb21Hcm91cA==)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - termite | **https://www.afg.aero/** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/termite)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - termite | **https://www.nationalfoodnw.com/** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/termite)
 - 2026-11-30 | CLAIMED | Exfiltration + extortion \[T1657\] - Panzer | **ICO ASIAPCIFIC / ICO International Group** (SG, Other) | Stolen: customer data, employee/HR data (500 employees) | via [ransomware.live](https://www.ransomware.live/id/SUNPIEFTSUFQQ0lGSUMgLyBJQ08gSW50ZXJuYXRpb25hbCBHcm91cEBQYW56ZXI=), [RansomLook](https://www.ransomlook.io/group/panzer)

@@ -2893,6 +2893,24 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-01",
+"title": "cross-spawn: Command injection on Windows when spawning batch files",
+"text": "### Impact\n\nOn Windows, `cross-spawn` runs commands that aren't executables (`.exe` or `.com`), such as batch files (`.bat` or `.cmd`), through `cmd.exe`, and escapes the command and its arguments for it.\n\nA batch file that forwards its arguments, e.g. with `%*`, makes `cmd.exe` parse them a second time. `cross-spawn` only accounted for that second parse when the batch file was an npm cmd-shim located in `node_modules/.bin`. For any other batch file, such as `npm.cmd`, globally installed package shims or user batch files, a crafted argument could break out of its quotes and run arbitrary commands:\n\n```js\nconst spawn = require('cross-spawn');\n\n// Runs calc.exe on Windows\nspawn.sync('npm', ['\" & calc & \"']);\n```\n\nThe following were also affected:\n\n- Batch file detection could be bypassed wit",
+"link": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+"cves": [
+"CVE-2026-137199"
+],
+"nick": "",
+"product": "npm/cross-spawn",
+"fix": "upgrade cross-spawn to 7.1.0; upgrade cross-spawn to 6.0.7",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
