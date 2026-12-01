@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-01 04:31 UTC** - last 14 days - 63 confirmed, 131 reported, 638 claimed
+Last run **2026-12-01 08:31 UTC** - last 14 days - 63 confirmed, 135 reported, 646 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,14 +15,26 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-01
 
 - 2026-12-01 | **REPORTED** | not disclosed | ? "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5)
+- 2026-12-01 | **REPORTED** | not disclosed | ? "Canada detects AI-enabled cyber intrusion, may take public websites offline - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5)
+- 2026-12-01 | **REPORTED** | not disclosed | ? "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5)
+- 2026-12-01 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
+- 2026-12-01 | **REPORTED** | not disclosed | **Canada's Military Export Permit System** | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (5)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (13)</summary>
 
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **ampex.com** | Stolen: data (90 GB) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Baya Data Breach** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Costco Wholesale Corporation** | Stolen: customer data, personal data (PII), employee/HR data (38 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **familydaycare.com** | Stolen: customer data, personal data (PII), employee/HR data, health data (71 GB, 136 rows) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Ningbo Gaofa** | Stolen: customer data, employee/HR data, contracts/internal docs (300 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Baya Data Breach** (FR, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/QmF5YSBEYXRhIEJyZWFjaEBIWUZMT0NL)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **blackhillsroofing leaks** | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/hyflock)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #288** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Costco Wholesale Corporation** (US, Retail & E-Commerce) | Stolen: customer data, personal data (PII), employee/HR data (PII), employee/HR data (38 GB, PII), employee/HR data (38 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/Q29zdGNvIFdob2xlc2FsZSBDb3Jwb3JhdGlvbkBJbmNlcHRpb24=)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **familydaycare.com** (CA, Healthcare) | Stolen: customer data, personal data (PII), employee/HR data, health data (71 GB, 136 rows) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/ZmFtaWx5ZGF5Y2FyZS5jb21AaW5jcmFuc29t)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **https://knoch-raumausstattung.de** (DE, Retail & E-Commerce) | Stolen: employee/HR data | via [ransomware.live](https://www.ransomware.live/id/aHR0cHM6Ly9rbm9jaC1yYXVtYXVzc3RhdHR1bmcuZGVAaW5jcmFuc29t)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **jettly.com** (CH, Transportation) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/amV0dGx5LmNvbUBLb3Rpaw==)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **joinautopilot.com** (US, Technology) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/am9pbmF1dG9waWxvdC5jb21AS290aWs=)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Ningbo Gaofa** (CN, Manufacturing) | Stolen: customer data, employee/HR data, contracts/internal docs (300 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/TmluZ2JvIEdhb2ZhQEFvcWlu)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **socswireless.com** (US, Technology) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/c29jc3dpcmVsZXNzLmNvbUBLb3Rpaw==)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - space bears | **Tarumã Distribuidora de Bebidas** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/space%20bears)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **thewoundpros.com** (US, Healthcare) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/dGhld291bmRwcm9zLmNvbUBLb3Rpaw==)
 
 </details>
 

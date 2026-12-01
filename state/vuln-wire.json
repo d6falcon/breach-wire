@@ -2911,6 +2911,22 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-01",
+"title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+"text": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+"link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+"cves": [],
+"nick": "USB2Shell",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
