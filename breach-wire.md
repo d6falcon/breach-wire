@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-01 08:31 UTC** - last 14 days - 63 confirmed, 135 reported, 646 claimed
+Last run **2026-12-01 12:31 UTC** - last 14 days - 63 confirmed, 140 reported, 657 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,27 +14,43 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-01
 
+- 2026-12-01 | **REPORTED** | not disclosed | ? "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets" | Stolen: financial data | via [The Hacker News](https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html)
 - 2026-12-01 | **REPORTED** | not disclosed | ? "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5)
 - 2026-12-01 | **REPORTED** | not disclosed | ? "Canada detects AI-enabled cyber intrusion, may take public websites offline - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5)
+- 2026-12-01 | **REPORTED** | not disclosed | ? "Canada suspects cyber-attack on public services was AI-enabled" | Stolen: not disclosed | via [BBC](https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss)
 - 2026-12-01 | **REPORTED** | not disclosed | ? "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5)
+- 2026-12-01 | **REPORTED** | not disclosed | ? "Cyberattack on British government was AI-enabled, Prime Minister says" | Stolen: not disclosed | via [The Record](https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM)
+- 2026-12-01 | **REPORTED** | not disclosed | ? "Greek agency says Chinese group may be behind cyberattack on government ministries - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnBfMFN5T05HTkRMbUFDVkkyRkdFZE96Y0hpdHRta3hIeE1BbWdseHhZNE5pTjEycXNYeTYyeXExOTlicTZETVlkR2dSRjNJdUQyWEVBdjdTZ2hoNVZTTE5SNzhLMTNxVUZXUGRobkVpdXhjXzJvUy1ZdXlrR1VFMVV6RUNRb2FWN000VnVLU0F1RC13TE9vVEdGYTRpTmxla1gtVHdPYklBenQtU0FMLW51NUhpZXNldEJzNkZTS09TM292MVZkX0k1ckc?oc=5)
 - 2026-12-01 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html)
 - 2026-12-01 | **REPORTED** | not disclosed | **Canada's Military Export Permit System** | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
+- 2026-12-01 | **REPORTED** | not disclosed | **Government Detects Suspected AI-Assisted** | Stolen: not disclosed | via [SecurityWeek](https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/), [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (13)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (24)</summary>
 
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Allied Media** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **ampex.com** | Stolen: data (90 GB) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Aria Systems** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **axisrp.com** (US, Professional Services) | Stolen: customer data, employee/HR data | via [ransomware.live](https://www.ransomware.live/id/YXhpc3JwLmNvbUBpbmNyYW5zb20=)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Baya Data Breach** (FR, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/QmF5YSBEYXRhIEJyZWFjaEBIWUZMT0NL)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - HYFLOCK | **blackhillsroofing** (US, Manufacturing) | Stolen: customer data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/YmxhY2toaWxsc3Jvb2ZpbmdASFlGTE9DSw==)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **blackhillsroofing leaks** | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/hyflock)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #288** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Costco Wholesale Corporation** (US, Retail & E-Commerce) | Stolen: customer data, personal data (PII), employee/HR data (PII), employee/HR data (38 GB, PII), employee/HR data (38 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/Q29zdGNvIFdob2xlc2FsZSBDb3Jwb3JhdGlvbkBJbmNlcHRpb24=)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Canadian Music Centre** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #288** (US) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n), [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjMjg4QE4wbg==)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Costco Wholesale Corporation** (US, Retail & E-Commerce) | Stolen: customer data, personal data (PII), employee/HR data (PII), employee/HR data (PII), employee/HR data (38 GB, PII), employee/HR data (38 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/Q29zdGNvIFdob2xlc2FsZSBDb3Jwb3JhdGlvbkBJbmNlcHRpb24=)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **esbci.org** (US, Professional Services) | Stolen: customer data, employee/HR data, health data | via [ransomware.live](https://www.ransomware.live/id/ZXNiY2kub3JnQGluY3JhbnNvbQ==)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **familydaycare.com** (CA, Healthcare) | Stolen: customer data, personal data (PII), employee/HR data, health data (71 GB, 136 rows) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/ZmFtaWx5ZGF5Y2FyZS5jb21AaW5jcmFuc29t)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - akira | **Gen Lab del Perú SAC** | Stolen: customer data, personal data (PII), employee/HR data, health data (43 GB) | via [RansomLook](https://www.ransomlook.io/group/akira)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **https://knoch-raumausstattung.de** (DE, Retail & E-Commerce) | Stolen: employee/HR data | via [ransomware.live](https://www.ransomware.live/id/aHR0cHM6Ly9rbm9jaC1yYXVtYXVzc3RhdHR1bmcuZGVAaW5jcmFuc29t)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **jettly.com** (CH, Transportation) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/amV0dGx5LmNvbUBLb3Rpaw==)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **joinautopilot.com** (US, Technology) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/am9pbmF1dG9waWxvdC5jb21AS290aWs=)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Kirby, Mathews & Walrath** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - akira | **Master Chemical** | Stolen: customer data, personal data (PII), employee/HR data, health data (20 GB) | via [RansomLook](https://www.ransomlook.io/group/akira)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Ningbo Gaofa** (CN, Manufacturing) | Stolen: customer data, employee/HR data, contracts/internal docs (300 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/TmluZ2JvIEdhb2ZhQEFvcWlu)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Signworx LLC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **socswireless.com** (US, Technology) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/c29jc3dpcmVsZXNzLmNvbUBLb3Rpaw==)
-- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - space bears | **Tarumã Distribuidora de Bebidas** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/space%20bears)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - space bears | **Tarumã Distribuidora de Bebidas** (BR, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/space%20bears), [ransomware.live](https://www.ransomware.live/id/VGFydW3DoyBEaXN0cmlidWlkb3JhIGRlIEJlYmlkYXNAc3BhY2ViZWFycw==)
 - 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Kotik | **thewoundpros.com** (US, Healthcare) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/dGhld291bmRwcm9zLmNvbUBLb3Rpaw==)
+- 2026-12-01 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **vitalitydermatology.com** (US, Healthcare) | Stolen: employee/HR data, health data | via [ransomware.live](https://www.ransomware.live/id/dml0YWxpdHlkZXJtYXRvbG9neS5jb21AaW5jcmFuc29t)
 
 </details>
 

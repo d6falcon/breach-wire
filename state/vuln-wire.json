@@ -2913,6 +2913,22 @@
 "extra_link": ""
 },
 {
+"src": "SecurityWeek",
+"date": "2026-12-01",
+"title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+"text": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
+"link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+"cves": [],
+"nick": "React2Keys",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-01",
 "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
