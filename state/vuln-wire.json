@@ -1852,24 +1852,6 @@
 "extra_link": ""
 },
 {
-"src": "Palo Alto",
-"date": "2026-11-20",
-"title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
-"text": "",
-"link": "https://security.paloaltonetworks.com/CVE-2026-114938",
-"cves": [
-"CVE-2026-114938"
-],
-"nick": "",
-"product": "Palo Alto Portfolio Status",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "SecurityWeek",
 "date": "2026-11-20",
 "title": "Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE",
@@ -2942,6 +2924,24 @@
 "nick": "",
 "product": "npm/websocket-driver",
 "fix": "upgrade websocket-driver to 0.8.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Palo Alto",
+"date": "2026-12-01",
+"title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+"text": "",
+"link": "https://security.paloaltonetworks.com/CVE-2026-114938",
+"cves": [
+"CVE-2026-114938"
+],
+"nick": "",
+"product": "Palo Alto Portfolio Status",
+"fix": "",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
