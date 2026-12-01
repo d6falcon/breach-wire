@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-01 00:31 UTC** - 52 exploited or zero-day, 57 critical or high
+Last run **2026-12-01 02:48 UTC** - 52 exploited or zero-day, 57 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -75,8 +75,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-30 | CRITICAL (EPSS 0.9%) | CVE-2026-134019 | pip/tables, RCE | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-3r7g-mq96-7hhc)
 - 2026-11-30 | CRITICAL (EPSS 0.8%) | CVE-2026-94565 | composer/nukeviet/nukeviet, XSS | Exploitation for client execution \[T1203\] | Fix: upgrade nukeviet/nukeviet to 4.6.01 | via [GitHub Advisory](https://github.com/advisories/GHSA-662q-v5rm-78gm)
 - 2026-11-30 | CRITICAL (EPSS 0.3%) | CVE-2026-135388 | go/github.com/pion/dtls/v3, go/github.com/pion/dtls/v2 | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pion/dtls/v3 to 3.1.13 | via [GitHub Advisory](https://github.com/advisories/GHSA-7c2r-jhm9-43vf)
-- 2026-11-30 | CRITICAL | CVE-2026-137182 | go/github.com/tinyauthapp/tinyauth, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/tinyauthapp/tinyauth to 1.0.1-0.20260825140756-847d8325c70b | via [GitHub Advisory](https://github.com/advisories/GHSA-vx8c-f5hh-c8pf)
 - 2026-11-30 | CRITICAL | CVE-2026-137189 | pip/jupyter-mcp-server | Exploit public-facing application \[T1190\] | Fix: upgrade jupyter-mcp-server to 2.1.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-f8rf-rcrx-h6r9)
+- 2026-11-30 | CRITICAL | CVE-2026-137182 | go/github.com/tinyauthapp/tinyauth, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/tinyauthapp/tinyauth to 1.0.1-0.20260825140756-847d8325c70b | via [GitHub Advisory](https://github.com/advisories/GHSA-vx8c-f5hh-c8pf)
 - 2026-11-25 | CRITICAL (EPSS 0.4%) | CVE-2026-64670 | npm/@waline/client, XSS | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-crj3-q72p-ggqm)
 - 2026-11-25 | CRITICAL | CVE-2026-69178 | composer/tastyigniter/tastyigniter, code injection | Exploitation for client execution \[T1203\] | Fix: upgrade tastyigniter/tastyigniter to 4.3.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-743w-g9pf-8p94)
 - 2026-11-25 | CRITICAL | CVE-2026-69179 | composer/tastyigniter/tastyigniter, RCE | Exploitation for client execution \[T1203\] | Fix: upgrade tastyigniter/tastyigniter to 4.3.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-7wwv-x6mc-pxqx)
