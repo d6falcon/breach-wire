@@ -2979,6 +2979,43 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "Tenable",
+"date": "2026-12-02",
+"title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+"text": "CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenable. Key takeaways BOD 26-04 replaces one flat deadline to remediate KEVs with four variables and five tiers, from three days with forensic triage to fix on system upgrade. Exposure is the one variable agencies control, and removing public exposure moves a finding to a longer window. The Dec. 7 deadline requires full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets. Tenable Security Center and Tenable One Vulnerability Management both support the directive, and Tenable One adds exposur",
+"link": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies",
+"cves": [
+"CVE-2026-114938",
+"CVE-2026-109618"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-02",
+"title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+"text": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+"link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+"cves": [
+"CVE-2026-124827"
+],
+"nick": "Django4Shell",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
@@ -3011,6 +3048,10 @@
 "title": "vCenter authentication-bypass vulnerability"
 },
 "CVE-2026-123903": {},
+"CVE-2026-124827": {
+"product": "djangoproject Django",
+"title": "Server-side file-write via RasterField assignment"
+},
 "CVE-2026-125958": {
 "product": "N-able N-central",
 "title": "Root RCE via unsigned NSP upgrade package upload"
