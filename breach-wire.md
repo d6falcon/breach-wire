@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-03 04:31 UTC** - last 14 days - 68 confirmed, 127 reported, 711 claimed
+Last run **2026-12-03 08:31 UTC** - last 14 days - 68 confirmed, 127 reported, 713 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,9 +16,11 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-03 | **REPORTED** | Ransomware \[T1486\] | ? "Daixin starts to leak data from Florida hospice and home health care network breach" | Stolen: health data | via [DataBreaches.net](https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (3)</summary>
 
+- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **prairielube.ca** | Stolen: customer data, employee/HR data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks)
 - 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Saia Transportation/logistics** | Stolen: data (266.3 MB, 588,499 records) | via [RansomLook](https://www.ransomlook.io/group/emperador)
+- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **ULTIMATUM NOTICE** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock)
 
 </details>
 
