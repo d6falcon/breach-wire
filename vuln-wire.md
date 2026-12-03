@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-02 21:48 UTC** - 51 exploited or zero-day, 61 critical or high
+Last run **2026-12-03 00:31 UTC** - 50 exploited or zero-day, 60 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,7 +12,7 @@ Last run **2026-12-02 21:48 UTC** - 51 exploited or zero-day, 61 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (51)
+## Exploited or zero-day (50)
 
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 6%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
@@ -64,9 +64,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-04 | **EXPLOITED** (EPSS 70%) | CVE-2026-55040, CVE-2026-63520 | Microsoft SharePoint Enterprise Server 2016, security feature bypass | Exploitation for stealth \[T1211\] | Fix: apply vendor patch; keep compensating controls (MotW, SmartScreen, EDR) enforced | via [Rapid7](https://www.rapid7.com/blog/post/it-racing-the-three-day-clock-cisa-bod-26-04)
 - 2026-11-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2024-27834 | Apple Multiple Products, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-11-18 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834), [Vendor advisory](https://support.apple.com/en-us/120896)
 - 2026-11-03 | **EXPLOITED** (KEV, EPSS 57%) | CVE-2026-119977 | WordPress Core | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-06 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-119977), [Vendor advisory](https://wordpress.org/news/2026/10/wordpress-7-1-4)
-- 2026-11-02 | **EXPLOITED** (EPSS 8%) | CVE-2026-111357, CVE-2026-118527 | Ivanti Connect Secure, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [Rapid7](https://www.rapid7.com/blog/post/etr-additional-ivanti-connect-secure-zero-days-exploited-in-the-wild-cve-2026-111357-cve-2026-118527)
 
-## Critical and high, not known exploited (61)
+## Critical and high, not known exploited (60)
 
 <details><summary>Show</summary>
 
@@ -130,6 +129,5 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-04 | CRITICAL | GHSA-wgv4-95jc-33jm | rubygems/activestorage | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-wgv4-95jc-33jm)
 - 2026-11-03 | CRITICAL (EPSS 1%) | CVE-2026-44266 | npm/@enspirit/elo, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade @enspirit/elo to 1.0.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-7w38-ggh5-v542)
 - 2026-11-03 | CRITICAL (EPSS 0.8%) | CVE-2026-44267 | npm/@enspirit/elo, RCE | Exploitation for client execution \[T1203\] | Fix: upgrade @enspirit/elo to 1.0.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-33r5-xmm8-v6x5)
-- 2026-11-02 | CRITICAL (EPSS 87%) | CVE-2026-98432 | Linux, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Fortinet PSIRT](https://fortiguard.fortinet.com/psirt/FG-IR-26-188)
 
 </details>
