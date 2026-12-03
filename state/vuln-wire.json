@@ -2979,6 +2979,24 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-03",
+"title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+"text": "### Summary\n\nPion DTLS saves resumable sessions before the original handshake has completed client authentication. An unauthenticated attacker can create an unfinished session and then resume it to bypass required client-certificate authentication. This doesn't affect webrtc users.\n\nDiscovered by Anthropic's OSS Scanner `ANT-2026-8ECSI13S`\n\n### Details\n\nAffected servers must enable a SessionStore, negotiate a certificate-based cipher suite, and require client certificates through RequireAnyClientCert or RequireAndVerifyClientCert. The same mechanism can bypass a rejecting VerifyConnection callback.\n\nThe server stores the session ID and master secret after processing ClientKeyExchange, before receiving and validating the client's Finished message and enforcing the final authentication check",
+"link": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p",
+"cves": [
+"CVE-2026-135389"
+],
+"nick": "",
+"product": "go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3",
+"fix": "upgrade github.com/pion/dtls/v3 to 3.1.14",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {

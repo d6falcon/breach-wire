@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-03 00:31 UTC** - last 14 days - 68 confirmed, 126 reported, 710 claimed
+Last run **2026-12-03 04:31 UTC** - last 14 days - 68 confirmed, 127 reported, 711 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,14 +14,11 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-03
 
+- 2026-12-03 | **REPORTED** | Ransomware \[T1486\] | ? "Daixin starts to leak data from Florida hospice and home health care network breach" | Stolen: health data | via [DataBreaches.net](https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (5)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
 
-- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Delta Air Lines, Inc** | Stolen: personal data (PII), employee/HR data, health data, government IDs (144 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
-- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **F. Hoffmann-La Roche AG** | Stolen: personal data (PII), employee/HR data, health data (169 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
-- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Hilton Hotels & Resorts** | Stolen: employee/HR data, financial data, credentials (101 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
-- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Texas Roadhouse** | Stolen: customer data, personal data (PII) (70 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
-- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Vail Resorts, Inc** | Stolen: customer data, personal data (PII), employee/HR data, credentials (270 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
+- 2026-12-03 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Saia Transportation/logistics** | Stolen: data (266.3 MB, 588,499 records) | via [RansomLook](https://www.ransomlook.io/group/emperador)
 
 </details>
 
@@ -34,7 +31,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | **CONFIRMED** | not disclosed | ? "pCloud says last week’s breach exposed encrypted password vaults" | Stolen: credentials | via [DataBreaches.net](https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/)
 - 2026-12-02 | **CONFIRMED** | not disclosed | ? "Telehealth platform LifeStance Health discloses data breach - Reuters" | Stolen: health data | via [Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5)
 - 2026-12-02 | **CONFIRMED** | Ransomware \[T1486\] | **Foxconn** | Stolen: data (55 GB) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/), [The Record](https://therecord.media/accenture-foxconn-ransomware-cyber)
-- 2026-12-02 | **CONFIRMED** | not disclosed | **LifeStance Health** | Stolen: health data | via [Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5)
+- 2026-12-02 | **CONFIRMED** | not disclosed | **LifeStance Health** | Stolen: health data | via [Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5), [DataBreaches.net](https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/)
 - 2026-12-02 | **CONFIRMED** | not disclosed | **Osaic Wealth** | Stolen: government IDs, customer data, personal data (3.3 Million individuals, PII) (3.3 million people) | via [SecurityWeek](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/), [BleepingComputer](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
 - 2026-12-02 | **REPORTED** | Third-party/trusted relationship \[T1199\] | ? "AI pentest tool used to breach ISP’s Linux servers, steal customer data" | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
 - 2026-12-02 | **REPORTED** | not disclosed | ? "Cyberattack disrupts payments and permits in East Greenwich, Rhode Island" | Stolen: employee/HR data, financial data, databases/backups | via [DataBreaches.net](https://databreaches.net/2026/12/02/cyberattack-disrupts-payments-and-permits-in-east-greenwich-rhode-island/)
@@ -46,7 +43,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | **REPORTED** | not disclosed | **December 1** | Stolen: financial data | via [Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVRtaUZFeUlfMFBvbFZWdTdPQXdhZUdhRDNMOWR1YzIyNUduT08tNUxTNml5WEhqandXcEJETTFwTWEwQzdqQ0lFWWRsVjc4UlpHay1sTzlnMWRVMDVWek5DTGdGWWFLeF94Y3oxSktmM255WE02RmRWa3NydkdUdDNNcjRuMmVsWmRic3FMWEpyZHp5Rzc3U0VwT1JQbWhGSEhqanRqWjV1eDF6YTZz?oc=5)
 - 2026-12-02 | **REPORTED** | not disclosed | **PowerSchool** | Stolen: employee/HR data, health data, government IDs, student records | via [DataBreaches.net](https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (141)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (146)</summary>
 
 - 2026-12-02 | CLAIMED | not disclosed | ? "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients" | Stolen: health data | via [TechCrunch](https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/)
 - 2026-12-02 | CLAIMED | not disclosed | ? "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million" | Stolen: data (1.69 million people) | via [SecurityWeek](https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/)
@@ -87,6 +84,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - lamashtu | **Contrologic** (TH, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lamashtu), [ransomware.live](https://www.ransomware.live/id/Q29udHJvbG9naWNAbGFtYXNodHU=)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Criteo** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **CROZ** | Stolen: employee/HR data, financial data (300 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
+- 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Delta Air Lines, Inc** (US, Transportation) | Stolen: personal data (PII), employee/HR data, health data, government IDs (144 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/RGVsdGEgQWlyIExpbmVzLCBJbmMuQEluY2VwdGlvbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - black eris | **dmf.med.sa/Update: Response to "Limited Breach" Statement** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/black%20eris)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Douglas E. Whitton, CPA, Inc** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Dynavax Technologies Corporation** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
@@ -96,6 +94,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | CLAIMED | Ransomware \[T1486\] - everest | **Everest Leak: 15 Companies, 6.1 TB** (Other) | Stolen: data (6.1 TB) | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/RXZlcmVzdCBMZWFrOiAxNSBDb21wYW5pZXMsIDYuMSBUQkBldmVyZXN0)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Eviny** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Executive Programs** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **F. Hoffmann-La Roche AG** (CH, Healthcare) | Stolen: personal data (PII), employee/HR data, health data (PII), employee/HR data, health data (169 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/Ri4gSG9mZm1hbm4tTGEgUm9jaGUgQUdASW5jZXB0aW9u)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Fabritech** | Stolen: employee/HR data (454 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **First Stem Cell and Genomics Laboratory** | Stolen: employee/HR data, financial data, credentials (27 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Flamingo TV** (Netherlands) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n), [TG RansomFeedNews](https://t.me/RansomFeedNews/17882)
@@ -111,6 +110,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - netrunner | **Harman Fitness** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/netrunner)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **hear.com GmbH** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **HEB Construction** | Stolen: personal data (PII), employee/HR data, financial data (4,205 employees) | via [RansomLook](https://www.ransomlook.io/group/takahashi)
+- 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Hilton Hotels & Resorts** (US, Hospitality) | Stolen: employee/HR data, financial data, credentials (101 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/SGlsdG9uIEhvdGVscyAmIFJlc29ydHNASW5jZXB0aW9u)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Hino Motors Sales Sdn Bhd** | Stolen: employee/HR data (203 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - vortex | **Hoffman** (Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vortex), [ransomware.live](https://www.ransomware.live/id/SG9mZm1hbkBWb3J0ZXg=)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Home Box** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
@@ -153,7 +153,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Praxis Stutz** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **PrintersPlus** (CA, Retail & E-Commerce) | Stolen: customer data, employee/HR data, financial data, contracts/internal docs (90 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/UHJpbnRlcnNQbHVzQEFvcWlu)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **PROTEKO** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
-- 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **R & M Appraisal Reports slit** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **R & M Appraisal Reports slit** (US, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/UiAmIE0gQXBwcmFpc2FsIFJlcG9ydHMgc2xpdEBxaWxpbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Regional Cardiology Associates** (US, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n), [ransomware.live](https://www.ransomware.live/id/UmVnaW9uYWwgQ2FyZGlvbG9neSBBc3NvY2lhdGVzQE4wbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **reha gmbh** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Sci-Bono Discovery Centre NPC** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
@@ -169,6 +169,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Starwood Furniture Indonesia** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Tech+IP Advisory** (AI, Professional Services) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/VGVjaCtJUCBBZHZpc29yeUBxaWxpbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **TESSIVAL S.R.L** (Italy) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/17875), [ransomware.live](https://www.ransomware.live/id/VEVTU0lWQUwgUy5SLkwuQHFpbGlu)
+- 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Texas Roadhouse** (US, Hospitality) | Stolen: customer data, personal data (PII) (70 GB, PII) (40 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/VGV4YXMgUm9hZGhvdXNlQEluY2VwdGlvbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **The Kroger Co** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Toronto Metropolitan University** (CA, Education) | Stolen: employee/HR data, contracts/internal docs (40 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/VG9yb250byBNZXRyb3BvbGl0YW4gVW5pdmVyc2l0eUBBb3Fpbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Toschi Sidran Collins & Doyle** (US, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/VG9zY2hpIFNpZHJhbiBDb2xsaW5zICYgRG95bGVAcWlsaW4=)
@@ -181,6 +182,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Unternehmensgruppe Gross** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Usina Porto Rico** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Utah Partners for Health** | Stolen: employee/HR data, health data, financial data, credentials (220 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
+- 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Vail Resorts, Inc** (US, Hospitality) | Stolen: customer data, personal data (PII), employee/HR data, credentials (270 GB, credentials (69 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/VmFpbCBSZXNvcnRzLCBJbmMuQEluY2VwdGlvbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - falcon | **Waters Corporation** (US, Manufacturing) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/falcon), [ransomware.live](https://www.ransomware.live/id/V2F0ZXJzIENvcnBvcmF0aW9uQEZhbGNvbg==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - vortex | **WCG Clinical Research Services, Inc** (US, Healthcare) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vortex), [ransomware.live](https://www.ransomware.live/id/V0NHIENsaW5pY2FsIFJlc2VhcmNoIFNlcnZpY2VzLCBJbmMuQFZvcnRleA==)
 - 2026-12-02 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Williams-Sonoma, Inc** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)

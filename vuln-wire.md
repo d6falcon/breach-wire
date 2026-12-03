@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-03 00:31 UTC** - 50 exploited or zero-day, 60 critical or high
+Last run **2026-12-03 04:31 UTC** - 50 exploited or zero-day, 61 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -65,10 +65,11 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2024-27834 | Apple Multiple Products, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-11-18 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834), [Vendor advisory](https://support.apple.com/en-us/120896)
 - 2026-11-03 | **EXPLOITED** (KEV, EPSS 57%) | CVE-2026-119977 | WordPress Core | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-06 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-119977), [Vendor advisory](https://wordpress.org/news/2026/10/wordpress-7-1-4)
 
-## Critical and high, not known exploited (60)
+## Critical and high, not known exploited (61)
 
 <details><summary>Show</summary>
 
+- 2026-12-03 | CRITICAL (EPSS 0.7%) | CVE-2026-135389 | go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pion/dtls/v3 to 3.1.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
 - 2026-12-02 | CRITICAL | CVE-2026-124827 | **Django4Shell**: djangoproject Django, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
 - 2026-12-01 | CRITICAL (EPSS 1%) | CVE-2026-137199 | npm/cross-spawn, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade cross-spawn to 7.1.0; upgrade cross-spawn to 6.0.7 | via [GitHub Advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
 - 2026-12-01 | CRITICAL (EPSS 0.8%) | CVE-2026-140016 | rubygems/websocket-driver, DoS | Application or system exploitation (DoS) \[T1499.004\] | Fix: upgrade websocket-driver to 0.9.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-pf93-24xc-xgxc)
