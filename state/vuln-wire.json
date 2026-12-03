@@ -2981,6 +2981,27 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-03",
+"title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+"text": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
+"cves": [
+"CVE-2026-87887"
+],
+"nick": "",
+"product": "Acronis Backup",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-17",
+"ransomware": false
+},
+"extra_link": "https://security-advisory.acronis.com/advisories/SEC-12645"
+},
+{
 "src": "GitHub Advisory",
 "date": "2026-12-03",
 "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
@@ -2992,6 +3013,24 @@
 "nick": "",
 "product": "go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3",
 "fix": "upgrade github.com/pion/dtls/v3 to 3.1.14",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-03",
+"title": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
+"text": "## Summary\n\nIn multi-tenant mode (`HOST_MODE=multi`), an attacker can use an email verification key issued by Tenant A to authenticate as the same email address on Tenant B. This completely bypasses tenant isolation and allows unauthorized account takeover across tenants.\n\n**Single-host deployments (`HOST_MODE=single`, the default) are NOT affected.**\n\n## Affected Component\n\n`app/services/sqlstore/postgres/tenant.go:133` — `getVerificationByKey`\n\n## Vulnerability Details\n\nThe `getVerificationByKey` function queries the `email_verifications` table without filtering by `tenant_id`:\n\n```sql\n-- Vulnerable query (line 133)\nSELECT id, email, name, key, created_at, verified_at, expires_at, kind, user_id, attempts\nFROM email_verifications\nWHERE key = $1 AND kind = $2\nLIMIT 1\n```\n\nThe table's uniqu",
+"link": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58",
+"cves": [
+"CVE-2026-65840"
+],
+"nick": "",
+"product": "go/github.com/getfider/fider",
+"fix": "upgrade github.com/getfider/fider to 0.36.0",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
