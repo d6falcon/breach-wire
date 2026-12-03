@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-03 08:31 UTC** - 50 exploited or zero-day, 61 critical or high
+Last run **2026-12-03 12:31 UTC** - 50 exploited or zero-day, 61 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -70,7 +70,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 <details><summary>Show</summary>
 
 - 2026-12-03 | CRITICAL (EPSS 0.7%) | CVE-2026-135389 | go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pion/dtls/v3 to 3.1.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
-- 2026-12-02 | CRITICAL | CVE-2026-124827 | **Django4Shell**: djangoproject Django, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+- 2026-12-02 | CRITICAL | CVE-2026-124827 | **Django4Shell**: djangoproject Django, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html), [SecurityWeek](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
 - 2026-12-01 | CRITICAL (EPSS 1%) | CVE-2026-137199 | npm/cross-spawn, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade cross-spawn to 7.1.0; upgrade cross-spawn to 6.0.7 | via [GitHub Advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
 - 2026-12-01 | CRITICAL (EPSS 0.8%) | CVE-2026-140016 | rubygems/websocket-driver, DoS | Application or system exploitation (DoS) \[T1499.004\] | Fix: upgrade websocket-driver to 0.9.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-pf93-24xc-xgxc)
 - 2026-12-01 | CRITICAL (EPSS 0.6%) | CVE-2026-140004 | npm/websocket-driver, DoS | Application or system exploitation (DoS) \[T1499.004\] | Fix: upgrade websocket-driver to 0.8.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-v36f-rjg3-3v46)

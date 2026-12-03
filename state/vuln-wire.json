@@ -2997,6 +2997,22 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "SecurityWeek",
+"date": "2026-12-03",
+"title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+"text": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+"link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+"cves": [],
+"nick": "Django4Shell",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
