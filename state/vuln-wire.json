@@ -2,63 +2,6 @@
 "observations": [
 {
 "src": "CISA KEV",
-"date": "2026-11-03",
-"title": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-"text": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-119977",
-"cves": [
-"CVE-2026-119977"
-],
-"nick": "",
-"product": "WordPress Core",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-06",
-"ransomware": false
-},
-"extra_link": "https://wordpress.org/news/2026/10/wordpress-7-1-4"
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-03",
-"title": "Elo JavaScript emitter has sandbox escape to arbitrary Node.js / browser code execution via unfiltered `.constructor` member access",
-"text": "### Summary\n\nAn unauthenticated attacker who controls a string passed to any Elo JavaScript-emission path — `defaultFormats.elo.parse()`, the `bin/elo` CLI, or the live browser playground at `elo-lang.org/try` — can execute arbitrary code in the host JavaScript runtime. A payload built from the `.constructor.constructor` chain compiles, without modification, to a live `Function` invocation in the emitted JavaScript, escaping any sandbox assumption around \"Elo is a safe data/DSL language.\"\n\n### Vulnerable sink and root cause\n\nThree interacting sites in `src/` produce the bug at commit `749af7b`:\n\n1. **`src/transform.ts:144–158`** — the `member_access` handler allows access on types `any`, `object`, or `array` without filtering the property name. This is the only place an integrator could ha",
-"link": "https://github.com/advisories/GHSA-33r5-xmm8-v6x5",
-"cves": [
-"CVE-2026-44267"
-],
-"nick": "",
-"product": "npm/@enspirit/elo",
-"fix": "upgrade @enspirit/elo to 1.0.1",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-03",
-"title": "Elo Ruby backend has Remote Code Execution via unescaped `#{...}` interpolation in emitted string literals and subtype-constraint labels",
-"text": "### Summary\n\nElo's Ruby backend emits attacker-controlled text into Ruby double-quoted strings without escaping the `#` character. Because `#` begins Ruby's interpolation sequences — `#{expr}`, `#@ivar`, `#@@cvar`, `#$gvar` — and any expression wrapped in `#{...}` may use backticks for shell execution, an Elo program that contains a crafted string literal or a labelled subtype constraint compiles to Ruby that evaluates attacker-chosen Ruby, and through backticks runs attacker-chosen shell commands, at runtime.\n\nThe same Elo source compiled to JavaScript, Python, or SQL is benign, so the bug also breaks the cross-target portability guarantee the rest of the compiler honours.\n\n### Vulnerable sinks\n\nTwo sinks exist in `src/compilers/ruby.ts` at commit `749af7b`:\n\n1. **String-literal emitter —",
-"link": "https://github.com/advisories/GHSA-7w38-ggh5-v542",
-"cves": [
-"CVE-2026-44266"
-],
-"nick": "",
-"product": "npm/@enspirit/elo",
-"fix": "upgrade @enspirit/elo to 1.0.1",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "CISA KEV",
 "date": "2026-11-04",
 "title": "Apple Multiple Products Improper Authentication Vulnerability",
 "text": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
