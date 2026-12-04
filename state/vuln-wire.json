@@ -2995,6 +2995,22 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "SecurityWeek",
+"date": "2026-12-04",
+"title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+"text": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .",
+"link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+"cves": [],
+"nick": "PLC2Shell",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
