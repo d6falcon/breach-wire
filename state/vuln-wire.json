@@ -3060,6 +3060,24 @@
 "extra_link": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-04",
+"title": "Algernon: Authorization bypass on case-insensitive filesystems",
+"text": "## Summary\nAlgernon's URL-prefix authorization gate matches its protected prefixes (`/admin`, `/repo`, `/data`) with **case-sensitive** `strings.HasPrefix`, while the exact same raw `req.URL.Path` is later resolved against the filesystem. On case-insensitive filesystems (Windows NTFS — always; macOS APFS/HFS+ — default), a request for `/Admin/secret.lua` evades every protected-prefix check, falls through to the public-prefix accept branch, and then resolves on disk to `admin/secret.lua`. The result is an **unauthenticated bypass** of the `/admin`, `/repo`, and `/data` authorization boundary, enabling read (and, for Lua files, execution) of protected content. The permission system is active in the **default** configuration.\n\n## Root Cause\nThe permission gate `Rejected()` (default BoltDB bac",
+"link": "https://github.com/advisories/GHSA-vm84-8c4p-64hx",
+"cves": [
+"CVE-2026-68548"
+],
+"nick": "",
+"product": "go/github.com/xyproto/algernon",
+"fix": "upgrade github.com/xyproto/algernon to 1.17.10",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "SecurityWeek",
 "date": "2026-12-04",
 "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",

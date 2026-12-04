@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-04 20:31 UTC** - 53 exploited or zero-day, 60 critical or high
+Last run **2026-12-04 23:24 UTC** - 53 exploited or zero-day, 61 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -68,10 +68,11 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-04 | **EXPLOITED** (EPSS 70%) | CVE-2026-55040, CVE-2026-63520 | Microsoft SharePoint Enterprise Server 2016, security feature bypass | Exploitation for stealth \[T1211\] | Fix: apply vendor patch; keep compensating controls (MotW, SmartScreen, EDR) enforced | via [Rapid7](https://www.rapid7.com/blog/post/it-racing-the-three-day-clock-cisa-bod-26-04)
 - 2026-11-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2024-27834 | Apple Multiple Products, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-11-18 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834), [Vendor advisory](https://support.apple.com/en-us/120896)
 
-## Critical and high, not known exploited (60)
+## Critical and high, not known exploited (61)
 
 <details><summary>Show</summary>
 
+- 2026-12-04 | CRITICAL (EPSS 0.8%) | CVE-2026-68548 | go/github.com/xyproto/algernon, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/xyproto/algernon to 1.17.10 | via [GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
 - 2026-12-03 | CRITICAL (EPSS 0.9%) | CVE-2026-135389 | go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pion/dtls/v3 to 3.1.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
 - 2026-12-03 | CRITICAL (EPSS 0.4%) | CVE-2026-65840 | go/github.com/getfider/fider | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/getfider/fider to 0.36.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-vxjw-gv4f-vq58)
 - 2026-12-02 | CRITICAL (EPSS 3%) | CVE-2026-124827 | **Django4Shell**: djangoproject Django, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html), [SecurityWeek](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
