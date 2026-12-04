@@ -2997,6 +2997,69 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-04",
+"title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+"text": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
+"cves": [
+"CVE-2026-139934"
+],
+"nick": "",
+"product": "Microsoft Azure API Management (APIM)",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-07",
+"ransomware": false
+},
+"extra_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-04",
+"title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+"text": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
+"cves": [
+"CVE-2026-80325"
+],
+"nick": "",
+"product": "PingIDM",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-07",
+"ransomware": false
+},
+"extra_link": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-04",
+"title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+"text": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
+"cves": [
+"CVE-2026-80326"
+],
+"nick": "",
+"product": "PingIDM",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-07",
+"ransomware": false
+},
+"extra_link": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+},
+{
 "src": "SecurityWeek",
 "date": "2026-12-04",
 "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
