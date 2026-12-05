@@ -3052,6 +3052,24 @@
 "exploited": true,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-05",
+"title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+"text": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+"cves": [
+"CVE-2026-58072"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
@@ -3107,6 +3125,10 @@
 "CVE-2026-136441": {
 "product": "Bytebase DBHub",
 "title": "Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability"
+},
+"CVE-2026-58072": {
+"product": "Veeam Service Provider Console",
+"title": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
 },
 "CVE-2026-61580": {},
 "CVE-2026-76463": {

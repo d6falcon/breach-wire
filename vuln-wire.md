@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-05 08:31 UTC** - 51 exploited or zero-day, 60 critical or high
+Last run **2026-12-05 12:31 UTC** - 52 exploited or zero-day, 60 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,8 +12,9 @@ Last run **2026-12-05 08:31 UTC** - 51 exploited or zero-day, 60 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (51)
+## Exploited or zero-day (52)
 
+- 2026-12-05 | **EXPLOITED** (EPSS 0.5%) | CVE-2026-58072 | Veeam Service Provider Console, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-139934 | Microsoft Azure API Management (APIM) | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 0.7%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 0.6%) | CVE-2026-80326 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)
