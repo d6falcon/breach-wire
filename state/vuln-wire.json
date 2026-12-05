@@ -1,64 +1,6 @@
 {
 "observations": [
 {
-"src": "CISA KEV",
-"date": "2026-11-04",
-"title": "Apple Multiple Products Improper Authentication Vulnerability",
-"text": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834",
-"cves": [
-"CVE-2024-27834"
-],
-"nick": "",
-"product": "Apple Multiple Products",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-18",
-"ransomware": false
-},
-"extra_link": "https://support.apple.com/en-us/120896"
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-04",
-"title": "Duplicate Advisory: Active Storage: Possible arbitrary file write and read in Active Storage image analysis",
-"text": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-f3w6-w445-fwh9. This link is maintained to preserve external references.\n\n## Original Description\nThe activestorage gem before 8.1.4.1 for Ruby on Rails, when ImageMagick attachment processing occurs, can allow server read and write operations (e.g., reading secret_key_base) because the ImageMagick analyzer runs when a file is attached, and there is not an ImageMagick security policy to block unintended functionality. Initialization of a Resource with an Insecure Default",
-"link": "https://github.com/advisories/GHSA-wgv4-95jc-33jm",
-"cves": [
-"GHSA-wgv4-95jc-33jm"
-],
-"nick": "",
-"product": "rubygems/activestorage",
-"fix": "no patched version yet",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "Rapid7",
-"date": "2026-11-04",
-"title": "The Race Against the 3-Day Clock: How Rapid7 Helps Meet BOD 26-04 Compliance",
-"text": "Introduction to BOD 26-04 On June 10, 2026, CISA issued Binding Operational Directive 26-04, \"Prioritizing Security Updates Based on Risk.\" Strip away the regulatory language and it reads like a single operational fact: for a vulnerability that is actively exploited, publicly reachable, and grants an attacker full control, you now have three calendar days to remediate it — and you must run a forensic investigation in parallel to determine whether you've already been breached. The 2026 Verizon Data Breach Investigations Report puts the industry's median full-remediation time at 43 days, adding that only 26% of Known Exploited Vulnerabilities were fully remediated in 2025, down from 38% the year before. That's a 43-day reality vs. a 3-day mandate; a gap you don't exactly just close by hiring",
-"link": "https://www.rapid7.com/blog/post/it-racing-the-three-day-clock-cisa-bod-26-04",
-"cves": [
-"CVE-2026-55040",
-"CVE-2026-63520"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "HIGH",
-"zeroday": false,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "GitHub Advisory",
 "date": "2026-11-05",
 "title": "kaniko can send the build's Azure (Entra ID) access token to lookalike ACR registry hosts",
@@ -3147,10 +3089,6 @@
 "CVE-2026-136441": {
 "product": "Bytebase DBHub",
 "title": "Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability"
-},
-"CVE-2026-55040": {
-"product": "Microsoft SharePoint Enterprise Server 2016",
-"title": "Microsoft SharePoint Server Security Feature Bypass Vulnerability"
 },
 "CVE-2026-61580": {},
 "CVE-2026-76463": {

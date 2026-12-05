@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-04 23:24 UTC** - 53 exploited or zero-day, 61 critical or high
+Last run **2026-12-05 00:31 UTC** - 51 exploited or zero-day, 60 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,7 +12,7 @@ Last run **2026-12-04 23:24 UTC** - 53 exploited or zero-day, 61 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (53)
+## Exploited or zero-day (51)
 
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-139934 | Microsoft Azure API Management (APIM) | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 0.7%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)
@@ -65,10 +65,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-09 | **EXPLOITED** (EPSS 0.2%) | CVE-2026-76463, CVE-2026-76464 | Cisco Campus Gateway Software | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1)
 - 2026-11-06 | **EXPLOITED** (KEV, EPSS 8%) | CVE-2026-19868 | SonicWall SonicOS SSLVPN | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-20 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-19868), [Vendor advisory](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014)
 - 2026-11-05 | **EXPLOITED** (KEV, EPSS 77%) | CVE-2026-111560, CVE-2026-116606 | Barracuda Networks Multiple Products, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-13 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111560), [Vendor advisory](https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection), [watchTowr](https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/)
-- 2026-11-04 | **EXPLOITED** (EPSS 70%) | CVE-2026-55040, CVE-2026-63520 | Microsoft SharePoint Enterprise Server 2016, security feature bypass | Exploitation for stealth \[T1211\] | Fix: apply vendor patch; keep compensating controls (MotW, SmartScreen, EDR) enforced | via [Rapid7](https://www.rapid7.com/blog/post/it-racing-the-three-day-clock-cisa-bod-26-04)
-- 2026-11-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2024-27834 | Apple Multiple Products, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-11-18 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834), [Vendor advisory](https://support.apple.com/en-us/120896)
 
-## Critical and high, not known exploited (61)
+## Critical and high, not known exploited (60)
 
 <details><summary>Show</summary>
 
@@ -132,6 +130,5 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-06 | CRITICAL | GHSA-pjff-c2wc-f6jm | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260630083100-c5184be310b1 | via [GitHub Advisory](https://github.com/advisories/GHSA-pjff-c2wc-f6jm)
 - 2026-11-06 | CRITICAL | GHSA-vghh-5rfx-xhq8 | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260630083100-c5184be310b1 | via [GitHub Advisory](https://github.com/advisories/GHSA-vghh-5rfx-xhq8)
 - 2026-11-05 | CRITICAL (EPSS 0.2%) | CVE-2026-105769 | go/github.com/chainguard-dev/kaniko | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/chainguard-dev/kaniko to 1.25.20 | via [GitHub Advisory](https://github.com/advisories/GHSA-5q7h-w9jf-cx97)
-- 2026-11-04 | CRITICAL | GHSA-wgv4-95jc-33jm | rubygems/activestorage | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-wgv4-95jc-33jm)
 
 </details>
