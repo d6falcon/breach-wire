@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-05 04:31 UTC** - 51 exploited or zero-day, 60 critical or high
+Last run **2026-12-05 08:09 UTC** - 51 exploited or zero-day, 60 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -15,7 +15,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 ## Exploited or zero-day (51)
 
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-139934 | Microsoft Azure API Management (APIM) | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934)
-- 2026-12-04 | **EXPLOITED** (KEV, EPSS 0.7%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)
+- 2026-12-04 | **EXPLOITED** (KEV, EPSS 0.7%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 0.6%) | CVE-2026-80326 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)
 - 2026-12-03 | **EXPLOITED** (KEV, EPSS 2%) | CVE-2026-87887 | Acronis Backup, info disclosure | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-17 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887), [Vendor advisory](https://security-advisory.acronis.com/advisories/SEC-12645)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 55%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
