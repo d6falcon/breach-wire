@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-05 00:31 UTC** - last 14 days - 63 confirmed, 123 reported, 794 claimed
+Last run **2026-12-05 04:31 UTC** - last 14 days - 63 confirmed, 126 reported, 800 claimed
 
 | Status | Meaning |
 |---|---|
@@ -12,13 +12,30 @@ Last run **2026-12-05 00:31 UTC** - last 14 days - 63 confirmed, 123 reported, 7
 
 TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: triage hints, not attribution. "What was stolen" lists data categories and volumes only; no leaked values are copied here. `?` = company not parsed from the headline; follow the source.
 
+## 2026-12-05
+
+- 2026-12-05 | **REPORTED** | not disclosed | ? "China-linked hackers used AI to breach US agencies, NYT reports - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5)
+- 2026-12-05 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "Hackers Exploit Critical WP Rocket Flaw to Breach WordPress Sites" | Stolen: not disclosed | via [TG cyber_security_channel](https://t.me/Cyber_Security_Channel/114124)
+
+<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
+
+- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **Certificate Retrieval System / Nexent Innovations** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/spirals)
+- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **Graphic Packaging International** | Stolen: personal data (PII), employee/HR data, government IDs (31,745 employees) | via [RansomLook](https://www.ransomlook.io/group/takahashi)
+- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **Liberty Mutual LEAK DATE: 2026-12-04** | Stolen: customer data (47 GB) | via [RansomLook](https://www.ransomlook.io/group/redwire)
+- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **specialty-hospital.com** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
+- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **UChicago Medicine LEAK DATE: 2026-12-04** | Stolen: personal data (PII), health data, student records | via [RansomLook](https://www.ransomlook.io/group/redwire)
+- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **University of Rochester Medical Center LEAK DATE: 2026-12-04** | Stolen: personal data (PII), health data, student records | via [RansomLook](https://www.ransomlook.io/group/redwire)
+
+</details>
+
 ## 2026-12-04
 
 - 2026-12-04 | **CONFIRMED** | not disclosed | **DoorDash** | Stolen: customer data, personal data (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/), [SecurityWeek](https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/), [DataBreaches.net](https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/)
 - 2026-12-04 | **CONFIRMED** | not disclosed | **Monash IVF** | Stolen: personal data (PII), health data, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/)
-- 2026-12-04 | **CONFIRMED** | not disclosed | **Woolworths** | Stolen: customer data, personal data (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII) (14 million members, PII) (14 million members) | via [The Register](https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540), [Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5), [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
+- 2026-12-04 | **CONFIRMED** | not disclosed | **Woolworths** | Stolen: customer data, personal data (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII), databases/backups (PII) (14 million members, PII) (14 million members) | via [The Register](https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540), [Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5), [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
 - 2026-12-04 | **REPORTED** | not disclosed | ? "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5)
 - 2026-12-04 | **REPORTED** | not disclosed | ? "Blast inside Russia’s main nuclear research center kills 5, with officials saying no radiation leak - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5)
+- 2026-12-04 | **REPORTED** | not disclosed | ? "Chinese-linked hackers said to have hacked several US agencies, NYT reports - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5)
 - 2026-12-04 | **REPORTED** | not disclosed | ? "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5)
 - 2026-12-04 | **REPORTED** | not disclosed | ? "G.SKILL website hacked to distribute malware in software downloads" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 - 2026-12-04 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign" | Stolen: databases/backups | via [The Hacker News](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
@@ -128,7 +145,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - the cabal | **Komatsu** | Stolen: data (1114.9 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20cabal)
 - 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **kureharita.com.tr** (TR, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/m3rx), [ransomware.live](https://www.ransomware.live/id/a3VyZWhhcml0YS5jb20udHJAbTNyeA==)
 - 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **kwanpen.com** (TH) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/m3rx), [ransomware.live](https://www.ransomware.live/id/a3dhbnBlbi5jb21AbTNyeA==)
-- 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - leakeddata | **L... G** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/leakeddata)
+- 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - leakeddata | **L... G** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/leakeddata), [ransomware.live](https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw)
 - 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - alduin | **La Rez - 3K** | Stolen: personal data (PII), financial data, credentials, student records | via [RansomLook](https://www.ransomlook.io/group/alduin)
 - 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - alduin | **Laboratoire pour la Santé Animale LAPSA - 80K** | Stolen: customer data, personal data (PII), health data, financial data | via [RansomLook](https://www.ransomlook.io/group/alduin)
 - 2026-12-04 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **lafuente.es** (ES, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/m3rx), [ransomware.live](https://www.ransomware.live/id/bGFmdWVudGUuZXNAbTNyeA==)
