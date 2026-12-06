@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-06 20:31 UTC** - last 14 days - 68 confirmed, 125 reported, 813 claimed
+Last run **2026-12-06 22:51 UTC** - last 14 days - 70 confirmed, 124 reported, 817 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,11 +15,12 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-06
 
 - 2026-12-06 | **CONFIRMED** | not disclosed | ? "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach" | Stolen: personal data (PII), employee/HR data (13,927 people) | via [DataBreaches.net](https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/)
+- 2026-12-06 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **Liberty Mutual** | Stolen: customer data, personal data (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
 - 2026-12-06 | **REPORTED** | not disclosed | ? "Greece takes tax portal offline after cyberattack on government systems" | Stolen: financial data | via [Security Affairs](https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html)
 - 2026-12-06 | **REPORTED** | not disclosed | ? "HK: Hong Kong Baptist Hospital data breaches under investigation" | Stolen: personal data (PII), health data | via [DataBreaches.net](https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/)
 - 2026-12-06 | **REPORTED** | not disclosed | **Principal Financial Group** | Stolen: customer data, financial data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (18)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (22)</summary>
 
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **42br.com** (GB, Technology) | Stolen: financial data, credentials, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/NDJici5jb21AMjAyNyBEYXRhbGVha3M=), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **Ackroyd Legal LLP** (GB, Professional Services) | Stolen: customer data, employee/HR data, government IDs, financial data (36 rows) | via [ransomware.live](https://www.ransomware.live/id/QWNrcm95ZCBMZWdhbCBMTFBAMjAyNyBEYXRhbGVha3M=), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
@@ -32,12 +33,16 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **Connective.ca** (CA, Professional Services) | Stolen: customer data, employee/HR data, health data (7,600 people) | via [ransomware.live](https://www.ransomware.live/id/Q29ubmVjdGl2ZS5jYUAyMDI3IERhdGFsZWFrcw==), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Duckor Metzger & Wynne** (GB, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Estes Express Lines** (US, Transportation) | Stolen: customer data, personal data (PII) (53.7 MB, PII) | via [RansomLook](https://www.ransomlook.io/group/emperador), [ransomware.live](https://www.ransomware.live/id/RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I=)
+- 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **Estia Health Pty Ltd** (AU, Healthcare) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/RXN0aWEgSGVhbHRoIFB0eSBMdGRAMjAyNyBEYXRhbGVha3M=)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Grebing Law** (US, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/R3JlYmluZyBMYXdAcWlsaW4=)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **Kurume Intelligence System** (JP, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/spirals), [ransomware.live](https://www.ransomware.live/id/S3VydW1lIEludGVsbGlnZW5jZSBTeXN0ZW1AU3BpcmFscw==)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - Redwire | **Mount Sinai Health System** (US, Healthcare) | Stolen: personal data (PII), health data, student records | via [ransomware.live](https://www.ransomware.live/id/TW91bnQgU2luYWkgSGVhbHRoIFN5c3RlbUBSZWR3aXJl)
+- 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Nestle** | Stolen: customer data, personal data (PII), employee/HR data, financial data (51GB) | via [RansomLook](https://www.ransomlook.io/group/emperador)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Spine Institute of Central Florida** (US, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/U3BpbmUgSW5zdGl0dXRlIG9mIENlbnRyYWwgRmxvcmlkYUBxaWxpbg==)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Sunland RV Resorts** (US, Hospitality) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/U3VubGFuZCBSViBSZXNvcnRzQHFpbGlu)
-- 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Triangle Industries** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Triangle Industries** (US, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/VHJpYW5nbGUgSW5kdXN0cmllc0BxaWxpbg==)
+- 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Belgium** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy)
+- 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Spain** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **Velocity Trade** (AU, Financial Services) | Stolen: financial data | via [ransomware.live](https://www.ransomware.live/id/VmVsb2NpdHkgVHJhZGVAMjAyNyBEYXRhbGVha3M=), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 
 </details>
@@ -648,7 +653,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-11-29
 
-- 2026-11-29 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **New Balance Japan** | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/), [DataBreaches.net](https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/)
+- 2026-11-29 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **New Balance Japan** | Stolen: customer data, personal data (PII), financial data, credentials | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/), [DataBreaches.net](https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/), [TG cyber_security_channel](https://t.me/Cyber_Security_Channel/114125)
 
 <details><summary>Claimed on leak sites / dark web / Telegram (16)</summary>
 
