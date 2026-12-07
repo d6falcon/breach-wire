@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-07 04:31 UTC** - last 14 days - 68 confirmed, 127 reported, 801 claimed
+Last run **2026-12-07 08:31 UTC** - last 14 days - 68 confirmed, 130 reported, 827 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,16 +15,45 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-07
 
 - 2026-12-07 | **REPORTED** | not disclosed | ? "Battery maker LG Energy Solution suspends global production after cyberattack - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5)
+- 2026-12-07 | **REPORTED** | not disclosed | ? "EXCLUSIVE: Bain-backed software firm WHI pulls IPO after cyberattack - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5)
 - 2026-12-07 | **REPORTED** | not disclosed | ? "EXCLUSIVE: Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5)
 - 2026-12-07 | **REPORTED** | not disclosed | ? "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5)
+- 2026-12-07 | **REPORTED** | not disclosed | ? "South Korean battery maker LGES partially resumes production after cyberattack - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5)
 - 2026-12-07 | **REPORTED** | not disclosed | ? "Transnet declares force majeure after cyber incident disrupts South African ports" | Stolen: not disclosed | via [Security Affairs](https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html)
+- 2026-12-07 | **REPORTED** | not disclosed | **LG Energy Solution** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxOSldBT1VKODZidnh3NFNvVWRzbUdfNFNNZlQ4Y2kzUjNMTGhuWFpmQ1V3ZVZFQ2RQbVdYQzJDN3lhZlJYbmZBT0VEQUhCbmRoMmYtc1dhT1pDSDFxcEc3WnBnMENGNGN1R2RHaC1kYkc1Sjc3b3JRQW5ldVNFV19nbEd4NUtmVzl5RWloYUJ3SWV0eTNKdnpoeGt3WWtHYTVwclZ3SWJJX1N1QXozVDVlOC1zX1oxWWFQUUlRb0VQTFJiVGxSSmFqZThYcw?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (4)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (30)</summary>
 
-- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **Destin Solutions Ltd** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/spirals)
-- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - soul | **Lauderdale County** | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/soul)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Champion Machinery** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Dave** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **Destin Solutions Ltd** (Professional Services) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/spirals), [ransomware.live](https://www.ransomware.live/id/RGVzdGluIFNvbHV0aW9ucyBMdGRAU3BpcmFscw==)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Elite Alliance** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Farfetch** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Global Industrial** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Hot Topic** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Kohl** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **L'Agence** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - soul | **Lauderdale County** (US, Government & Defense) | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/soul), [ransomware.live](https://www.ransomware.live/id/TGF1ZGVyZGFsZSBDb3VudHlAU291bEdyb3Vw)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Leen Bakker** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Leslie** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Living Spaces** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **LuckyVitamin** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Neiman Marcus Group, Inc** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Nycers.org** | Stolen: personal data (PII), employee/HR data, government IDs, financial data (40 GB) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **ShipMonk** | Stolen: customer data, employee/HR data (910.7 KB) | via [RansomLook](https://www.ransomlook.io/group/emperador)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Oracle** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Orlow, Orlow & Orlow, P.C** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Pro:Direct Sport** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **PTSolutions** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Repco** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Road Runner Sports** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **ShipMonk** (US, Retail & E-Commerce) | Stolen: customer data, employee/HR data (910.7 KB) | via [RansomLook](https://www.ransomlook.io/group/emperador), [ransomware.live](https://www.ransomware.live/id/U2hpcE1vbmtAZW1wZXJhZG9y)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Speedway Motors** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **The North Face** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **The Transform Group** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Thomas Technology Partners** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Tractor Supply Company** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Udo Renner & Associates** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-07 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **ZEB** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 
 </details>
 
