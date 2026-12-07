@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-06 22:51 UTC** - 53 exploited or zero-day, 59 critical or high
+Last run **2026-12-07 00:31 UTC** - 52 exploited or zero-day, 53 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,7 +12,7 @@ Last run **2026-12-06 22:51 UTC** - 53 exploited or zero-day, 59 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (53)
+## Exploited or zero-day (52)
 
 - 2026-12-05 | **EXPLOITED** (EPSS 0.5%) | CVE-2026-58072 | Veeam Service Provider Console, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 3%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
@@ -66,9 +66,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-09 | **EXPLOITED** (KEV, EPSS 20%) | CVE-2026-102895 | GPUStack, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade gpustack to 2.2.0; CISA KEV due 2026-11-12 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-102895), [Vendor advisory](https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr), [GitHub Advisory](https://github.com/advisories/GHSA-gj9m-f8ph-pmhr)
 - 2026-11-09 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-123218 | IBM Aspera Faspex, privilege escalation | Exploitation for privilege escalation \[T1068\] | Fix: apply vendor patch; limit local logon and watch for privilege escalation; CISA KEV due 2026-11-12 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123218), [Vendor advisory](https://www.ibm.com/support/pages/node/7295921)
 - 2026-11-09 | **EXPLOITED** (EPSS 0.2%) | CVE-2026-76463, CVE-2026-76464 | Cisco Campus Gateway Software | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1)
-- 2026-11-06 | **EXPLOITED** (KEV, EPSS 8%) | CVE-2026-19868 | SonicWall SonicOS SSLVPN | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-20 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-19868), [Vendor advisory](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014)
 
-## Critical and high, not known exploited (59)
+## Critical and high, not known exploited (53)
 
 <details><summary>Show</summary>
 
@@ -125,11 +124,5 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-09 | CRITICAL (EPSS 0.5%) | CVE-2026-63471 | pip/fastapi-code-generator, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade fastapi-code-generator to 0.8.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-p2mm-64f6-gmpp)
 - 2026-11-09 | CRITICAL (EPSS 0.4%) | CVE-2026-77596 | go/github.com/kubeflow/pipelines | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/kubeflow/pipelines to 0.0.0-20260909234119-62516d8c525f | via [GitHub Advisory](https://github.com/advisories/GHSA-rjr3-43j3-4q8g)
 - 2026-11-09 | CRITICAL (EPSS 0.2%) | CVE-2026-115770 | go/github.com/pocket-id/pocket-id/backend, spoofing | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pocket-id/pocket-id/backend to 0.0.0-20260727180059-43aaccd5bfac | via [GitHub Advisory](https://github.com/advisories/GHSA-rm8c-2cv8-jwf6)
-- 2026-11-06 | CRITICAL | GHSA-47w9-6r3f-938g | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260630083100-c5184be310b1 | via [GitHub Advisory](https://github.com/advisories/GHSA-47w9-6r3f-938g)
-- 2026-11-06 | CRITICAL | GHSA-9j25-mm2h-2f76 | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260626085134-124f90100640 | via [GitHub Advisory](https://github.com/advisories/GHSA-9j25-mm2h-2f76)
-- 2026-11-06 | CRITICAL | GHSA-fmc8-p6q7-75cc | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260630083100-c5184be310b1 | via [GitHub Advisory](https://github.com/advisories/GHSA-fmc8-p6q7-75cc)
-- 2026-11-06 | CRITICAL | GHSA-jpf8-86f3-wp38 | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260203144152-d1c8ba15d160 | via [GitHub Advisory](https://github.com/advisories/GHSA-jpf8-86f3-wp38)
-- 2026-11-06 | CRITICAL | GHSA-pjff-c2wc-f6jm | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260630083100-c5184be310b1 | via [GitHub Advisory](https://github.com/advisories/GHSA-pjff-c2wc-f6jm)
-- 2026-11-06 | CRITICAL | GHSA-vghh-5rfx-xhq8 | go/github.com/canonical/lxd | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/canonical/lxd to 0.0.0-20260630083100-c5184be310b1 | via [GitHub Advisory](https://github.com/advisories/GHSA-vghh-5rfx-xhq8)
 
 </details>
