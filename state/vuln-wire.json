@@ -2997,6 +2997,42 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-08",
+"title": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+"text": "## Summary\n\nThe `DiffBinary()` function in gogs/git-module passes user-controlled branch names to `git diff --full-index --binary <base> <head>` without `--end-of-options`. An attacker who pushes a branch named `--output=/path/to/target` can trigger arbitrary file writes on the server by creating a pull request.\n\n## Details\n\n### Root Cause\n\n`git-module/repo_diff.go:163-173` constructs the diff command as:\n```go\ncmd := NewCommand(\"diff\", \"--full-index\", \"--binary\", base, head)\n```\n\nWhen `head = \"--output=/path/to/target\"`, git interprets it as the `--output` option, writing diff content to an attacker-specified path.\n\n### Data Flow\n\n1. Attacker pushes branch named `--output=/tmp/pwned` via: `git update-ref 'refs/heads/--output=/tmp/pwned' HEAD && git push origin 'refs/heads/--output=/tmp/pw",
+"link": "https://github.com/advisories/GHSA-2grc-qr7q-6m36",
+"cves": [
+"CVE-2026-82401"
+],
+"nick": "",
+"product": "go/gogs.io/gogs",
+"fix": "upgrade gogs.io/gogs to 0.14.4",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Tenable",
+"date": "2026-12-08",
+"title": "Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
+"text": "102 Critical 1221 Important 0 Moderate 0 Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild. Microsoft patched 1323 CVEs in its December 2026 Patch Tuesday release, with 102 rated critical and 1221 rated as important. Our counts omitted 2 CVEs that were already addressed by Microsoft via servicing and do not require additional customer action to resolve. This month's update includes patches for 293 products and components. The following table lists the products with the most CVEs patched this month. A full list of patched products is available in the appendix. Rank Product CVE Count 1 Microsoft Office Excel 115 2 SQL Server 103 3 Microsoft Office Word 54 3 Windows Hyper-V 52 5 Visual Studio 43 6 Microsoft",
+"link": "https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693",
+"cves": [
+"CVE-2026-145693"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
