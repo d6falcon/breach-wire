@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-08 15:44 UTC** - last 14 days - 68 confirmed, 137 reported, 828 claimed
+Last run **2026-12-08 16:31 UTC** - last 14 days - 68 confirmed, 140 reported, 833 claimed
 
 | Status | Meaning |
 |---|---|
@@ -18,20 +18,28 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-08 | **CONFIRMED** | not disclosed | **Australia Post** | Stolen: customer data, employee/HR data (5 million customers) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
 - 2026-12-08 | **CONFIRMED** | not disclosed | **East Midlands Ambulance Service** | Stolen: health data | via [DataBreaches.net](https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/)
 - 2026-12-08 | **REPORTED** | not disclosed | ? "Australia's Megaport halts share trading after security incident at cloud computing platform - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMizwFBVV95cUxObXc5c2hWQm5QYmw4T256WHM2WlA5akNGTnFrX0w0VHVXcFg3ZWdnYkJlS3NvWjVzeGxUT09acEtVMW1vSTFJY2h4NUhFTV9ZS1FzME5ZN1JMQ21FOFBrb2xBNjhPNjI3cy10ZmxTeVV0dDNiYjBHUkEzTU5wdHpwaUllbjVGV3pJcWhyY2xNZ0tZeGJUQjlLRFdNTVk3WHFmeGJSRzZ1ZFduaUZnVVVOenAxSU94RU4xZlg5TGhsSTBjU2s4eEN1WFhqY0llREk?oc=5)
+- 2026-12-08 | **REPORTED** | not disclosed | ? "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack" | Stolen: not disclosed | via [The Record](https://therecord.media/agco-agriculture-company-ptx-hacked)
 - 2026-12-08 | **REPORTED** | not disclosed | ? "Fortra revokes all Cobalt Strike license keys after cyberattack" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/)
 - 2026-12-08 | **REPORTED** | Ransomware \[T1486\] | ? "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations" | Stolen: health data | via [DataBreaches.net](https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/)
 - 2026-12-08 | **REPORTED** | not disclosed | ? "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack" | Stolen: not disclosed | via [SecurityWeek](https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/)
 - 2026-12-08 | **REPORTED** | Ransomware \[T1486\] | ? "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations" | Stolen: health data | via [The Record](https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations)
 - 2026-12-08 | **REPORTED** | not disclosed | **HashiCorp Restricts Software Releases Following** | Stolen: credentials | via [SecurityWeek](https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/)
+- 2026-12-08 | **REPORTED** | not disclosed | **South Korea's Hyundai Card** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmVYVEtCdlBXMndtZThLN1Z0WmthLTBneTQ4WWI5VzF4YXVDNmJlRTZWWTZyYlNlNnVZOWp2Umx5cnpYQkZ4TXRQb3FQcWVzZWhUdmdrVE9jVzJ5d09TVGt4NjEwZDFwQW8yOTJyeGhkNTRpMUduZWpTNDhoSFdtWmhWd0x1Tk9sSGhZWGN3aDZfWHN4WU1uUkFDMDFETFhDQ1dQR1JQVk0zZGR2LUNIN3F0UXo0bnVoZ2duZkVjM1pDcTFBbjZv?oc=5)
+- 2026-12-08 | **REPORTED** | not disclosed | **South Korea's NHN Payco** | Stolen: personal data (PII) (6 million users) | via [Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaXVaeTFSRVdUbThwN2VxdWE3WVJ6Q2hrbVA2WkRKc085bUZZaXRleW82RlUzdVlGVUlRbnhiM0lZY19DYWV0MnVMQkdnOGJvSkx3ZDJFT2VJUGlic3NtVlFfRmRMTktvOVJ4c3I0cmtnVS1iSUJtX3Y3RFpMZkJwX2lKckxhTjRRYm5iemRCaXFHNDBTNFdOdVhwRlZwbkphS3poa1AyMHNoR0QzSDI4bWZkck0tOG5KVFdEREgwc2Z6dG53akxTYg?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (17)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (22)</summary>
 
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **1stmile.com** | Stolen: customer data, financial data (25.4 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **alanbiller.com** | Stolen: customer data (28.4 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **alvandigroup.com** | Stolen: customer data, health data, government IDs, financial data (26.8 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **axis.bc.ca** | Stolen: customer data, personal data (PII), health data, financial data (9.2 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **Benigar Corporación** (ES, Other) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/wallstreet), [ransomware.live](https://www.ransomware.live/id/QmVuaWdhciBDb3Jwb3JhY2nDs25AV2FsbHN0cmVldA==)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **bestlawyers.com** | Stolen: customer data, employee/HR data, financial data (52.9 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **CeCon Computer Systems GmbH** (DE, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/Q2VDb24gQ29tcHV0ZXIgU3lzdGVtcyBHbWJIQHBheWxvYWQ=)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **ceto.com** | Stolen: customer data, employee/HR data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **chs.ca** | Stolen: customer data, employee/HR data, financial data, contracts/internal docs (10.23 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 - 2026-12-08 | CLAIMED | not disclosed | **DoorDash** | Stolen: data (6.9 million records) | via [SecurityWeek](https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **dubinlawoffice.com** | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - aurora | **Energo** | Stolen: customer data, personal data (PII), employee/HR data, health data (876 GB, 8,316 accounts) | via [RansomLook](https://www.ransomlook.io/group/aurora)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **ExxonMobil** (US, Energy & Utilities) | Stolen: personal data (PII), employee/HR data (164 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [ransomware.live](https://www.ransomware.live/id/RXh4b25Nb2JpbEBXaGl0ZWFybW9y)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - kotik | **familywall.com** (GB, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/kotik), [ransomware.live](https://www.ransomware.live/id/ZmFtaWx5d2FsbC5jb21AS290aWs=)
