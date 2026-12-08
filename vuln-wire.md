@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-08 00:31 UTC** - 53 exploited or zero-day, 55 critical or high
+Last run **2026-12-08 02:24 UTC** - 53 exploited or zero-day, 55 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -72,8 +72,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 
 <details><summary>Show</summary>
 
-- 2026-12-07 | CRITICAL | CVE-2026-104088 | go/github.com/openbao/openbao, go/github.com/openbao/openbao/v2 | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/openbao/openbao/v2 to 2.6.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-rh46-vc3j-w2w3)
 - 2026-12-07 | CRITICAL | CVE-2026-64854 | go/github.com/versity/versitygw | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/versity/versitygw to 1.7.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp)
+- 2026-12-07 | CRITICAL | CVE-2026-104088 | go/github.com/openbao/openbao, go/github.com/openbao/openbao/v2 | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/openbao/openbao/v2 to 2.6.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-rh46-vc3j-w2w3)
 - 2026-12-04 | CRITICAL (EPSS 0.8%) | CVE-2026-68548 | go/github.com/xyproto/algernon, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/xyproto/algernon to 1.17.10 | via [GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
 - 2026-12-03 | CRITICAL (EPSS 0.9%) | CVE-2026-135389 | go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pion/dtls/v3 to 3.1.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
 - 2026-12-03 | CRITICAL (EPSS 0.4%) | CVE-2026-65840 | go/github.com/getfider/fider | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/getfider/fider to 0.36.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-vxjw-gv4f-vq58)
