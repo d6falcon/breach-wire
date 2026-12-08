@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-07 20:31 UTC** - 53 exploited or zero-day, 54 critical or high
+Last run **2026-12-08 00:31 UTC** - 53 exploited or zero-day, 55 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -68,11 +68,12 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-09 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-123218 | IBM Aspera Faspex, privilege escalation | Exploitation for privilege escalation \[T1068\] | Fix: apply vendor patch; limit local logon and watch for privilege escalation; CISA KEV due 2026-11-12 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123218), [Vendor advisory](https://www.ibm.com/support/pages/node/7295921)
 - 2026-11-09 | **EXPLOITED** (EPSS 0.2%) | CVE-2026-76463, CVE-2026-76464 | Cisco Campus Gateway Software | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1)
 
-## Critical and high, not known exploited (54)
+## Critical and high, not known exploited (55)
 
 <details><summary>Show</summary>
 
 - 2026-12-07 | CRITICAL | CVE-2026-104088 | go/github.com/openbao/openbao, go/github.com/openbao/openbao/v2 | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/openbao/openbao/v2 to 2.6.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-rh46-vc3j-w2w3)
+- 2026-12-07 | CRITICAL | CVE-2026-64854 | go/github.com/versity/versitygw | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/versity/versitygw to 1.7.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp)
 - 2026-12-04 | CRITICAL (EPSS 0.8%) | CVE-2026-68548 | go/github.com/xyproto/algernon, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/xyproto/algernon to 1.17.10 | via [GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
 - 2026-12-03 | CRITICAL (EPSS 0.9%) | CVE-2026-135389 | go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pion/dtls/v3 to 3.1.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
 - 2026-12-03 | CRITICAL (EPSS 0.4%) | CVE-2026-65840 | go/github.com/getfider/fider | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/getfider/fider to 0.36.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-vxjw-gv4f-vq58)
