@@ -3072,6 +3072,24 @@
 "extra_link": ""
 },
 {
+"src": "BleepingComputer",
+"date": "2026-12-09",
+"title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+"text": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+"link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+"cves": [
+"CVE-2026-145705"
+],
+"nick": "IIS2Bleed",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Rapid7",
 "date": "2026-12-09",
 "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
@@ -3118,6 +3136,24 @@
 "product": "",
 "fix": "",
 "sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Wiz",
+"date": "2026-12-09",
+"title": "NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
+"text": "Detect and mitigate NemesIIS (CVE-2026-142748): A remote code execution vulnerability in Microsoft .NET Framework runtime compilation.",
+"link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+"cves": [
+"CVE-2026-142748"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
 "kev": null,
@@ -3183,6 +3219,10 @@
 "title": ".NET Framework Remote Code Execution Vulnerability"
 },
 "CVE-2026-145693": {},
+"CVE-2026-145705": {
+"product": "Microsoft Windows 10 Version 1809",
+"title": "HTTP.sys Information Disclosure Vulnerability"
+},
 "CVE-2026-58072": {
 "product": "Veeam Service Provider Console",
 "title": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
