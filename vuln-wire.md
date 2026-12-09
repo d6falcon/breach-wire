@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-09 00:31 UTC** - 53 exploited or zero-day, 57 critical or high
+Last run **2026-12-09 01:58 UTC** - 53 exploited or zero-day, 57 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -14,7 +14,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 
 ## Exploited or zero-day (53)
 
-- 2026-12-07 | **EXPLOITED** (zero-day, KEV, EPSS 3%) | CVE-2026-145693, CVE-2026-20961 | Microsoft Exchange Server, XSS | Exploitation for client execution \[T1203\] | Fix: update the client; block untrusted files and links until patched; CISA KEV due 2026-12-10 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693), [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html), [Tenable](https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693), [Rapid7](https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026)
+- 2026-12-07 | **EXPLOITED** (zero-day, KEV, EPSS 3%) | CVE-2026-145693, CVE-2026-20961 | Microsoft Exchange Server, XSS | Exploitation for client execution \[T1203\] | Fix: update the client; block untrusted files and links until patched; CISA KEV due 2026-12-10 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693), [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html), [Rapid7](https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026), [Tenable](https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693)
 - 2026-12-05 | **EXPLOITED** (EPSS 0.5%) | CVE-2026-58072 | Veeam Service Provider Console, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 32%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-139934 | Microsoft Azure API Management (APIM) | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934), [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/)

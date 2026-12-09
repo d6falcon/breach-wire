@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-09 00:31 UTC** - last 14 days - 64 confirmed, 131 reported, 815 claimed
+Last run **2026-12-09 01:58 UTC** - last 14 days - 64 confirmed, 132 reported, 815 claimed
 
 | Status | Meaning |
 |---|---|
@@ -11,6 +11,10 @@ Last run **2026-12-09 00:31 UTC** - last 14 days - 64 confirmed, 131 reported, 8
 | CLAIMED | Ransomware leak site, dark-web forum or Telegram claim. Unverified; groups exaggerate and re-post |
 
 TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: triage hints, not attribution. "What was stolen" lists data categories and volumes only; no leaked values are copied here. `?` = company not parsed from the headline; follow the source.
+
+## 2026-12-09
+
+- 2026-12-09 | **REPORTED** | not disclosed | **Cyber-attack** | Stolen: customer data | via [BBC](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss)
 
 ## 2026-12-08
 
@@ -39,7 +43,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **1stmile.com** (SG, Retail & E-Commerce) | Stolen: customer data, financial data (25.4 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/MXN0bWlsZS5jb21AQnJhaW5DaXBoZXI=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **24hrcares.com** (US, Healthcare) | Stolen: employee/HR data, financial data (46.6 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/MjRocmNhcmVzLmNvbUBCcmFpbkNpcGhlcg==)
-- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **AAMIL Group** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **AAMIL Group** (Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play), [ransomware.live](https://www.ransomware.live/id/QUFNSUwgR3JvdXBAcGxheQ==)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **alanbiller.com** (GB) | Stolen: customer data (28.4 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/YWxhbmJpbGxlci5jb21AQnJhaW5DaXBoZXI=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **allenandallen.com** (US, Professional Services) | Stolen: customer data, employee/HR data, health data, financial data | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/YWxsZW5hbmRhbGxlbi5jb21AQnJhaW5DaXBoZXI=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **alvandigroup.com** (IR, Other) | Stolen: customer data, health data, government IDs, financial data, databases/backups (26.8 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/YWx2YW5kaWdyb3VwLmNvbUBCcmFpbkNpcGhlcg==)
@@ -48,7 +52,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **bdiplaw.com** (BD, Professional Services) | Stolen: customer data, financial data, databases/backups | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/YmRpcGxhdy5jb21AQnJhaW5DaXBoZXI=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **Benigar Corporación** (ES, Other) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/wallstreet), [ransomware.live](https://www.ransomware.live/id/QmVuaWdhciBDb3Jwb3JhY2nDs25AV2FsbHN0cmVldA==)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **bestlawyers.com** (US, Professional Services) | Stolen: customer data, employee/HR data, financial data, contracts/internal docs (52.9 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/YmVzdGxhd3llcnMuY29tQEJyYWluQ2lwaGVy)
-- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **BLS Enterprises** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **BLS Enterprises** (US) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play), [ransomware.live](https://www.ransomware.live/id/QkxTIEVudGVycHJpc2VzQHBsYXk=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **builderscapital.com** (US, Financial Services) | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/YnVpbGRlcnNjYXBpdGFsLmNvbUBCcmFpbkNpcGhlcg==)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **CeCon Computer Systems GmbH** (DE, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/Q2VDb24gQ29tcHV0ZXIgU3lzdGVtcyBHbWJIQHBheWxvYWQ=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **ceto.com** (MX, Technology) | Stolen: customer data, employee/HR data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/Y2V0by5jb21AQnJhaW5DaXBoZXI=)
@@ -75,7 +79,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Nhôm An Lập Phát** (VN, Manufacturing) | Stolen: customer data, employee/HR data, financial data, contracts/internal docs (80 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/TmjDtG0gQW4gTOG6rXAgUGjDoXRAQW9xaW4=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **SAATI Deutschland GmbH** (DE, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/U0FBVEkgRGV1dHNjaGxhbmQgR21iSEBwYXlsb2Fk)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - morpheus | **SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP** (US, Healthcare) | Stolen: customer data, personal data (PII), employee/HR data, health data (710 GB) | via [RansomLook](https://www.ransomlook.io/group/morpheus), [ransomware.live](https://www.ransomware.live/id/U0FWQU5UIENBUkUgLyBPQUsgVklFVyBMQVcgR1JPVVAgLyBHUk1URUNIIEdST1VQQG1vcnBoZXVz)
-- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Sck Contractors** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Sck Contractors** (GB, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play), [ransomware.live](https://www.ransomware.live/id/U2NrIENvbnRyYWN0b3JzQHBsYXk=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Sfera Global** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/qilin)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **SkyNet Italia** (IT, Technology) | Stolen: customer data, personal data (PII), employee/HR data, databases/backups (4.9 MB, 25,000 records) | via [RansomLook](https://www.ransomlook.io/group/emperador), [ransomware.live](https://www.ransomware.live/id/U2t5TmV0IEl0YWxpYUBlbXBlcmFkb3I=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **stridestoronto.ca** (CA, Hospitality) | Stolen: customer data, financial data (14.66 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/c3RyaWRlc3Rvcm9udG8uY2FAQnJhaW5DaXBoZXI=)
