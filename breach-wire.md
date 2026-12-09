@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-09 16:31 UTC** - last 14 days - 66 confirmed, 138 reported, 879 claimed
+Last run **2026-12-09 18:09 UTC** - last 14 days - 66 confirmed, 143 reported, 880 claimed
 
 | Status | Meaning |
 |---|---|
@@ -21,10 +21,15 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-09 | **REPORTED** | not disclosed | ? "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access" | Stolen: data (100,000 records) | via [DataBreaches.net](https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/)
 - 2026-12-09 | **REPORTED** | not disclosed | ? "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches" | Stolen: financial data | via [Dark Reading](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches)
 - 2026-12-09 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)
-- 2026-12-09 | **REPORTED** | not disclosed | **Cyber-attack** | Stolen: customer data | via [BBC](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss)
+- 2026-12-09 | **REPORTED** | not disclosed | **Britain** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU29NeUlpaVpDb2JoS0k4Qmg4T21GYW1yWlI3VmV6dkZlRjRyUDhmZmVrZHkyMDE2MjRHU2EwNEFtcjZ4amRGbDVWbTlkeG1wdW9ubDhrWWxWOHZnb3JOZVU3cWRLTmJQTzlKSVlyaDFZWGEteDlOVjVHZm5lM3Vna0wtYnRCaUNLMzVNVmFhNzk4VHR5dGpmTkkxU21qOGNqMTRVMTc2NExrUmFCcUlLMmNOOUpNWEdF?oc=5)
+- 2026-12-09 | **REPORTED** | not disclosed | **Cyber-attack** | Stolen: customer data, personal data (PII) | via [BBC](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss)
+- 2026-12-09 | **REPORTED** | not disclosed | **Hargreaves Lansdown** | Stolen: customer data, funds/crypto | via [The Register](https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649)
 - 2026-12-09 | **REPORTED** | not disclosed | **Health** | Stolen: health data | via [DataBreaches.net](https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/)
+- 2026-12-09 | **REPORTED** | not disclosed | **International Bank of Commerce** | Stolen: customer data, government IDs, financial data | via [The Record](https://therecord.media/texas-bank-cyberattack-ransomware)
+- 2026-12-09 | **REPORTED** | not disclosed | **National Australia Bank** | Stolen: financial data | via [Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUtYLUUxajZRWmZYSlRRcHUyd0tXbXpTUEQwSFJFc2FjRVFWZUdBd1NsNmNYYVhjQWxfQ2YyT3A4d3JKNUowd2lGUHhXNTM1ODZ1ZHF0UW9QQS1jUnpzZzZJUjliV0dWd3FXNXMyREtvNTJaWi1TckV3bWIzTkdzU0lSMmt4ajk5UUVZekdMVF9GZmtjeVQ4cFBtMUdxR3JYMm9uSVlyZU1sS2hhMEVxTWJLS0pOZUlKdXJ6YVlQRFpsRXZaaXplMXpRdw?oc=5)
+- 2026-12-09 | **REPORTED** | not disclosed | **UK's Hargreaves** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1psc3RzcHk4VmxRWmRoSDAxWjM1S01VaVl0d1o5SWtGM2h5S1d1MWtNMk1iRDBjS184WFFaSHJ5V1BDanM0RkNRcFFGaUdYSF9aSEpIR25XV05UUU5kRFI2ZlU3ZHVISkJ5aVBxX2VLWElwd2c0NXlxRWNzUGVoejN1ZU16RGxzWUIwWEMxLXFtbkdrUHRkY2UzOWd1UnlFUGJpamVPY1Q2TXdIRDJCV3pn?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (64)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (65)</summary>
 
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Abourametals** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Abv** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
@@ -39,8 +44,9 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Bija Industrie** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Capetown** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **City of Glendale** (US, Government & Defense) | Stolen: data (16 GB) | via [RansomLook](https://www.ransomlook.io/group/booba%20team), [ransomware.live](https://www.ransomware.live/id/Q2l0eSBvZiBHbGVuZGFsZUBCb29iYSBQcm9qZWN0)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Coming soon** | Stolen: personal data (PII), employee/HR data, financial data, contracts/internal docs (24.7 GB, 274 people) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - obsoft | **Company #7 me le co.com** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/17980)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **David Allen & Associates** | Stolen: government IDs | via [RansomLook](https://www.ransomlook.io/group/pear)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **David Allen & Associates** (US, Professional Services) | Stolen: government IDs | via [RansomLook](https://www.ransomlook.io/group/pear), [ransomware.live](https://www.ransomware.live/id/RGF2aWQgQWxsZW4gJiBBc3NvY2lhdGVzQHBlYXI=)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Dep** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Dian** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Dronetag** | Stolen: personal data (PII), employee/HR data, government IDs, credentials (46 employees) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
@@ -66,24 +72,24 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Msn** | Stolen: customer data, databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - aurora | **Murray Construction** (Manufacturing) | Stolen: employee/HR data, health data, government IDs, financial data (49 GB) | via [RansomLook](https://www.ransomlook.io/group/aurora), [ransomware.live](https://www.ransomware.live/id/TXVycmF5IENvbnN0cnVjdGlvbkBhdXJvcmE=)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - Booba Project | **Natchitoches Parish Sheriff's Office** (US, Government & Defense) | Stolen: data (2 GB) | via [ransomware.live](https://www.ransomware.live/id/TmF0Y2hpdG9jaGVzIFBhcmlzaCBTaGVyaWZmJ3MgT2ZmaWNlQEJvb2JhIFByb2plY3Q=), [RansomLook](https://www.ransomlook.io/group/booba%20team)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **New Frontier Treatment Center** | Stolen: health data (16 GB) | via [RansomLook](https://www.ransomlook.io/group/booba%20team)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **New Frontier Treatment Center** (US, Healthcare) | Stolen: health data (16 GB) | via [RansomLook](https://www.ransomlook.io/group/booba%20team), [ransomware.live](https://www.ransomware.live/id/TmV3IEZyb250aWVyIFRyZWF0bWVudCBDZW50ZXJAQm9vYmEgUHJvamVjdA==)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **Norwalk Community Health Center** | Stolen: health data (15 GB) | via [RansomLook](https://www.ransomlook.io/group/booba%20team)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **On** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Praveg Caves Jawai** | Stolen: databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Premiumfruits** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/bavacai)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **Primarschule Wilen** | Stolen: data (28 GB) | via [RansomLook](https://www.ransomlook.io/group/booba%20team)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **Primarschule Wilen** (CH, Education) | Stolen: data (28 GB) | via [RansomLook](https://www.ransomlook.io/group/booba%20team), [ransomware.live](https://www.ransomware.live/id/UHJpbWFyc2NodWxlIFdpbGVuQEJvb2JhIFByb2plY3Q=)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Qualisteel** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Quattro Group** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Quattro Group** (GB, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/UXVhdHRybyBHcm91cEBxaWxpbg==)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Radiologie et Imagerie médicale de la Capitale** (CA, Healthcare) | Stolen: customer data, health data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/UmFkaW9sb2dpZSBldCBJbWFnZXJpZSBtw6lkaWNhbGUgZGUgbGEgQ2FwaXRhbGVAaW5jcmFuc29t)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **Republic County Unified School District 109** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/booba%20team)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **Republic County Unified School District 109** (US, Education) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/booba%20team), [ransomware.live](https://www.ransomware.live/id/UmVwdWJsaWMgQ291bnR5IFVuaWZpZWQgU2Nob29sIERpc3RyaWN0IDEwOUBCb29iYSBQcm9qZWN0)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - booba team | **RGO Regionale scholengemeenschap Goeree-Overflakkee** (NL, Education) | Stolen: data (9.60 GB) | via [RansomLook](https://www.ransomlook.io/group/booba%20team), [ransomware.live](https://www.ransomware.live/id/UkdPIFJlZ2lvbmFsZSBzY2hvbGVuZ2VtZWVuc2NoYXAgR29lcmVlLU92ZXJmbGFra2VlQEJvb2JhIFByb2plY3Q=)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Ruixiang Jidian** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Servifruit** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Seznam** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Steele Memorial Medical Center** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/insomnia)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **SUPERMERCATI TOSANO CEREA S.R.L** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Taylor Life Center** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/pear)
-- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Thai Corp International** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **SUPERMERCATI TOSANO CEREA S.R.L** (IT, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/U1VQRVJNRVJDQVRJIFRPU0FOTyBDRVJFQSBTLlIuTC5AcWlsaW4=)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Taylor Life Center** (US, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/pear), [ransomware.live](https://www.ransomware.live/id/VGF5bG9yIExpZmUgQ2VudGVyQHBlYXI=)
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Thai Corp International** (VN, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/VGhhaSBDb3JwIEludGVybmF0aW9uYWxAcWlsaW4=)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **The Courier Guy** | Stolen: employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Twal Family IT Lab** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - Booba Project | **Tyler County Emergency Management** (US, Government & Defense) | Stolen: data (8 GB) | via [ransomware.live](https://www.ransomware.live/id/VHlsZXIgQ291bnR5IEVtZXJnZW5jeSBNYW5hZ2VtZW50QEJvb2JhIFByb2plY3Q=), [RansomLook](https://www.ransomlook.io/group/booba%20team)
