@@ -3017,10 +3017,47 @@
 "extra_link": ""
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-08",
+"title": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+"text": "### Impact\nUsers of `mongodb+srv://` are susceptible to a crafted SRV record (specifically its `target`) that would redirect their traffic through an attacker-controlled host. TLS does not mitigate this: the driver verifies the certificate against the host it was redirected to, which the attacker owns.\nApplications using “mongodb://” connection strings are not impacted.\n\n### Workarounds\nUse a `mongodb://` connection string with a list of hosts. This avoids SRV lookups.\nThe only other mitigation is upgrading the Node Driver to v7.8.0.\n\n### Proof of Concept\nReproducing this issue requires control of the DNS responses the driver receives. This issue cannot be triggered from the connection string or application input.\n\n1. Point an application at a `mongodb+srv://` connection string with a host",
+"link": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+"cves": [
+"CVE-2026-126837"
+],
+"nick": "",
+"product": "npm/mongodb",
+"fix": "upgrade mongodb to 7.8.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Rapid7",
+"date": "2026-12-08",
+"title": "Patch Tuesday - December 2026",
+"text": "Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is aware of public disclosure for two other vulnerabilities published today. Exchange OWA: zero-day spoofing By its very nature, Microsoft Exchange must expect to receive input from anyone anywhere on the internet. It’s a tough job at the best of times, and these are perhaps not the best of times. Mi",
+"link": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+"cves": [
+"CVE-2026-145693",
+"CVE-2026-20961"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Tenable",
 "date": "2026-12-08",
 "title": "Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
-"text": "102 Critical 1221 Important 0 Moderate 0 Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild. Microsoft patched 1323 CVEs in its December 2026 Patch Tuesday release, with 102 rated critical and 1221 rated as important. Our counts omitted 2 CVEs that were already addressed by Microsoft via servicing and do not require additional customer action to resolve. This month's update includes patches for 293 products and components. The following table lists the products with the most CVEs patched this month. A full list of patched products is available in the appendix. Rank Product CVE Count 1 Microsoft Office Excel 115 2 SQL Server 103 3 Microsoft Office Word 54 3 Windows Hyper-V 52 5 Visual Studio 43 6 Microsoft",
+"text": "102 Critical 1221 Important 0 Moderate 0 Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild. Microsoft patched 1323 CVEs in its December 2026 Patch Tuesday release, with 102 rated critical and 1221 rated as important. Our counts omitted 2 CVEs that were already addressed by Microsoft via servicing and do not require additional customer action to resolve. This month's update includes patches for 293 products and components. The following table lists the products with the most CVEs patched this month. A full list of patched products is available in the appendix. Rank Product CVE Count 1 Microsoft Office Excel 115 2 SQL Server 103 3 Microsoft Office Word 54 4 Windows Hyper-V 52 5 Visual Studio 43 6 Microsoft",
 "link": "https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693",
 "cves": [
 "CVE-2026-145693"

@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-08 20:31 UTC** - 53 exploited or zero-day, 56 critical or high
+Last run **2026-12-09 00:31 UTC** - 53 exploited or zero-day, 57 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -14,7 +14,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 
 ## Exploited or zero-day (53)
 
-- 2026-12-07 | **EXPLOITED** (zero-day, KEV, EPSS 3%) | CVE-2026-145693 | Microsoft Exchange Server, XSS | Exploitation for client execution \[T1203\] | Fix: update the client; block untrusted files and links until patched; CISA KEV due 2026-12-10 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693), [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html), [Tenable](https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693)
+- 2026-12-07 | **EXPLOITED** (zero-day, KEV, EPSS 3%) | CVE-2026-145693, CVE-2026-20961 | Microsoft Exchange Server, XSS | Exploitation for client execution \[T1203\] | Fix: update the client; block untrusted files and links until patched; CISA KEV due 2026-12-10 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693), [The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html), [Tenable](https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693), [Rapid7](https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026)
 - 2026-12-05 | **EXPLOITED** (EPSS 0.5%) | CVE-2026-58072 | Veeam Service Provider Console, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 32%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-139934 | Microsoft Azure API Management (APIM) | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934), [BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/)
@@ -68,11 +68,12 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-09 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-123218 | IBM Aspera Faspex, privilege escalation | Exploitation for privilege escalation \[T1068\] | Fix: apply vendor patch; limit local logon and watch for privilege escalation; CISA KEV due 2026-11-12 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123218), [Vendor advisory](https://www.ibm.com/support/pages/node/7295921)
 - 2026-11-09 | **EXPLOITED** (EPSS 0.2%) | CVE-2026-76463, CVE-2026-76464 | Cisco Campus Gateway Software | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1)
 
-## Critical and high, not known exploited (56)
+## Critical and high, not known exploited (57)
 
 <details><summary>Show</summary>
 
 - 2026-12-08 | CRITICAL (EPSS 0.8%) | CVE-2026-82401 | go/gogs.io/gogs | Exploit public-facing application \[T1190\] | Fix: upgrade gogs.io/gogs to 0.14.4 | via [GitHub Advisory](https://github.com/advisories/GHSA-2grc-qr7q-6m36)
+- 2026-12-08 | CRITICAL (EPSS 0.2%) | CVE-2026-126837 | npm/mongodb | Exploit public-facing application \[T1190\] | Fix: upgrade mongodb to 7.8.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-qmhq-mh7j-xr7c)
 - 2026-12-07 | CRITICAL (EPSS 1%) | CVE-2026-64854 | go/github.com/versity/versitygw | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/versity/versitygw to 1.7.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-h9jm-vfr6-ppcp)
 - 2026-12-07 | CRITICAL (EPSS 1%) | CVE-2026-104088 | go/github.com/openbao/openbao, go/github.com/openbao/openbao/v2 | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/openbao/openbao/v2 to 2.6.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-rh46-vc3j-w2w3)
 - 2026-12-04 | CRITICAL (EPSS 0.8%) | CVE-2026-68548 | go/github.com/xyproto/algernon, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/xyproto/algernon to 1.17.10 | via [GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
