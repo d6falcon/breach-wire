@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-09 01:58 UTC** - last 14 days - 64 confirmed, 132 reported, 815 claimed
+Last run **2026-12-09 04:31 UTC** - last 14 days - 64 confirmed, 134 reported, 816 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,7 +14,15 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-09
 
+- 2026-12-09 | **REPORTED** | not disclosed | ? "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself" | Stolen: customer data, personal data (PII), government IDs (5 million customers) | via [The Guardian](https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost)
+- 2026-12-09 | **REPORTED** | not disclosed | ? "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches" | Stolen: financial data | via [Dark Reading](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches)
 - 2026-12-09 | **REPORTED** | not disclosed | **Cyber-attack** | Stolen: customer data | via [BBC](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss)
+
+<details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
+
+- 2026-12-09 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Radiologie et Imagerie médicale de la Capitale** | Stolen: customer data, health data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+
+</details>
 
 ## 2026-12-08
 
@@ -80,7 +88,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **SAATI Deutschland GmbH** (DE, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/U0FBVEkgRGV1dHNjaGxhbmQgR21iSEBwYXlsb2Fk)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - morpheus | **SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP** (US, Healthcare) | Stolen: customer data, personal data (PII), employee/HR data, health data (710 GB) | via [RansomLook](https://www.ransomlook.io/group/morpheus), [ransomware.live](https://www.ransomware.live/id/U0FWQU5UIENBUkUgLyBPQUsgVklFVyBMQVcgR1JPVVAgLyBHUk1URUNIIEdST1VQQG1vcnBoZXVz)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Sck Contractors** (GB, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play), [ransomware.live](https://www.ransomware.live/id/U2NrIENvbnRyYWN0b3JzQHBsYXk=)
-- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Sfera Global** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Sfera Global** (BR, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/U2ZlcmEgR2xvYmFsQHFpbGlu)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **SkyNet Italia** (IT, Technology) | Stolen: customer data, personal data (PII), employee/HR data, databases/backups (4.9 MB, 25,000 records) | via [RansomLook](https://www.ransomlook.io/group/emperador), [ransomware.live](https://www.ransomware.live/id/U2t5TmV0IEl0YWxpYUBlbXBlcmFkb3I=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **stridestoronto.ca** (CA, Hospitality) | Stolen: customer data, financial data (14.66 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/c3RyaWRlc3Rvcm9udG8uY2FAQnJhaW5DaXBoZXI=)
 - 2026-12-08 | CLAIMED | Exfiltration + extortion \[T1657\] - vortex | **Tolmar Pharmaceuticals** (US, Healthcare) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vortex), [ransomware.live](https://www.ransomware.live/id/VG9sbWFyIFBoYXJtYWNldXRpY2Fsc0BWb3J0ZXg=)
