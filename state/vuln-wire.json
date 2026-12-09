@@ -3072,6 +3072,42 @@
 "extra_link": ""
 },
 {
+"src": "Rapid7",
+"date": "2026-12-09",
+"title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+"text": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the web application, without user interaction. The issue is in the ASP.NET runtime compilation pipeline rather than a specific application. Microsoft notes that third-party applications and frameworks that use this pipeline may also be affected. Microsoft's CVE FAQ states that .NET 5+ and .NET Core are not ",
+"link": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+"cves": [
+"CVE-2026-142748"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Tenable",
+"date": "2026-12-09",
+"title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+"text": "NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild. Key Takeaways CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Microsoft.NET Framework, reachable through IIS. Proofs-of-concept are public, and watchTowr and Searchlight Cyber report exploitation attempts in the wild, though Microsoft and CISA do not list it as exploited. Microsoft patched it on December 8 as part of its December 2026 Patch Tuesday release. Background Tenable's Research Special Operations (RSO) team has compiled this blog t",
+"link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+"cves": [
+"CVE-2026-142748"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-09",
 "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
@@ -3141,6 +3177,10 @@
 "CVE-2026-136441": {
 "product": "Bytebase DBHub",
 "title": "Bytebase DBHub MCP Incorrect Authorization Authentication Bypass Vulnerability"
+},
+"CVE-2026-142748": {
+"product": "Microsoft .NET Framework 3.5",
+"title": ".NET Framework Remote Code Execution Vulnerability"
 },
 "CVE-2026-145693": {},
 "CVE-2026-58072": {
