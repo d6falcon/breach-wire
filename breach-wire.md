@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-10 08:56 UTC** - last 14 days - 61 confirmed, 136 reported, 875 claimed
+Last run **2026-12-10 12:31 UTC** - last 14 days - 61 confirmed, 137 reported, 904 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,31 +15,61 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-10
 
 - 2026-12-10 | **REPORTED** | not disclosed | ? "Unemployment insurance websites down in several US states after suspected cyberattack - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5)
+- 2026-12-10 | **REPORTED** | not disclosed | **Singapore's Changi Airport** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmVWV2wtU3hxd0lQUFc5cjBxS1JLZVdTMUR2M3Mtc0Roa3kwQ0d5Zy1Cb2FNZEpTUnFJcGlXOTB4OF9Ba3NJYXNEeXFPWklsVXhIZ3NMd1RYRl91ekZqVU5EUU5wd25qTlQzZEQ1MXpBRlM3Rm1EdzVCbWJjM2k1a2pxNlhUdU8zOVh0cGwwSnJoV2Y3U3oxQ2pNZTlIRndXQnRHN0xoczFxX2xqM3RUMm9rN3FKMkgzQ0E?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (22)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (51)</summary>
 
-- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **Al Taiseer Aluminium** | Stolen: employee/HR data, health data | via [RansomLook](https://www.ransomlook.io/group/wallstreet)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **Al Taiseer Aluminium** (SA, Manufacturing) | Stolen: employee/HR data, health data | via [RansomLook](https://www.ransomlook.io/group/wallstreet), [ransomware.live](https://www.ransomware.live/id/QWwgVGFpc2VlciBBbHVtaW5pdW1AV2FsbHN0cmVldA==)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **Binh Duong Lottery** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/orova)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - genesis | **Bio Security** (US, Healthcare) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/genesis), [ransomware.live](https://www.ransomware.live/id/QmlvIFNlY3VyaXR5QGdlbmVzaXM=)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **BODUM** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Cartiera di Galliera** | Stolen: employee/HR data (38 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Clickbus** (BR, Transportation) | Stolen: customer data, personal data (PII), financial data, funds/crypto (148 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [ransomware.live](https://www.ransomware.live/id/Q2xpY2tidXNAV2hpdGVhcm1vcg==)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #357** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #358** | Stolen: personal data (PII) | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #359** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #360** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #361** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #362** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #363** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #364** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #365** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #366** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #367** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #368** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #369** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #370** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #371** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #372** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #373** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #374** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #375** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #376** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #377** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #378** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #379** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Company #380** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **GrinOn Industries** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/orova)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Intmed** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/rhysida)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Kompanero Data Breach** (IN) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/S29tcGFuZXJvIERhdGEgQnJlYWNoQEhZRkxPQ0s=)
-- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Management, Engineering & Contracting Kinshasa** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/hyflock)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Management, Engineering & Contracting Kinshasa** (CD, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/TWFuYWdlbWVudCwgRW5naW5lZXJpbmcgJiBDb250cmFjdGluZyBLaW5zaGFzYUBIWUZMT0NL)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **Mayer, Graff & Wallace, LLP** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/orova)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Measurabl, Inc** | Stolen: customer data, employee/HR data, credentials, databases/backups (537 records) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
-- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Mexican Ministry of Energy** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Mekalerun** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Mexican Ministry of Energy** (MX, Government & Defense) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/TWV4aWNhbiBNaW5pc3RyeSBvZiBFbmVyZ3lASFlGTE9DSw==)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - space bears | **Muras Baker Jones Limited** (GB, Retail & E-Commerce) | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/space%20bears), [ransomware.live](https://www.ransomware.live/id/TXVyYXMgQmFrZXIgSm9uZXMgTGltaXRlZEBzcGFjZWJlYXJz)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **mypowellfirm.com** (US, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup), [ransomware.live](https://www.ransomware.live/id/bXlwb3dlbGxmaXJtLmNvbUBTY2FybGV0dGdyb3Vw)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Pacific Capital** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **PT. Royal Sutan Agung** (ID, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/orova), [ransomware.live](https://www.ransomware.live/id/UFQuIFJveWFsIFN1dGFuIEFndW5nQE9yb3Zh)
-- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **Regus** | Stolen: personal data (PII), employee/HR data, government IDs (20,015 employees) | via [RansomLook](https://www.ransomlook.io/group/takahashi)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **Regus** (GB, Professional Services) | Stolen: personal data (PII), employee/HR data, government IDs (20,015 employees) | via [RansomLook](https://www.ransomlook.io/group/takahashi), [ransomware.live](https://www.ransomware.live/id/UmVndXNAdGFrYWhhc2hp)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Schmid Handels** | Stolen: employee/HR data (1,234 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **SG Consultants** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/vexy)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **SinoPhytoMed** | Stolen: personal data (PII) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
-- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **smalticeram.it** | Stolen: financial data (422 GB) | via [RansomLook](https://www.ransomlook.io/group/m3rx)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **smalticeram.it** (IT, Manufacturing) | Stolen: financial data (422 GB) | via [RansomLook](https://www.ransomlook.io/group/m3rx), [ransomware.live](https://www.ransomware.live/id/c21hbHRpY2VyYW0uaXRAbTNyeA==)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **St. Louis Injury Attorneys** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/orova)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Table Rock** | Stolen: customer data, personal data (PII), employee/HR data, government IDs (440 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - genesis | **Trillium PC** (US, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/genesis), [ransomware.live](https://www.ransomware.live/id/VHJpbGxpdW0gUENAZ2VuZXNpcw==)
-- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **World Class Industries** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/wallstreet)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **World Class Industries** (US, Other) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/wallstreet), [ransomware.live](https://www.ransomware.live/id/V29ybGQgQ2xhc3MgSW5kdXN0cmllc0BXYWxsc3RyZWV0)
 
 </details>
 
