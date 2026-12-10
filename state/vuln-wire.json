@@ -3327,6 +3327,85 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-10",
+"title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+"text": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342",
+"cves": [
+"CVE-2026-0342"
+],
+"nick": "",
+"product": "Palo Alto Networks PAN-OS",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-24",
+"ransomware": false
+},
+"extra_link": "https://security.paloaltonetworks.com/CVE-2026-0342"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-10",
+"title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+"text": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858",
+"cves": [
+"CVE-2026-136858"
+],
+"nick": "",
+"product": "JetBrains TeamCity",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-13",
+"ransomware": false
+},
+"extra_link": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-10",
+"title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+"text": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577",
+"cves": [
+"CVE-2026-147577"
+],
+"nick": "",
+"product": "Fortinet FortiAnalyzer and FortiManager",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-13",
+"ransomware": false
+},
+"extra_link": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+},
+{
+"src": "Tenable",
+"date": "2026-12-10",
+"title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
+"text": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package. Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters. According to Tenable data on PHP2Shell, HTTP2Shell, and Log4Shell, roughly half of detected assets were still detected 30 days later. Organizations that closed their exposure quickly had three things in common: continuous asset visibility, clear owners, and compensating controls that bought time. What I wrote in 2021 In December 2021, I wrote that the hardest question in secur",
+"link": "https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong",
+"cves": [],
+"nick": "Log4Shell",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-10",
 "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
