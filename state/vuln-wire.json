@@ -2,235 +2,6 @@
 "observations": [
 {
 "src": "CISA KEV",
-"date": "2026-11-09",
-"title": "GPUStack Improper Authentication Vulnerability",
-"text": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-102895",
-"cves": [
-"CVE-2026-102895"
-],
-"nick": "",
-"product": "GPUStack",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-12",
-"ransomware": false
-},
-"extra_link": "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr"
-},
-{
-"src": "CISA KEV",
-"date": "2026-11-09",
-"title": "SignalWire FreeSwitch Code Injection Vulnerability",
-"text": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-116779",
-"cves": [
-"CVE-2026-116779"
-],
-"nick": "",
-"product": "SignalWire FreeSwitch",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-12",
-"ransomware": false
-},
-"extra_link": "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p"
-},
-{
-"src": "CISA KEV",
-"date": "2026-11-09",
-"title": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-"text": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123158",
-"cves": [
-"CVE-2026-123158"
-],
-"nick": "",
-"product": "OpenBSD OpenSSH",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-12",
-"ransomware": false
-},
-"extra_link": "https://www.openssh.org/releasenotes.html"
-},
-{
-"src": "CISA KEV",
-"date": "2026-11-09",
-"title": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-"text": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123218",
-"cves": [
-"CVE-2026-123218"
-],
-"nick": "",
-"product": "IBM Aspera Faspex",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-11-12",
-"ransomware": false
-},
-"extra_link": "https://www.ibm.com/support/pages/node/7295921"
-},
-{
-"src": "Cisco PSIRT",
-"date": "2026-11-09",
-"title": "Cisco Meraki Security Hardening Release: October 2026",
-"text": "As part of Cisco's ongoing commitment to proactive security and product quality, engineering teams conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities. These vulnerabilities were found during internal testing and are not known to be actively exploited. To assist customers in patching and streamline the disclosure process, Cisco has grouped these issues by their underlying vulnerability class — Common Weakness Enumeration (CWE) — and assigned a single Common Vulnerabilities and Exposures identifier (CVE ID) to each CWE grouping. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is avai",
-"link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
-"cves": [
-"CVE-2026-76463",
-"CVE-2026-76464"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-09",
-"title": "fastapi-code-generator: Import-time RCE via response status-code key -> unescaped @app.get(..., responses={...}) dict",
-"text": "### Summary\n\nfastapi-code-generator (koxudaxi) emits an operation's extra responses into the route decorator's responses={...} dict, using each response's status-code key as a single-quoted string literal without escaping the '. A ' in a status-code key closes the dict-key string and, via concatenation, injects a live expression that the decorator argument evaluates when main.py is imported (the ASGI server imports it at startup) -- code execution, no request. The status-code key is a pure data field. Verified on\nfastapi-code-generator 0.8.0 / Python 3 / FastAPI.\n\n### Details\n\n```python\n@app.get(\n '/u', response_model=None,\n responses={\n '404' + (__import__(\"os\").system('…') or \"\") + 'x': {'model': Thing}\n },\n)\ndef get_thing() -> None:\n pass\n```\n\nThe responses={...} dict is emitted only wh",
-"link": "https://github.com/advisories/GHSA-6xmv-cjr5-w3q8",
-"cves": [
-"CVE-2026-63469"
-],
-"nick": "",
-"product": "pip/fastapi-code-generator",
-"fix": "upgrade fastapi-code-generator to 0.8.1",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-09",
-"title": "GPUStack: Authentication bypass via trusted loopback source (reverse-proxy TCP peer or X-GPUStack-Real-IP header) grants unauthenticated admin",
-"text": "### Impact\n\nIn GPUStack before v2.2.0, `get_current_user` (in `gpustack/api/auth.py`) promotes any request whose source is considered loopback to the built-in administrator account when `force_auth_localhost` is `False` (the default). The \"source\" is derived by `client_ip_getter`, which can be made to report `127.0.0.1` without any credentials in two ways:\n\n1. **Same-host reverse proxy (TCP peer).** In the canonical self-hosted shape —\n   GPUStack behind a same-host reverse proxy with `proxy_pass\n   http://127.0.0.1:<port>` — every remote request arrives at GPUStack with TCP\n   peer `127.0.0.1`, so the loopback auto-admin branch fires. No header or\n   credential is required. Verified end-to-end against HEAD `6bee5883`.\n2. **`X-GPUStack-Real-IP` header.** A forged `X-GPUStack-Real-IP: 127.0",
-"link": "https://github.com/advisories/GHSA-gj9m-f8ph-pmhr",
-"cves": [
-"CVE-2026-102895"
-],
-"nick": "",
-"product": "pip/gpustack",
-"fix": "upgrade gpustack to 2.2.0",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-09",
-"title": "fastapi-code-generator: Call-time RCE via operation summary -> unescaped route-handler docstring",
-"text": "### Summary\n\nfastapi-code-generator (koxudaxi) emits an operation's `summary` as the generated route handler's docstring, using a triple-quoted string without escaping `\"\"\"`. A `\"\"\"` in the summary closes the docstring and, via concatenation, injects a live expression that becomes an expression statement in the handler body -- which runs when the route handler is CALLED (the endpoint is hit). The summary is a pure data field. Verified on fastapi-code-generator 0.8.0 / Python 3 / FastAPI.\n\n### Details\n\n```python\ndef get_thing() -> None:\n (\n \"\"\"\n x\"\"\"\n + (__import__(\"os\").system('…') or \"\")\n + \"\"\"y\n \"\"\"\n )\n pass\n```\n\nThe generator post-processes with black/isort, so a syntax-breaking payload aborts generation; a valid-Python breakout (`\"\"\"+expr+\"\"\"`, kept valid with `(… or \"\")`) is written a",
-"link": "https://github.com/advisories/GHSA-h667-4jj2-cgv4",
-"cves": [
-"CVE-2026-63470"
-],
-"nick": "",
-"product": "pip/fastapi-code-generator",
-"fix": "upgrade fastapi-code-generator to 0.8.1",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-09",
-"title": "fastapi-code-generator: Import-time RCE via route path -> unescaped @app.get('...') decorator",
-"text": "### Summary\n\nfastapi-code-generator (koxudaxi) emits the OpenAPI path into the generated main.py route decorator as a single-quoted string literal (`@app.get('/u/<path>/x')`) without escaping the `'`. A `'` in the path closes the decorator string and, via concatenation, injects a live expression that the decorator argument evaluates when main.py is imported (the ASGI server imports it at startup) -- code execution, no request needed. The path is a pure data field. Verified on fastapi-code-generator 0.8.0 / Python 3 / FastAPI.\n\n### Details\n\n```python\n@app.get('/u/'+(__import__(\"os\").system('…') or \"\")+'/x', response_model=None)\ndef get_thing() -> None:\n pass\n```\n\nThe generator post-processes output with black/isort, so a syntax-breaking payload aborts generation (DoS); a valid-Python concat",
-"link": "https://github.com/advisories/GHSA-p2mm-64f6-gmpp",
-"cves": [
-"CVE-2026-63471"
-],
-"nick": "",
-"product": "pip/fastapi-code-generator",
-"fix": "upgrade fastapi-code-generator to 0.8.1",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-09",
-"title": "Kubeflow Pipelines API server lacks authorization for shared pipeline uploads",
-"text": "## Summary\n\nIn multi-user mode, the Kubeflow Pipelines API server's HTTP multipart upload endpoints (`POST /apis/v2beta1/pipelines/upload` and `POST /apis/v2beta1/pipelines/upload_version`) perform no authorization when the target namespace is empty. The authorization helper `canUploadVersionedPipeline` returns `nil`, skipping `SubjectAccessReview`, whenever the resolved namespace is the empty string (`backend/src/apiserver/server/pipeline_upload_server.go:401-403`). An empty namespace is how KFP addresses shared, cluster-wide pipelines and is the default whenever the caller omits the `namespace` query parameter, because `REQUIRE_NAMESPACE_FOR_PIPELINES` defaults to `false` and is unset in every shipped manifest. As a result, an arbitrary low-privilege tenant (or, when the API server is re",
-"link": "https://github.com/advisories/GHSA-rjr3-43j3-4q8g",
-"cves": [
-"CVE-2026-77596"
-],
-"nick": "",
-"product": "go/github.com/kubeflow/pipelines",
-"fix": "upgrade github.com/kubeflow/pipelines to 0.0.0-20260909234119-62516d8c525f",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-09",
-"title": "Pocket ID: Email verification token remains valid after address change, enabling arbitrary verified-email spoofing",
-"text": "## Summary\n\nAn authenticated Pocket ID user can request an email-verification token while their account uses an address they control, change the account email address, and then redeem the previously issued token. The token is bound only to the user ID, not to the address to which it was sent, and changing the address does not revoke outstanding tokens.\n\nAs a result, Pocket ID marks the newly supplied address as verified even though the user never proved control of it. Pocket ID subsequently returns that address with `email_verified: true` in OIDC claims. A relying party that trusts this claim for email-based account linking or provisioning can therefore link the attacker's Pocket ID identity to a victim's existing account, leading to cross-application account takeover.\n\nThis was verified a",
-"link": "https://github.com/advisories/GHSA-rm8c-2cv8-jwf6",
-"cves": [
-"CVE-2026-115770"
-],
-"nick": "",
-"product": "go/github.com/pocket-id/pocket-id/backend",
-"fix": "upgrade github.com/pocket-id/pocket-id/backend to 0.0.0-20260727180059-43aaccd5bfac",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "Palo Alto",
-"date": "2026-11-09",
-"title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-"text": "",
-"link": "https://security.paloaltonetworks.com/CVE-2026-111497",
-"cves": [
-"CVE-2026-111497"
-],
-"nick": "",
-"product": "Palo Alto Portfolio Status",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "CISA KEV",
 "date": "2026-11-10",
 "title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
 "text": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
@@ -2455,6 +2226,24 @@
 {
 "src": "GitHub Advisory",
 "date": "2026-11-30",
+"title": "Apache Struts: HTTP method restriction on action's default method not enforced",
+"text": "Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of ",
+"link": "https://github.com/advisories/GHSA-c4ww-8wjx-7f4w",
+"cves": [
+"CVE-2026-133644"
+],
+"nick": "",
+"product": "maven/org.apache.struts:struts2-core, maven/org.apache.struts:struts2-rest-plugin",
+"fix": "upgrade org.apache.struts:struts2-core to 7.5.0; upgrade org.apache.struts:struts2-rest-plugin to 7.5.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-11-30",
 "title": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
 "text": "### Impact\n\nThis is a **stored cross-site scripting (XSS)** vulnerability. An uploaded SVG can carry a `<script>` element hidden inside an internal DTD entity; the server-side sanitizer never sees it, stores the file byte-for-byte, and serves it as `image/svg+xml`, so the script executes in the site's own origin when the file URL is opened in a browser.\n\nThe SVG sanitizer `sanitize_svg_dom()` enumerates elements with `DOMXPath::query('//*')` and rejects any tag outside an allow-list, so a plain scripted SVG is correctly blocked. The check is bypassed by declaring the script inside an internal DTD entity, because `DOMDocument` is loaded **without** `LIBXML_NOENT`; libxml therefore keeps the reference as a `DOMEntityReference` node (node type 5, not an element), `//*` never returns the `<scr",
 "link": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp",
@@ -2482,6 +2271,42 @@
 "nick": "",
 "product": "pip/jupyter-mcp-server",
 "fix": "upgrade jupyter-mcp-server to 2.1.3",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-11-30",
+"title": "Apache Struts: Path-based access control bypass via action path mapping",
+"text": "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action",
+"link": "https://github.com/advisories/GHSA-mxcr-j5q5-7m98",
+"cves": [
+"CVE-2026-133642"
+],
+"nick": "",
+"product": "maven/org.apache.struts:struts2-core",
+"fix": "upgrade org.apache.struts:struts2-core to 7.5.0; upgrade org.apache.struts:struts2-core to 6.13.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-11-30",
+"title": "Apache Struts: HTTP method restriction on an action class is not enforced",
+"text": "Incorrect authorization vulnerability in Apache Struts. Struts can restrict an action to a set of HTTP methods through annotations declared either on the action class or on the action method. In Struts 6.9.0 a restriction declared only on the action class is not enforced when the action configuration names the method to be invoked, so a request that uses a method the application intended to reject is accepted and the action runs. Applications that do not use these annotations are not affected. Neither are applications that declare the restriction on the invoked method, nor actions left to the default method. Struts 6.8.0 and earlier are not affected, and no release on the 7.x maintenance line is affected.\n\nThis issue affects Apache Struts: 6.9.0.\n\nUsers are recommended to upgrade to versio",
+"link": "https://github.com/advisories/GHSA-pjj3-3jg9-6632",
+"cves": [
+"CVE-2026-133649"
+],
+"nick": "",
+"product": "maven/org.apache.struts:struts2-core",
+"fix": "upgrade org.apache.struts:struts2-core to 6.10.0",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
@@ -3174,6 +2999,48 @@
 "extra_link": "https://my.f5.com/manage/s/article/K000163963"
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-09",
+"title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+"text": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-23871",
+"cves": [
+"CVE-2026-23871"
+],
+"nick": "",
+"product": "Meta Platforms WhatsApp",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-23",
+"ransomware": false
+},
+"extra_link": "https://www.whatsapp.com/security/advisories/2026"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-09",
+"title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+"text": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52910",
+"cves": [
+"CVE-2026-52910"
+],
+"nick": "",
+"product": "Linux Kernel",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-12",
+"ransomware": false
+},
+"extra_link": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+},
+{
 "src": "GitHub Advisory",
 "date": "2026-12-09",
 "title": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
@@ -3230,6 +3097,24 @@
 {
 "src": "GitHub Advisory",
 "date": "2026-12-09",
+"title": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+"text": "### Summary\n\nIn the default configuration (double VM, validation and transformation on, no custom globals) a script could obtain a function object of the host realm. The host realm is the only one in which code can be generated from strings, so from such a function a script reaches a working `Function` constructor and runs code in the process that runs the enclave. This was confirmed with the full default pipeline at all four security levels (`STRICT`, `SECURE`, `STANDARD`, `PERMISSIVE`).\n\n### Details\n\nAll references are to v2.18.0.\n\nThe engine attributes a callable to the realm of its innermost target, looking through Proxy and bound-function layers, and creates some objects on the callable's behalf in that realm: the resolving functions it passes to a `then` when a thenable is adopted, a",
+"link": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5",
+"cves": [
+"CVE-2026-129311"
+],
+"nick": "",
+"product": "npm/@enclave-vm/core",
+"fix": "upgrade @enclave-vm/core to 2.19.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-09",
 "title": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
 "text": "### Summary\n\nhttps://github.com/agentfront/enclave/blob/05915178eec54180dbb96079f31f074b3168d49f/libs/core/src/double-vm/parent-vm-bootstrap.ts#L1139-L1144\n\nhttps://github.com/agentfront/enclave/blob/05915178eec54180dbb96079f31f074b3168d49f/libs/core/src/double-vm/parent-vm-bootstrap.ts#L860-L980\n\n`createSecureProxy` recursively re-wraps values that leak through `get` (property-access results), but does nothing for `apply` (function-call results). The handler has no `apply` trap at all, so calling a wrapped function falls through to the default `[[Call]]`, and the call's return value leaks out unwrapped. Calling `.then()` on the secure proxy returned by `callTool()` takes exactly this path, leaking a raw host Promise into the sandbox.\n\n### PoC\n\n```js\nconst gpo = ['get','Prototype','Of'].jo",
 "link": "https://github.com/advisories/GHSA-grmc-r8vw-226r",
@@ -3239,6 +3124,24 @@
 "nick": "",
 "product": "npm/enclave-vm",
 "fix": "upgrade enclave-vm to 2.15.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-09",
+"title": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+"text": "The remember-me cookie is signed with a key, together with the user name, expiry and stored password digest. This key\nwas read from `security/config.xml` in the data directory, and the release data directory ships with the key\n`geoserver`, which most installations never change. Anyone who knows the key and an administrator password digest,\nfor example from a file disclosure, could create a remember-me cookie that GeoServer accepts as an administrator\nlogin, without knowing the password.\n\nThis was reported as step 4 of an unauthenticated remote command execution chain. At the request of the CVE Numbering Authority each step of the chain is fixed separately, released in GeoServer 3.0.2:\n\n1. [CVE-2026-129244](https://github.com/geoserver/geoserver/security/advisories/GHSA-4v26-c537-jvxc): WFS",
+"link": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq",
+"cves": [
+"CVE-2026-129245"
+],
+"nick": "",
+"product": "maven/org.geoserver:gs-main",
+"fix": "upgrade org.geoserver:gs-main to 3.0.2; upgrade org.geoserver:gs-main to 2.28.6",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
@@ -3266,6 +3169,42 @@
 {
 "src": "GitHub Advisory",
 "date": "2026-12-09",
+"title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+"text": "### Summary\nThe local MCP server did not validate the Host/Origin headers on incoming requests. A malicious webpage could use a DNS rebinding attack to bypass the browser-to-localhost boundary and reach a user's local MCP server endpoint, invoking MCP tools using the server-held Personal Access Token (PAT) without the user's knowledge or consent.\n\n### Impact\nAn attacker could invoke any MCP tool exposed by the local server, including pipeline execution, workflow reruns, and rollbacks, under the identity and permissions of the victim's CircleCI PAT, without direct network access to the victim's machine beyond getting them to visit a webpage.\n\n### Patches\nFixed in [PR #171](https://github.com/CircleCI-Public/mcp-server-circleci/pull/171) (merged June 29, commit e10e4a8), which added Host/Ori",
+"link": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
+"cves": [
+"CVE-2026-95855"
+],
+"nick": "",
+"product": "npm/@circleci/mcp-server-circleci",
+"fix": "upgrade @circleci/mcp-server-circleci to 0.17.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-09",
+"title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+"text": "### Summary\nThe run_evaluation_tests tool builds a CircleCI pipeline configuration from caller-supplied input and submits it to the CircleCI API for execution. The promptFiles[].fileName parameter is declared as an unconstrained string and is interpolated, unquoted, into shell commands inside that configuration. A caller who controls fileName can inject arbitrary shell that runs in the CircleCI job, under the server's CircleCI token. In the documented \"Shared token (interim)\" remote deployment mode, the server requires no authentication, so the caller can be an unauthenticated network client.\n\n### Impact\nRemote command execution in the CircleCI runner of the configured account, reachable over the network with no credentials in the documented shared-token deployment. The injected shell runs",
+"link": "https://github.com/advisories/GHSA-m9x7-h9px-p447",
+"cves": [
+"CVE-2026-95856"
+],
+"nick": "",
+"product": "npm/@circleci/mcp-server-circleci",
+"fix": "upgrade @circleci/mcp-server-circleci to 0.16.1",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-09",
 "title": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
 "text": "### Summary\nTwo weaknesses in the code:\n1. Object property access is not sanitized properly (see `c` and `F` variable declarations)\n2. Proxy access is limited by depth of 10, which can be bypassed by accessing Function.prototype.bind many times.\n\n### Impact\nSandbox escape vulnerability in enclave-vm allows untrusted code to bypass security restrictions.\n\n**Who is impacted:** Any application using enclave-vm to execute untrusted code in a sandboxed environment.\n\n**Severity:** The sandbox was bypassed, potentially allowing arbitrary code execution outside the sandbox.\n\n### Proof of Concept\n```javascript\nconst c = String.fromCharCode(99,111,110,115,116,114,117,99,116,111,114);\nlet f = callTool('users.bulkGet', {\n  \"ids\": [\n    \"usr_001\",\n    \"usr_002\",\n    \"usr_003\"\n  ]\n}).then;\nf = f.bind; f",
 "link": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52",
@@ -3276,6 +3215,24 @@
 "product": "npm/@enclave-vm/core",
 "fix": "upgrade @enclave-vm/core to 2.15.1",
 "sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Palo Alto",
+"date": "2026-12-09",
+"title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+"text": "",
+"link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+"cves": [
+"CVE-2026-0342"
+],
+"nick": "",
+"product": "Palo Alto PAN-OS",
+"fix": "",
+"sev": "HIGH",
 "zeroday": false,
 "exploited": false,
 "kev": null,
@@ -3330,6 +3287,24 @@
 "sev": "",
 "zeroday": false,
 "exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Unit 42",
+"date": "2026-12-09",
+"title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+"text": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
+"link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+"cves": [
+"CVE-2026-142748"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
 "kev": null,
 "extra_link": ""
 },
@@ -3420,10 +3395,6 @@
 "title": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
 },
 "CVE-2026-61580": {},
-"CVE-2026-76463": {
-"product": "Cisco Campus Gateway Software",
-"title": "Cisco Meraki Security Hardening Release: October 2026 - Improper Access Control Vulnerabilities"
-},
 "CVE-2026-90436": {
 "product": "Apache Axis 1.x (EOL)",
 "title": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exceptionName"
