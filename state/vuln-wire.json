@@ -2952,7 +2952,7 @@
 "exploited": true,
 "kev": {
 "due": "2026-12-12",
-"ransomware": false
+"ransomware": true
 },
 "extra_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
 },
@@ -3221,24 +3221,6 @@
 "extra_link": ""
 },
 {
-"src": "Palo Alto",
-"date": "2026-12-09",
-"title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-"text": "",
-"link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-"cves": [
-"CVE-2026-0342"
-],
-"nick": "",
-"product": "Palo Alto PAN-OS",
-"fix": "",
-"sev": "HIGH",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "Rapid7",
 "date": "2026-12-09",
 "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
@@ -3291,24 +3273,6 @@
 "extra_link": ""
 },
 {
-"src": "Unit 42",
-"date": "2026-12-09",
-"title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-"text": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
-"link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-"cves": [
-"CVE-2026-142748"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "Wiz",
 "date": "2026-12-09",
 "title": "NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
@@ -3346,6 +3310,27 @@
 "ransomware": false
 },
 "extra_link": "https://security.paloaltonetworks.com/CVE-2026-0342"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-10",
+"title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+"text": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519",
+"cves": [
+"CVE-2026-105519"
+],
+"nick": "",
+"product": "Microsoft Windows",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-13",
+"ransomware": false
+},
+"extra_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
 },
 {
 "src": "CISA KEV",
@@ -3390,6 +3375,24 @@
 "extra_link": "https://www.fortiguard.com/psirt/FG-IR-26-290"
 },
 {
+"src": "Palo Alto",
+"date": "2026-12-10",
+"title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+"text": "",
+"link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+"cves": [
+"CVE-2026-0342"
+],
+"nick": "",
+"product": "Palo Alto PAN-OS",
+"fix": "",
+"sev": "HIGH",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Tenable",
 "date": "2026-12-10",
 "title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
@@ -3402,6 +3405,24 @@
 "sev": "",
 "zeroday": false,
 "exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-10",
+"title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+"text": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+"link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+"cves": [
+"CVE-2026-147577"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
 "kev": null,
 "extra_link": ""
 },
@@ -3436,6 +3457,42 @@
 "product": "",
 "fix": "",
 "sev": "MEDIUM",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-10",
+"title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+"text": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+"link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+"cves": [
+"CVE-2026-0342"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "HIGH",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Unit 42",
+"date": "2026-12-10",
+"title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+"text": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
+"link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+"cves": [
+"CVE-2026-142748"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
 "zeroday": false,
 "exploited": true,
 "kev": null,
