@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-10 08:31 UTC** - last 14 days - 61 confirmed, 136 reported, 874 claimed
+Last run **2026-12-10 08:56 UTC** - last 14 days - 61 confirmed, 136 reported, 875 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,11 +16,12 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-10 | **REPORTED** | not disclosed | ? "Unemployment insurance websites down in several US states after suspected cyberattack - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (21)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (22)</summary>
 
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **Al Taiseer Aluminium** | Stolen: employee/HR data, health data | via [RansomLook](https://www.ransomlook.io/group/wallstreet)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - genesis | **Bio Security** (US, Healthcare) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/genesis), [ransomware.live](https://www.ransomware.live/id/QmlvIFNlY3VyaXR5QGdlbmVzaXM=)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **BODUM** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Cartiera di Galliera** | Stolen: employee/HR data (38 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Clickbus** (BR, Transportation) | Stolen: customer data, personal data (PII), financial data, funds/crypto (148 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [ransomware.live](https://www.ransomware.live/id/Q2xpY2tidXNAV2hpdGVhcm1vcg==)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **GrinOn Industries** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/orova)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Kompanero Data Breach** (IN) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/S29tcGFuZXJvIERhdGEgQnJlYWNoQEhZRkxPQ0s=)
