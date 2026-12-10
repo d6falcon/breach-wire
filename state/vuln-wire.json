@@ -3260,7 +3260,7 @@
 "src": "Tenable",
 "date": "2026-12-09",
 "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
-"text": "NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild. Change log Update December 9: Added reports of in-the-wild exploitation and post-exploitation activity, CISA's addition of CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) catalog, the reclassification to Vulnerability of Concern and Tenable's product statement. Click here to review the change log history Update December 9: Added reports of in-the-wild exploitation and post-exploitation activity, CISA's addition of CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) catalog, the reclassif",
+"text": "NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild. Change log Update December 9: Added a question about IIS2Bleed (CVE-2026-145705), a separate HTTP.sys vulnerability that Microsoft also patched on December 8. Also added Bitdefender's report of attempted ransomware deployments, including Mallox, and its note on the legacy path handling setting. Click here to review the change log history Update December 9: Added a question about IIS2Bleed (CVE-2026-145705), a separate HTTP.sys vulnerability that Microsoft also patched on December 8. Also added Bitdefender's r",
 "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
 "cves": [
 "CVE-2026-142748"
@@ -3268,7 +3268,7 @@
 "nick": "",
 "product": "",
 "fix": "",
-"sev": "CRITICAL",
+"sev": "HIGH",
 "zeroday": false,
 "exploited": true,
 "kev": null,
@@ -3323,6 +3323,42 @@
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-10",
+"title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+"text": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+"link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+"cves": [
+"CVE-2026-144435"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-10",
+"title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+"text": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+"cves": [
+"CVE-2026-131530"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "MEDIUM",
+"zeroday": false,
+"exploited": true,
 "kev": null,
 "extra_link": ""
 }
