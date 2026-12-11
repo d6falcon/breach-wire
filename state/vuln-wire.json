@@ -3123,24 +3123,6 @@
 "extra_link": "https://www.fortiguard.com/psirt/FG-IR-26-290"
 },
 {
-"src": "Palo Alto",
-"date": "2026-12-10",
-"title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-"text": "",
-"link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-"cves": [
-"CVE-2026-0342"
-],
-"nick": "",
-"product": "Palo Alto PAN-OS",
-"fix": "",
-"sev": "HIGH",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "Tenable",
 "date": "2026-12-10",
 "title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
@@ -3301,6 +3283,42 @@
 "extra_link": ""
 },
 {
+"src": "Palo Alto",
+"date": "2026-12-11",
+"title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+"text": "",
+"link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+"cves": [
+"CVE-2026-0342"
+],
+"nick": "",
+"product": "Palo Alto PAN-OS",
+"fix": "",
+"sev": "HIGH",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Rapid7",
+"date": "2026-12-11",
+"title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+"text": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments. Rapid7’s existing behavioral detections identified and escalated this activity from day zero without requiring CVE-specific rule updates. Across more than 80 customer incidents, detections including Webshell - Discovery and User Enumeration , Webshell - IIS Spawns CMD For Reconnaissance , and Webshell - Commands Launched by Webserver surfaced post-exploitation ",
+"link": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+"cves": [
+"CVE-2026-142748"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Tenable",
 "date": "2026-12-11",
 "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
@@ -3351,6 +3369,43 @@
 "sev": "HIGH",
 "zeroday": false,
 "exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Unit 42",
+"date": "2026-12-11",
+"title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+"text": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .",
+"link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+"cves": [
+"CVE-2026-142748",
+"CVE-2026-145705"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Wiz",
+"date": "2026-12-11",
+"title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor",
+"text": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
+"link": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
+"cves": [
+"CVE-2026-142748"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
 "kev": null,
 "extra_link": ""
 }
