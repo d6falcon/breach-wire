@@ -3321,6 +3321,24 @@
 {
 "src": "The Hacker News",
 "date": "2026-12-11",
+"title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+"text": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+"link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+"cves": [
+"CVE-2026-145705"
+],
+"nick": "IIS2Bleed",
+"product": "",
+"fix": "",
+"sev": "HIGH",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-11",
 "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
 "text": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
 "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
