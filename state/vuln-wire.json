@@ -3020,6 +3020,25 @@
 "extra_link": ""
 },
 {
+"src": "Wiz",
+"date": "2026-12-09",
+"title": "NemesIIS and IIS2Bleed - IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
+"text": "Detect and mitigate NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and CVE-2026-105519: IIS and ASP.NET vulnerabilities targeted in the wild.",
+"link": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+"cves": [
+"CVE-2026-142748",
+"CVE-2026-145705"
+],
+"nick": "IIS2Bleed",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "CISA KEV",
 "date": "2026-12-10",
 "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
