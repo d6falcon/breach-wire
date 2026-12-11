@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-11 04:31 UTC** - last 14 days - 62 confirmed, 146 reported, 907 claimed
+Last run **2026-12-11 06:00 UTC** - last 14 days - 62 confirmed, 146 reported, 908 claimed
 
 | Status | Meaning |
 |---|---|
@@ -17,19 +17,20 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-11 | **CONFIRMED** | not disclosed | ? "Government investigating breach appearing to expose royals and ex-PMs' passports" | Stolen: government IDs | via [BBC](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
 - 2026-12-11 | **REPORTED** | not disclosed | ? "Australia PM to meet AI CEOs as cyberattack surge threatens economy - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (11)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (12)</summary>
 
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **AP Dermatology** | Stolen: customer data, employee/HR data, health data, financial data (84,982 records) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Florida Financial Advisors** | Stolen: customer data, employee/HR data, government IDs, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **AP Dermatology** (US, Healthcare) | Stolen: customer data, employee/HR data, health data, financial data (84,982 records) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/QVAgRGVybWF0b2xvZ3lAMjAyNyBEYXRhbGVha3M=)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Florida Financial Advisors** (US, Financial Services) | Stolen: customer data, employee/HR data, government IDs, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/RmxvcmlkYSBGaW5hbmNpYWwgQWR2aXNvcnNAMjAyNyBEYXRhbGVha3M=)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - the cabal | **Fnatic** | Stolen: data (149.5 MB) | via [RansomLook](https://www.ransomlook.io/group/the%20cabal)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - alduin | **FreedomTo - 1K** | Stolen: customer data, personal data (PII) | via [RansomLook](https://www.ransomlook.io/group/alduin)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Lendistry** | Stolen: customer data, government IDs, financial data (3,893 records) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Lendistry** (US, Financial Services) | Stolen: customer data, government IDs, financial data (3,893 records) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/TGVuZGlzdHJ5QDIwMjcgRGF0YWxlYWtz)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Markel** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **McCready Law** | Stolen: customer data, personal data (PII), health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NMCV Business** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Sellers Dorsey** | Stolen: customer data, personal data (PII), employee/HR data, health data (1,609 rows) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **McCready Law** (Professional Services) | Stolen: customer data, personal data (PII), health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/TWNDcmVhZHkgTGF3QDIwMjcgRGF0YWxlYWtz)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NMCV Business** (US) | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/Tk1DViBCdXNpbmVzc0BpbmNyYW5zb20=)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Sellers Dorsey** (Professional Services) | Stolen: customer data, personal data (PII), employee/HR data, health data (1,609 rows) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/U2VsbGVycyBEb3JzZXlAMjAyNyBEYXRhbGVha3M=)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Trucordia** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Wolfsdorf Rosenthal** | Stolen: customer data, employee/HR data, health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Ziegler** | Stolen: customer data, employee/HR data, financial data, credentials | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Wolfsdorf Rosenthal** (DE, Professional Services) | Stolen: customer data, employee/HR data, health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/V29sZnNkb3JmIFJvc2VudGhhbEAyMDI3IERhdGFsZWFrcw==)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Ziegler** (CH, Professional Services) | Stolen: customer data, employee/HR data, financial data, credentials | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/WmllZ2xlckAyMDI3IERhdGFsZWFrcw==)
 
 </details>
 
