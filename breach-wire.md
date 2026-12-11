@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-11 00:31 UTC** - last 14 days - 61 confirmed, 143 reported, 904 claimed
+Last run **2026-12-11 04:31 UTC** - last 14 days - 62 confirmed, 146 reported, 907 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,13 +14,16 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-11
 
+- 2026-12-11 | **CONFIRMED** | not disclosed | ? "Government investigating breach appearing to expose royals and ex-PMs' passports" | Stolen: government IDs | via [BBC](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+- 2026-12-11 | **REPORTED** | not disclosed | ? "Australia PM to meet AI CEOs as cyberattack surge threatens economy - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (10)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (11)</summary>
 
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **AP Dermatology** | Stolen: customer data, employee/HR data, health data, financial data (84,982 records) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Florida Financial Advisors** | Stolen: customer data, employee/HR data, government IDs, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Labcorp Holdings Inc** | Stolen: employee/HR data, health data, government IDs, credentials (52 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - alduin | **FreedomTo - 1K** | Stolen: customer data, personal data (PII) | via [RansomLook](https://www.ransomlook.io/group/alduin)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Lendistry** | Stolen: customer data, government IDs, financial data (3,893 records) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Markel** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **McCready Law** | Stolen: customer data, personal data (PII), health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NMCV Business** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Sellers Dorsey** | Stolen: customer data, personal data (PII), employee/HR data, health data (1,609 rows) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
@@ -36,6 +39,8 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-10 | **REPORTED** | not disclosed | ? "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments" | Stolen: health data, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/)
 - 2026-12-10 | **REPORTED** | Ransomware \[T1486\] | ? "Exposed ransomware server reveals 238 compromised FortiGate firewalls" | Stolen: credentials | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
 - 2026-12-10 | **REPORTED** | not disclosed | ? "FBI data breach exposed personal information of 100,000 people, lawmaker says" | Stolen: personal data (PII) (100,000 people) | via [TechCrunch](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/)
+- 2026-12-10 | **REPORTED** | not disclosed | ? "Foreign adversary hacked two US Cyber Command networks, NBC reports - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFIwWjJkNkpMZHE5OThqYWVRXzc4dEpTa09oT0J2MjgxWDc3eTJ6VlpwV1NJemxFNXdkMzV3ZG42a3NMSUNZLW83LXhwQ0FUMlVXTlBibWVjbUF3Z0h1Um9PaldaNlRTRkcwbFlaR2piakl2V1paRExVREtUaGxnNWtPeUdzQjNMVkRsekZ3MlpiMmpOUWstekNJNWMwYXg4SDVZQzZaUEIxNzYx?oc=5)
+- 2026-12-10 | **REPORTED** | not disclosed | ? "Hack of FBI jobs portal compromised personal information on at least 100,000 people, lawmaker says - AP News" | Stolen: personal data (PII) (100,000 people) | via [AP](https://news.google.com/rss/articles/CBMiowFBVV95cUxORTYzRnMyWlQzUjlFTFhPNzNlNzRmMU43UVhVZ1BlY09pWWF4VXpjU3NTMVBGV1VOU1F3UkRDMmlfUVViYUl0NHVWd09xSWVLaEhlZmZ4SEdFT2NlUHBtaWYxRTlFMmNWaVg3SXZpSDhJV3B4T29xcV9nN0VLY3hyOHd5UURMVzdjTFJQRWZRVDJkS2w3VDBuOHB3MXNETTlMYy1r?oc=5)
 - 2026-12-10 | **REPORTED** | not disclosed | ? "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says - AP News" | Stolen: personal data (PII) (100,000 people) | via [AP](https://news.google.com/rss/articles/CBMiowFBVV95cUxORTYzRnMyWlQzUjlFTFhPNzNlNzRmMU43UVhVZ1BlY09pWWF4VXpjU3NTMVBGV1VOU1F3UkRDMmlfUVViYUl0NHVWd09xSWVLaEhlZmZ4SEdFT2NlUHBtaWYxRTlFMmNWaVg3SXZpSDhJV3B4T29xcV9nN0VLY3hyOHd5UURMVzdjTFJQRWZRVDJkS2w3VDBuOHB3MXNETTlMYy1r?oc=5)
 - 2026-12-10 | **REPORTED** | not disclosed | ? "Major Australian grocery chain takes down online platforms following cyber incident" | Stolen: not disclosed | via [The Record](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
 - 2026-12-10 | **REPORTED** | not disclosed | ? "Raskin demands answers from FBI director over hacks that compromised sensitive data" | Stolen: not disclosed | via [The Record](https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches)
@@ -45,7 +50,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-10 | **REPORTED** | not disclosed | **ShinyHunters FBI** | Stolen: personal data (PII) (100,000 people) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/)
 - 2026-12-10 | **REPORTED** | not disclosed | **Singapore's Changi Airport** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmVWV2wtU3hxd0lQUFc5cjBxS1JLZVdTMUR2M3Mtc0Roa3kwQ0d5Zy1Cb2FNZEpTUnFJcGlXOTB4OF9Ba3NJYXNEeXFPWklsVXhIZ3NMd1RYRl91ekZqVU5EUU5wd25qTlQzZEQ1MXpBRlM3Rm1EdzVCbWJjM2k1a2pxNlhUdU8zOVh0cGwwSnJoV2Y3U3oxQ2pNZTlIRndXQnRHN0xoczFxX2xqM3RUMm9rN3FKMkgzQ0E?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (80)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (82)</summary>
 
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - leaknet | **797 GB on a Napkin: A Full Breakdown of the doTERRA Hack** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/leaknet)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **Al Taiseer Aluminium** (SA, Manufacturing) | Stolen: employee/HR data, health data | via [RansomLook](https://www.ransomlook.io/group/wallstreet), [ransomware.live](https://www.ransomware.live/id/QWwgVGFpc2VlciBBbHVtaW5pdW1AV2FsbHN0cmVldA==), [TG RansomFeedNews](https://t.me/RansomFeedNews/18015)
@@ -87,6 +92,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **Crypto Exchange** (SG, Financial Services) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q3J5cHRvIEV4Y2hhbmdlQHZlbjBt)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **Escambia River Electric Cooperative** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/metaencryptor)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Farah & Farah** (US, Professional Services) | Stolen: customer data, personal data (PII), health data, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/RmFyYWggJiBGYXJhaEAyMDI3IERhdGFsZWFrcw==)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - Alduin | **FreedomTo** | Stolen: customer data, personal data (PII) | via [ransomware.live](https://www.ransomware.live/id/RnJlZWRvbVRvQEFsZHVpbg==)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - aurora | **Global Aviation Training Services** (UK) | Stolen: customer data, personal data (PII), employee/HR data, government IDs | via [RansomLook](https://www.ransomlook.io/group/aurora), [TG RansomFeedNews](https://t.me/RansomFeedNews/18005), [ransomware.live](https://www.ransomware.live/id/R2xvYmFsIEF2aWF0aW9uIFRyYWluaW5nIFNlcnZpY2VzIChBVFMpIExpbWl0ZWRAYXVyb3Jh)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **Gnsoft Co., Ltd** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/metaencryptor)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **GrinOn Industries** (US, Other) | Stolen: data (13.20 GB) | via [RansomLook](https://www.ransomlook.io/group/orova), [ransomware.live](https://www.ransomware.live/id/R3Jpbk9uIEluZHVzdHJpZXNAT3JvdmE=), [TG RansomFeedNews](https://t.me/RansomFeedNews/18009)
@@ -94,8 +100,9 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **Jaybee** (CH) | Stolen: funds/crypto (1.2 GB) | via [ransomware.live](https://www.ransomware.live/id/SmF5YmVlQHZlbjBt), [RansomLook](https://www.ransomlook.io/group/ven0m)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Kenya Airways** (KE, Transportation) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/S2VueWEgQWlyd2F5c0BldmVyZXN0)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Kompanero Data Breach** (IN) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/S29tcGFuZXJvIERhdGEgQnJlYWNoQEhZRkxPQ0s=)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Labcorp Holdings Inc** (US, Healthcare) | Stolen: employee/HR data, health data, government IDs, credentials (52 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/TGFiY29ycCBIb2xkaW5ncyBJbmMuQEluY2VwdGlvbg==)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Law Offices of Brian J Breiter** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
-- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - bravox | **LBB Treuhand 🇩🇪** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bravox)
+- 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - bravox | **LBB Treuhand 🇩🇪** (DE, Financial Services) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bravox), [ransomware.live](https://www.ransomware.live/id/TEJCIFRyZXVoYW5kQGJyYXZveA==)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Management, Engineering & Contracting Kinshasa** (CD, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/hyflock), [ransomware.live](https://www.ransomware.live/id/TWFuYWdlbWVudCwgRW5naW5lZXJpbmcgJiBDb250cmFjdGluZyBLaW5zaGFzYUBIWUZMT0NL)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **Mayer, Graff & Wallace, LLP** (US, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/orova), [ransomware.live](https://www.ransomware.live/id/TWF5ZXIsIEdyYWZmICYgV2FsbGFjZSwgTExQQE9yb3Zh), [TG RansomFeedNews](https://t.me/RansomFeedNews/18010)
 - 2026-12-10 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Measurabl, Inc** (US, Technology) | Stolen: customer data, employee/HR data, credentials, databases/backups (537 records) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/TWVhc3VyYWJsLCBJbmMuQHJoeXNpZGE=), [TG RansomFeedNews](https://t.me/RansomFeedNews/18012)

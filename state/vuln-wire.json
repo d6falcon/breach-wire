@@ -2971,7 +2971,7 @@
 "src": "Tenable",
 "date": "2026-12-09",
 "title": "CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework",
-"text": "NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild. Change log Update December 10: Noted that Microsoft now lists CVE-2026-142748 as exploited and that CISA’s KEV entry flags known ransomware use. Also added a question about CVE-2026-105519, an exploited IIS vulnerability that Microsoft patched out of band. Click here to review the change log history Update December 10: Noted that Microsoft now lists CVE-2026-142748 as exploited and that CISA’s KEV entry flags known ransomware use. Also added a question about CVE-2026-105519, an exploited IIS vulnerability tha",
+"text": "NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild. Change log Update December 10: Noted that Microsoft now lists CVE-2026-142748 as exploited and that CISA’s KEV entry flags known ransomware use. Also added a question about CVE-2026-105519, an exploited IIS vulnerability that Microsoft patched out of band. Also updated the table of .NET and IIS vulnerabilities in CISA's KEV catalog to include CVE-2026-105519 and aligned the CVE-2026-105519 details with our new FAQ. Click here to review the change log history Update December 10: Noted that Microsoft now lists ",
 "link": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
 "cves": [
 "CVE-2026-142748"
@@ -3239,6 +3239,24 @@
 "nick": "",
 "product": "composer/spiral/framework",
 "fix": "upgrade spiral/framework to 3.13.1; upgrade spiral/framework to 3.17.1",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-11",
+"title": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+"text": "## Summary\n\nThe Kubeflow Model Registry core REST server performs no authentication or authorization of its own. It never reads the caller identity; the only Authorization reference anywhere in the server is a CORS allowlist. Tenancy is meant to be enforced by deploying one Model Registry per profile namespace and by the Istio AuthorizationPolicy shipped in options/istio. That policy contains a rule that allows any request carrying a non-empty Authorization header as long as it does not also carry a kubeflow-userid header, with no constraint on the caller principal or source namespace, and the project ships no RequestAuthentication to validate the token. Because Istio ALLOW policies are additive, this rule widens access past the per-namespace owner-only baseline: any pod in any namespace c",
+"link": "https://github.com/advisories/GHSA-r7g8-78wq-m666",
+"cves": [
+"CVE-2026-63631"
+],
+"nick": "",
+"product": "go/github.com/kubeflow/hub",
+"fix": "upgrade github.com/kubeflow/hub to 0.3.11",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,

@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-11 00:31 UTC** - 52 exploited or zero-day, 60 critical or high
+Last run **2026-12-11 04:31 UTC** - 52 exploited or zero-day, 61 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -67,12 +67,13 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-13 | **EXPLOITED** (KEV, EPSS 3%) | CVE-2026-123039 | Check Point Multiple Products | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-16 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123039), [Vendor advisory](https://support.checkpoint.com/results/sk/sk1000362)
 - 2026-11-11 | **EXPLOITED** (zero-day, KEV, EPSS 69%) | CVE-2026-90436, CVE-2026-91000 (+1) | **Able2Shell**: Apache Axis, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade to 9.2.28; CISA KEV due 2026-11-21 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-90436), [Vendor advisory](https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz), [Tenable](https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities), [Rapid7](https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited)
 
-## Critical and high, not known exploited (60)
+## Critical and high, not known exploited (61)
 
 <details><summary>Show</summary>
 
 - 2026-12-11 | CRITICAL (EPSS 1%) | CVE-2026-77402 | composer/spiral/framework, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade spiral/framework to 3.13.1; upgrade spiral/framework to 3.17.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-c84m-p8px-4wpx)
 - 2026-12-11 | CRITICAL (EPSS 0.9%) | CVE-2026-77624 | go/github.com/akuity/kargo, privilege escalation | Exploitation for privilege escalation \[T1068\] | Fix: upgrade github.com/akuity/kargo to 1.9.10; upgrade github.com/akuity/kargo to 1.10.9 | via [GitHub Advisory](https://github.com/advisories/GHSA-xx8h-gw9m-m95p)
+- 2026-12-11 | CRITICAL | CVE-2026-63631 | go/github.com/kubeflow/hub | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/kubeflow/hub to 0.3.11 | via [GitHub Advisory](https://github.com/advisories/GHSA-r7g8-78wq-m666)
 - 2026-12-09 | CRITICAL (EPSS 22%) | CVE-2026-129245 | maven/org.geoserver:gs-main | Exploit public-facing application \[T1190\] | Fix: upgrade org.geoserver:gs-main to 3.0.2; upgrade org.geoserver:gs-main to 2.28.6 | via [GitHub Advisory](https://github.com/advisories/GHSA-hgm3-wq4h-8vvq)
 - 2026-12-09 | CRITICAL (EPSS 2%) | CVE-2024-35233 | maven/org.geoserver:gs-restconfig, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade org.geoserver:gs-restconfig to 2.27.6; upgrade org.geoserver:gs-restconfig to 2.28.5 | via [GitHub Advisory](https://github.com/advisories/GHSA-hw87-7mx2-47cw)
 - 2026-12-09 | CRITICAL (EPSS 1%) | CVE-2026-110801 | go/github.com/zitadel/zitadel | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/zitadel/zitadel to 1.80.0-v2.20.0.20260729035040-a17af0fe934f | via [GitHub Advisory](https://github.com/advisories/GHSA-738m-7888-jfv8)
