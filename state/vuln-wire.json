@@ -1,44 +1,6 @@
 {
 "observations": [
 {
-"src": "Tenable",
-"date": "2026-11-11",
-"title": "Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities",
-"text": "N-able released a hotfix for N-central that fixes seven CVEs after a researcher published proof-of-concept code for 33 alleged zero-day vulnerabilities. The researcher says one attack chain needs no credentials. Change log Update November 19: Added N-able’s Hotfix 3 (build 2026.4.1.39) and its 17 CVEs, the researcher’s per-CVE proof-of-concept code and CISA’s addition of CVE-2026-90436 to KEV. Updated the Key Takeaways and related answers. Click here to review the change log history Update November 19: Added N-able’s Hotfix 3 (build 2026.4.1.39) and its 17 CVEs, the researcher’s per-CVE proof-of-concept code and CISA’s addition of CVE-2026-90436 to KEV. Updated the Key Takeaways and related answers. Update November 16: Added a note that N-able published network indicators of compromise rel",
-"link": "https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities",
-"cves": [
-"CVE-2026-90436",
-"CVE-2026-91000"
-],
-"nick": "Able2Shell",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": true,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "Tenable",
-"date": "2026-11-11",
-"title": "Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities",
-"text": "N-able released a hotfix for N-central that fixes seven CVEs after a researcher published proof-of-concept code for 33 alleged zero-day vulnerabilities. The researcher says one attack chain needs no credentials. Change log Update November 16: Added a note that N-able published network indicators of compromise relevant only to customers who have not disabled the Legacy API. Click here to review the change log history Update November 16: Added a note that N-able published network indicators of compromise relevant only to customers who have not disabled the Legacy API. Update November 12: Added the researcher’s new exploit claims against Hotfix 2, N-able’s November 12 statements and huntback’s report of cryptocurrency miners on live N-central servers. Updated the Key Takeaways, the exploitati",
-"link": "https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities",
-"cves": [
-"CVE-2026-91000",
-"CVE-2026-125883"
-],
-"nick": "Able2Shell",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": true,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "GitHub Advisory",
 "date": "2026-11-12",
 "title": "Microsoft Security Advisory CVE-2026-118740 - Aspire Security Feature Bypass Vulnerability",
@@ -2217,6 +2179,24 @@
 "extra_link": ""
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-02",
+"title": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
+"text": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe `range` and `in` lookups are subject to SQL injection in a query involving aliases or key transforms containing percent signs.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Cristian Panaro for reporting this issue. Improper Neutralization of Special Elements used in an SQL Command",
+"link": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
+"cves": [
+"CVE-2026-132092"
+],
+"nick": "",
+"product": "pip/Django",
+"fix": "upgrade Django to 5.2.20; upgrade Django to 6.0.11",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Tenable",
 "date": "2026-12-02",
 "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
@@ -2564,6 +2544,24 @@
 "nick": "",
 "product": "go/gogs.io/gogs",
 "fix": "upgrade gogs.io/gogs to 0.14.4",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-08",
+"title": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+"text": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-4jrm-58g5-fxfv. This link is maintained to preserve external references.\n\n### Original Description\nUse after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network. Use After Free",
+"link": "https://github.com/advisories/GHSA-g4r6-w5jw-q3j6",
+"cves": [
+"GHSA-g4r6-w5jw-q3j6"
+],
+"nick": "",
+"product": "nuget/microsoft.native.quic.msquic.schannel",
+"fix": "upgrade microsoft.native.quic.msquic.schannel to 2.5.14",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
@@ -3229,6 +3227,45 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-11",
+"title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+"text": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097",
+"cves": [
+"CVE-2026-140097"
+],
+"nick": "",
+"product": "Vite",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-14",
+"ransomware": false
+},
+"extra_link": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-11",
+"title": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+"text": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135352 Use After Free",
+"link": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
+"cves": [
+"CVE-2026-135352"
+],
+"nick": "",
+"product": "nuget/microsoft.native.quic.msquic.schannel, nuget/microsoft.native.quic.msquic.openssl",
+"fix": "upgrade microsoft.native.quic.msquic.schannel to 2.5.14; upgrade microsoft.native.quic.msquic.openssl to 2.5.14",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "GitHub Advisory",
 "date": "2026-12-11",
 "title": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
@@ -3258,6 +3295,42 @@
 "nick": "",
 "product": "go/github.com/kubeflow/hub",
 "fix": "upgrade github.com/kubeflow/hub to 0.3.11",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-11",
+"title": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+"text": "## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nA vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC support on Windows.\n\n## Announcement\n\nAnnouncement for this issue can be found at https://github.com/dotnet/announcements/issues/535\n\n## CVSS Details\n\n- **Version:** 3.1\n- **Severity:** Critical\n- **Score:** 9.8 (base score)\n- **Vector:** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C`\n- **Weakness:** CWE-416 (Use After Free)\n\n## Affected Platforms\n\n- **Platforms:** Windows\n- **Architectures:** x86, x64, Arm64\n\n## <a name=\"affected-packages\"></a>Affected Packages\n\nThe tables list a",
+"link": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
+"cves": [
+"GHSA-xgmw-vgg5-rr4v"
+],
+"nick": "",
+"product": "nuget/Microsoft.NETCore.App.Runtime.win-arm64, nuget/Microsoft.NETCore.App.Runtime.win-x64",
+"fix": "upgrade Microsoft.NETCore.App.Runtime.win-arm64 to 10.0.16; upgrade Microsoft.NETCore.App.Runtime.win-x64 to 10.0.16",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-11",
+"title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+"text": "### Summary\n@circleci/mcp-server-circleci's remote (Streamable HTTP/SSE) transport supports a shared-token deployment mode (REQUIRE_REQUEST_TOKEN=false) where the org's CircleCI Personal API Token lives on the server and callers don't present a credential. This mode is only safe if the port is reachable only from a trusted network — but nothing enforced that. The transport defaults to binding 0.0.0.0, and the only network-facing control on /mcp, a Host/Origin check introduced in 0.17.0 to mitigate browser-based DNS rebinding, validates headers that a non-browser client fully controls. Sending Host: localhost with no Origin satisfies the check. A network-adjacent, unauthenticated attacker could reach /mcp, pass the check, and invoke tools — including run_pipeline, which accepts arbitrary pi",
+"link": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
+"cves": [
+"CVE-2026-95858"
+],
+"nick": "",
+"product": "npm/@circleci/mcp-server-circleci",
+"fix": "upgrade @circleci/mcp-server-circleci to 0.19.2",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
@@ -3408,6 +3481,24 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-12",
+"title": "Convex-dev/auth: Account takeover via verification-code brute force",
+"text": "### Summary\n\n**We strongly recommend updating to `@convex-dev/auth@0.0.98` or later.**\n\n`@convex-dev/auth` from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as another user of the application by performing a brute-force attack.\n\nApplications that use email or phone verification codes in any form (OTP sign-in, email verification, or password reset) should update. Not every configuration is exploitable, but the distinction depends on implementation details that we will publish with the full advisory, so we recommend that all users update rather than assess their configuration.\n\nFull details and a proof of concept will be published 30 days after this advisory.\n\n### Details\nWit",
+"link": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+"cves": [
+"GHSA-hmvv-g278-4x95"
+],
+"nick": "",
+"product": "npm/@convex-dev/auth",
+"fix": "upgrade @convex-dev/auth to 0.0.98",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
@@ -3481,10 +3572,6 @@
 "CVE-2026-90436": {
 "product": "Apache Axis 1.x (EOL)",
 "title": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exceptionName"
-},
-"CVE-2026-91000": {
-"product": "N-able N-central",
-"title": "Insecure IPC Channels lead to local privilege escalation"
 },
 "CVE-2026-99312": {
 "product": "Linux",
