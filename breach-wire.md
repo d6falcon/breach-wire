@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-12 00:31 UTC** - last 14 days - 60 confirmed, 143 reported, 935 claimed
+Last run **2026-12-12 01:43 UTC** - last 14 days - 60 confirmed, 143 reported, 942 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,14 +15,21 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-12
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (13)</summary>
 
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **American Global Logistics** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Brazosport** | Stolen: customer data, health data, student records | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **cegedim.com** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Circuit Tech Inc** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **City of Moraine** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **CommunityHealth** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **CONSPEC Controls** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/shard)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Industries of the Blind** | Stolen: customer data, employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/shard)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Madrone Environmental Services** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - bravox | **Mono Wind Casino 🇺🇸** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bravox)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - onslaught | **Nestlé** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/onslaught)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Santa Clara Pueblo** | Stolen: customer data, health data | via [RansomLook](https://www.ransomlook.io/group/shard)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Supply Chain Services International** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 
 </details>
 
@@ -56,7 +63,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - iah647 | **apacheip** (Technology) | Stolen: data (1.1 TiB, 1.1 TIB) | via [RansomLook](https://www.ransomlook.io/group/iah647), [ransomware.live](https://www.ransomware.live/id/YXBhY2hlaXBAaWFoNjQ3Nw==)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Arup Group Ltd** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/n0n)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Attention Plus Care** (GB, Healthcare) | Stolen: employee/HR data, health data, financial data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [ransomware.live](https://www.ransomware.live/id/QXR0ZW50aW9uIFBsdXMgQ2FyZUB0aGVnZW50bGVtZW4=)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **BGC Group, Inc** | Stolen: customer data, financial data, contracts/internal docs (47 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **BGC Group, Inc** (US, Financial Services) | Stolen: customer data, financial data, contracts/internal docs (47 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project), [ransomware.live](https://www.ransomware.live/id/QkdDIEdyb3VwLCBJbmMuQERhcmsgUHJvamVjdA==)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - Barracuda | **Builders Corp., Inc** (Manufacturing) | Stolen: employee/HR data, financial data | via [ransomware.live](https://www.ransomware.live/id/QnVpbGRlcnMgQ29ycC4sIEluYy5AQmFycmFjdWRh)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Chyuan Toong Logistics** (TW, Transportation) | Stolen: employee/HR data, health data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [ransomware.live](https://www.ransomware.live/id/Q2h5dWFuIFRvb25nIExvZ2lzdGljc0B0aGVnZW50bGVtZW4=)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - iah647 | **contractlandstaff** (GB, Professional Services) | Stolen: data (490.0 GiB, 490.0 GIB) | via [RansomLook](https://www.ransomlook.io/group/iah647), [ransomware.live](https://www.ransomware.live/id/Y29udHJhY3RsYW5kc3RhZmZAaWFoNjQ3Nw==)
@@ -86,7 +93,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **McCready Law** (Professional Services) | Stolen: customer data, personal data (PII), health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/TWNDcmVhZHkgTGF3QDIwMjcgRGF0YWxlYWtz)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **NMCV Business** (US) | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/Tk1DViBCdXNpbmVzc0BpbmNyYW5zb20=)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Polat Yol Yap** (TR, Transportation) | Stolen: financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [ransomware.live](https://www.ransomware.live/id/UG9sYXQgWW9sIFlhcEB0aGVnZW50bGVtZW4=)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Project Courage & Chemical Abuse Services Agency** | Stolen: customer data, personal data (PII), health data, financial data (20 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Project Courage & Chemical Abuse Services Agency** (US, Healthcare) | Stolen: customer data, personal data (PII), health data, financial data (20 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project), [ransomware.live](https://www.ransomware.live/id/UHJvamVjdCBDb3VyYWdlICYgQ2hlbWljYWwgQWJ1c2UgU2VydmljZXMgQWdlbmN5QERhcmsgUHJvamVjdA==)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - interlock | **PT Perta Life Insurance** (ID, Financial Services) | Stolen: customer data, personal data (PII), financial data | via [RansomLook](https://www.ransomlook.io/group/interlock), [ransomware.live](https://www.ransomware.live/id/UFQgUGVydGEgTGlmZSBJbnN1cmFuY2VAaW50ZXJsb2Nr)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Right to Care NPC** (ZA, Healthcare) | Stolen: employee/HR data, health data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [ransomware.live](https://www.ransomware.live/id/UmlnaHQgdG8gQ2FyZSBOUENAdGhlZ2VudGxlbWVu)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **Sellers Dorsey** (Professional Services) | Stolen: customer data, personal data (PII), employee/HR data, health data (1,609 rows) | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/U2VsbGVycyBEb3JzZXlAMjAyNyBEYXRhbGVha3M=)
@@ -97,7 +104,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **The Schiettinger** (DE, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/VGhlIFNjaGlldHRpbmdlckBxaWxpbg==)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Tokyo Century** | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Tracerfy / FastAppend** (US, Technology) | Stolen: customer data, personal data (PII), employee/HR data, financial data (107.3 MB, 1,000,000 records) | via [RansomLook](https://www.ransomlook.io/group/emperador), [ransomware.live](https://www.ransomware.live/id/VHJhY2VyZnkgLyBGYXN0QXBwZW5kQGVtcGVyYWRvcg==)
-- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Trident Wines** | Stolen: employee/HR data, financial data (297 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project)
+- 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Trident Wines** (GB, Retail & E-Commerce) | Stolen: employee/HR data, financial data, customer data (297 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project), [ransomware.live](https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q=)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Trucordia** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
 - 2026-12-11 | CLAIMED | Exfiltration + extortion \[T1657\] - kotik | **villiers.ai** (GB, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/kotik), [ransomware.live](https://www.ransomware.live/id/dmlsbGllcnMuYWlAS290aWs=)
 - 2026-12-11 | CLAIMED | Exploited public-facing app \[T1190\] - Barracuda | **Wallenpaupack Area School District** (PA, Education) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/V2FsbGVucGF1cGFjayBBcmVhIFNjaG9vbCBEaXN0cmljdEBCYXJyYWN1ZGE=)
