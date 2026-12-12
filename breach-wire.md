@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-12 04:31 UTC** - last 14 days - 60 confirmed, 143 reported, 946 claimed
+Last run **2026-12-12 08:31 UTC** - last 14 days - 60 confirmed, 144 reported, 956 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,24 +14,35 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-12
 
+- 2026-12-12 | **REPORTED** | not disclosed | **Ryanair and Jet2** | Stolen: customer data, personal data (PII) (75,000 customers) | via [BBC](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (15)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (25)</summary>
 
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **aafaq.ae** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **American Global Logistics** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Brazosport** | Stolen: customer data, health data, student records | via [RansomLook](https://www.ransomlook.io/group/shard)
-- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - kotik | **busykid.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/kotik)
-- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **cegedim.com** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - kotik | **busykid.com** (US, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/kotik), [ransomware.live](https://www.ransomware.live/id/YnVzeWtpZC5jb21AS290aWs=)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **cegedim.com** (FR, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup), [ransomware.live](https://www.ransomware.live/id/Y2VnZWRpbS5jb21AU2NhcmxldHRncm91cA==)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Circuit Tech Inc** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **City of Moraine** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **coloradodefenders.us** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **CommunityHealth** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **CONSPEC Controls** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/shard)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - majinahanashi | **Cormeilles-en-Parisis** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/majinahanashi)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **First Stop Health** | Stolen: personal data (PII), health data | via [RansomLook](https://www.ransomlook.io/group/redwire)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - majinahanashi | **Green Circle Growers** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/majinahanashi)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - leakeddata | **Hunton Andrews Kurth** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/leakeddata)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Industries of the Blind** | Stolen: customer data, employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Madrone Environmental Services** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - onslaught | **Nestlé** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/onslaught)
-- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Pizza Hut, LLC** | Stolen: personal data (PII), employee/HR data, financial data, contracts/internal docs (79 GB) | via [RansomLook](https://www.ransomlook.io/group/inception)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - inception | **Pizza Hut, LLC** (US, Hospitality) | Stolen: personal data (PII), employee/HR data, financial data, contracts/internal docs (79 GB) | via [RansomLook](https://www.ransomlook.io/group/inception), [ransomware.live](https://www.ransomware.live/id/UGl6emEgSHV0LCBMTENASW5jZXB0aW9u)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **redbridgedta.com** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - majinahanashi | **RW Dienstleistungs Group** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/majinahanashi)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Santa Clara Pueblo** | Stolen: customer data, health data | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **Supply Chain Services International** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/shard)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **Tennsco** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/wallstreet)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - black x | **WaterFund** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/black%20x)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **Wellnite** | Stolen: personal data (PII), health data, government IDs (37 GB) | via [RansomLook](https://www.ransomlook.io/group/redwire)
 
 </details>
 
@@ -43,7 +54,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-11 | **CONFIRMED** | not disclosed | **Avant** | Stolen: data (11 Million people) | via [SecurityWeek](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)
 - 2026-12-11 | **CONFIRMED** | not disclosed | **Delta Airlines** | Stolen: customer data | via [DataBreaches.net](https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/)
 - 2026-12-11 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **GitHub** | Stolen: source code, customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/), [The Hacker News](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html), [SecurityWeek](https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/)
-- 2026-12-11 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **Ryanair** | Stolen: personal data, financial data, customer data (PII), financial data, customer data, personal data (PII), financial data (500k customers) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/), [Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5), [Security Affairs](https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html), [BBC](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss), [DataBreaches.net](https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/)
+- 2026-12-11 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **Ryanair** | Stolen: personal data, financial data, customer data (PII) (PII), financial data, customer data, personal data (PII), financial data (500k customers) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/), [Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5), [Security Affairs](https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html), [BBC](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss), [DataBreaches.net](https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/)
 - 2026-12-11 | **REPORTED** | not disclosed | ? "Cyberattack on investment giant Principal bars millions from accessing retirement accounts" | Stolen: customer data | via [The Record](https://therecord.media/principal-investments-cyberattack-disruption-for-customers)
 - 2026-12-11 | **REPORTED** | not disclosed | ? "Czech government shuts down IT systems to contain cyberattack" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
 - 2026-12-11 | **REPORTED** | not disclosed | ? "Czech ministry pulls services after serious cyberattack, but retains control of systems - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5)
