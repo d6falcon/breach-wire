@@ -1,60 +1,6 @@
 {
 "observations": [
 {
-"src": "GitHub Advisory",
-"date": "2026-11-12",
-"title": "Microsoft Security Advisory CVE-2026-118740 - Aspire Security Feature Bypass Vulnerability",
-"text": "## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in Aspire. This advisory provides guidance on updating affected applications and components.\n\nAspire Dashboard's unauthenticated NotFound route can permit telemetry deletion in both standalone and AppHost-hosted deployments. In standalone deployments using browser-token authentication, it can also expose the browser token.\n\n## Announcement\n\nAnnouncement for this issue can be found at https://github.com/dotnet/announcements/issues/526\n\n## CVSS Details\n\n- **Version:** 3.1\n- **Severity:** Critical\n- **Score:** 9.1\n- **Vector:** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N`\n- **Weakness:** CWE-862\n\n## Affected Platforms\n\n- **Platforms:** Any supported OS\n- **Architectures:** x64, A",
-"link": "https://github.com/advisories/GHSA-4g86-54fm-h9h8",
-"cves": [
-"CVE-2026-118740"
-],
-"nick": "",
-"product": "nuget/Aspire.Dashboard.Sdk.linux-x64, nuget/Aspire.Dashboard.Sdk.linux-arm64",
-"fix": "upgrade Aspire.Dashboard.Sdk.linux-x64 to 13.6.5; upgrade Aspire.Dashboard.Sdk.linux-arm64 to 13.6.5",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-12",
-"title": "Active Storage: Possible arbitrary file write and read in image analysis",
-"text": "### Impact\nA Rails application that processes attachments with ImageMagick may allow an unauthenticated attacker to write arbitrary files on the server and, when attachments are stored with the Disk service, to read arbitrary files readable by the application process. Those files typically include `secret_key_base` and credentials for external systems, which may in turn allow escalation to remote code execution or lateral movement to those systems.\n\n### Details\nImageMagick selects a coder from the content of the file it is given, and some coders act on files named inside the image rather than on the image itself. Active Storage constrained none of ImageMagick's coders, and the ImageMagick analyzer runs when a file is attached, so an attacker who can upload a crafted file may be able to inv",
-"link": "https://github.com/advisories/GHSA-f3w6-w445-fwh9",
-"cves": [
-"CVE-2026-122006"
-],
-"nick": "",
-"product": "rubygems/activestorage",
-"fix": "upgrade activestorage to 8.1.4.1; upgrade activestorage to 8.0.5.2",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "The Hacker News",
-"date": "2026-11-12",
-"title": "Critical Pre-Auth MongoDB Flaw (CVE-2026-118383) Can Crash Lagging Servers on Failover",
-"text": "A critical flaw in MongoDB Server allows an unauthenticated attacker to send two requests that trigger a crash on the database server. The crash occurs only if that server is later chosen to take over as the main server while it still lacks some recent changes. MongoDB, the company that makes the database, released fixed versions earlier this week. The affected servers are members of a replica",
-"link": "https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html",
-"cves": [
-"CVE-2026-118383"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "CISA KEV",
 "date": "2026-11-13",
 "title": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
@@ -3448,8 +3394,8 @@
 {
 "src": "Unit 42",
 "date": "2026-12-11",
-"title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
-"text": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) appeared first on Unit 42 .",
+"title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+"text": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) appeared first on Unit 42 .",
 "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
 "cves": [
 "CVE-2026-142748",
@@ -3509,10 +3455,6 @@
 "CVE-2026-114938": {
 "product": "Oracle Java SE",
 "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0"
-},
-"CVE-2026-118383": {
-"product": "MongoDB Server",
-"title": "Pre-authentication use-after-free in MongoDB Server replica set primary catch-up"
 },
 "CVE-2026-123007": {
 "product": "F5 NGINX Plus",

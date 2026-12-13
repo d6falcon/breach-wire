@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-12 20:31 UTC** - 53 exploited or zero-day, 67 critical or high
+Last run **2026-12-13 00:31 UTC** - 53 exploited or zero-day, 64 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -68,7 +68,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-13 | **EXPLOITED** (KEV, EPSS 10%) | CVE-2026-114713 | UnrealIRCd | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-16 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-114713), [Vendor advisory](https://forums.unrealircd.org/viewtopic.php?t=9487)
 - 2026-11-13 | **EXPLOITED** (KEV, EPSS 3%) | CVE-2026-123039 | Check Point Multiple Products | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-16 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123039), [Vendor advisory](https://support.checkpoint.com/results/sk/sk1000362)
 
-## Critical and high, not known exploited (67)
+## Critical and high, not known exploited (64)
 
 <details><summary>Show</summary>
 
@@ -136,8 +136,5 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-18 | CRITICAL (EPSS 0.5%) | CVE-2026-69157 | rust/atomic-server | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-pfwx-xjp4-qxcj)
 - 2026-11-17 | CRITICAL (EPSS 2%) | CVE-2026-53998 | pip/arize-phoenix | Exploit public-facing application \[T1190\] | Fix: upgrade arize-phoenix to 15.7.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-gfv3-m769-5xm3)
 - 2026-11-13 | CRITICAL (EPSS 3%) | CVE-2026-100397 | pip/rucio | Exploit public-facing application \[T1190\] | Fix: upgrade rucio to 35.9.1; upgrade rucio to 38.6.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-x585-4vv8-2mh2)
-- 2026-11-12 | CRITICAL (EPSS 0.9%) | CVE-2026-118383 | MongoDB Server, memory corruption | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html)
-- 2026-11-12 | CRITICAL (EPSS 0.9%) | CVE-2026-118740 | nuget/Aspire.Dashboard.Sdk.linux-x64, nuget/Aspire.Dashboard.Sdk.linux-arm64, security feature bypass | Exploitation for stealth \[T1211\] | Fix: upgrade Aspire.Dashboard.Sdk.linux-x64 to 13.6.5; upgrade Aspire.Dashboard.Sdk.linux-arm64 to 13.6.5 | via [GitHub Advisory](https://github.com/advisories/GHSA-4g86-54fm-h9h8)
-- 2026-11-12 | CRITICAL (EPSS 0.7%) | CVE-2026-122006 | rubygems/activestorage, RCE | Exploitation for client execution \[T1203\] | Fix: upgrade activestorage to 8.1.4.1; upgrade activestorage to 8.0.5.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-f3w6-w445-fwh9)
 
 </details>
