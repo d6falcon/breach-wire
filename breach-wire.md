@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-13 04:31 UTC** - last 14 days - 55 confirmed, 139 reported, 969 claimed
+Last run **2026-12-13 08:31 UTC** - last 14 days - 55 confirmed, 139 reported, 975 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,11 +15,17 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-13
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (3)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (9)</summary>
 
-- 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Everest Leak: 11 Companies, 5.6+ TB** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
+- 2026-12-13 | CLAIMED | Ransomware \[T1486\] - everest | **Everest Leak: 11 Companies, 5.6+ TB** (Other) | Stolen: data (5.6 TB) | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/RXZlcmVzdCBMZWFrOiAxMSBDb21wYW5pZXMsIDUuNisgVEJAZXZlcmVzdA==)
 - 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **marchofdimes.org** (US, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup), [ransomware.live](https://www.ransomware.live/id/bWFyY2hvZmRpbWVzLm9yZ0BTY2FybGV0dGdyb3Vw)
+- 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Mississippi Department of Transportation** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/pear)
+- 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Physician Billing Solutions, LLC** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/pear)
 - 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - alduin | **Pôle Éco-conception - 5.6K** | Stolen: personal data (PII) | via [RansomLook](https://www.ransomlook.io/group/alduin)
+- 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **sasol.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
+- 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Southern Medical Corporation, Inc** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/pear)
+- 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Waste Cost Solutions** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/pear)
+- 2026-12-13 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **yanfeng.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup)
 
 </details>
 
@@ -34,7 +40,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 <details><summary>Claimed on leak sites / dark web / Telegram (51)</summary>
 
-- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - anubis | **460 Realty** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/anubis), [ransomware.live](https://www.ransomware.live/id/NDYwIFJlYWx0eUBhbnViaXM=)
+- 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - anubis | **460 Realty** (US) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/anubis), [ransomware.live](https://www.ransomware.live/id/NDYwIFJlYWx0eUBhbnViaXM=)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **aafaq.ae** (AE, Other) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [ransomware.live](https://www.ransomware.live/id/YWFmYXEuYWVAbG9ja2JpdDU=)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - shard | **American Global Logistics** (US, Transportation) | Stolen: customer data (1.6 TB) | via [RansomLook](https://www.ransomlook.io/group/shard), [ransomware.live](https://www.ransomware.live/id/QW1lcmljYW4gR2xvYmFsIExvZ2lzdGljc0BTaGFyZA==)
 - 2026-12-12 | CLAIMED | Exfiltration + extortion \[T1657\] - orova | **Biztech Care Callcenters Service** (AE, Professional Services) | Stolen: customer data (212.40 GB) | via [RansomLook](https://www.ransomlook.io/group/orova), [ransomware.live](https://www.ransomware.live/id/Qml6dGVjaCBDYXJlIENhbGxjZW50ZXJzIFNlcnZpY2VAT3JvdmE=)
@@ -96,7 +102,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-11 | **CONFIRMED** | not disclosed | **Avant** | Stolen: data (11 Million people) | via [SecurityWeek](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)
 - 2026-12-11 | **CONFIRMED** | not disclosed | **Delta Airlines** | Stolen: customer data | via [DataBreaches.net](https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/)
 - 2026-12-11 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **GitHub** | Stolen: source code, customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/), [The Hacker News](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html), [SecurityWeek](https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/)
-- 2026-12-11 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **Ryanair** | Stolen: personal data, financial data, customer data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII), financial data, customer data, personal data (PII), financial data (500k customers) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/), [Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5), [Security Affairs](https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html), [BBC](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss), [DataBreaches.net](https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/)
+- 2026-12-11 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | **Ryanair** | Stolen: personal data, financial data, customer data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII), financial data, customer data, personal data (PII), financial data (500k customers) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/), [Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5), [Security Affairs](https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html), [BBC](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss), [DataBreaches.net](https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/)
 - 2026-12-11 | **REPORTED** | not disclosed | ? "Cyberattack on investment giant Principal bars millions from accessing retirement accounts" | Stolen: customer data | via [The Record](https://therecord.media/principal-investments-cyberattack-disruption-for-customers)
 - 2026-12-11 | **REPORTED** | not disclosed | ? "Czech government shuts down IT systems to contain cyberattack" | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
 - 2026-12-11 | **REPORTED** | not disclosed | ? "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says" | Stolen: personal data (PII), employee/HR data (100,000 people) | via [SecurityWeek](https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/)
