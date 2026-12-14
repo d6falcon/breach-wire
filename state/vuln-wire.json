@@ -3353,6 +3353,60 @@
 "extra_link": ""
 },
 {
+"src": "Fortinet PSIRT",
+"date": "2026-12-14",
+"title": "SSHole password authentication bypass (CVE-2026-123158)",
+"text": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux. Revised on 2026-12-14 00:00:00",
+"link": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+"cves": [
+"CVE-2026-123158"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "HIGH",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-14",
+"title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+"text": "### Summary\n\n**Convex  strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.**\n\n`@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email of an account can guess its password without a limit, even when the account is locked after failed sign-ins. A correct guess signs the attacker in as that user.\n\nThis affects every application that uses a password-based provider. Accounts with weak or reused passwords are at most risk.\n\n### Impact\nAccount takeover of users of the application, through password guessing. The attacker can read and change everything that the user can.\n\nThis happens when:\n- The application uses `@convex-dev/auth` < 0.0.99.\n- AND it uses ",
+"link": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+"cves": [
+"GHSA-8294-qrgq-r2pw"
+],
+"nick": "",
+"product": "npm/@convex-dev/auth",
+"fix": "upgrade @convex-dev/auth to 0.0.99",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-14",
+"title": "Convex Auth v1: Account takeover with phone sign-in",
+"text": "### Summary\n\nIn `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.\n\nConvex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self-hosted and local deployments do not receive it.\n\n**Convex strongly recommends that all users of Convex Auth v1 update to `@convex-dev/auth@0.0.99` (or newer).**\n\n### Impact\n\nAn attacker without an account can sign in as another user of the app, and get full access to that user's account. Users who sign in with a phone number are at risk.\n\nThis happens when:\n- The Convex deployment uses a vulnerable (< 0.0.99) version of `@convex-dev/auth`\n- AND the app configures a phone sign-in provider (a provider with `type: \"p",
+"link": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+"cves": [
+"GHSA-v5f6-vr9p-5pr6"
+],
+"nick": "",
+"product": "npm/@convex-dev/auth",
+"fix": "upgrade @convex-dev/auth to 0.0.99",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Palo Alto",
 "date": "2026-12-14",
 "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
@@ -3383,6 +3437,10 @@
 "CVE-2026-123007": {
 "product": "F5 NGINX Plus",
 "title": "NGINX ngx_http_v2_module vulnerability"
+},
+"CVE-2026-123158": {
+"product": "OpenBSD OpenSSH",
+"title": "sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters "
 },
 "CVE-2026-123633": {
 "product": "F5 NGINX Open Source",
