@@ -3226,24 +3226,6 @@
 "extra_link": ""
 },
 {
-"src": "Palo Alto",
-"date": "2026-12-11",
-"title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-"text": "",
-"link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-"cves": [
-"CVE-2026-0342"
-],
-"nick": "",
-"product": "Palo Alto PAN-OS",
-"fix": "",
-"sev": "HIGH",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "Rapid7",
 "date": "2026-12-11",
 "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
@@ -3365,6 +3347,24 @@
 "product": "npm/@convex-dev/auth",
 "fix": "upgrade @convex-dev/auth to 0.0.98",
 "sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Palo Alto",
+"date": "2026-12-14",
+"title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+"text": "",
+"link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+"cves": [
+"CVE-2026-0342"
+],
+"nick": "",
+"product": "Palo Alto PAN-OS",
+"fix": "",
+"sev": "HIGH",
 "zeroday": false,
 "exploited": false,
 "kev": null,
