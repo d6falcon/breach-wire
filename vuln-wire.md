@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-14 16:31 UTC** - 51 exploited or zero-day, 66 critical or high
+Last run **2026-12-14 20:31 UTC** - 51 exploited or zero-day, 66 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -71,8 +71,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 <details><summary>Show</summary>
 
 - 2026-12-14 | HIGH (EPSS 90%) | CVE-2026-123158 | OpenBSD OpenSSH, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [Fortinet PSIRT](https://fortiguard.fortinet.com/psirt/FG-IR-26-297)
-- 2026-12-14 | CRITICAL | GHSA-v5f6-vr9p-5pr6 | npm/@convex-dev/auth | Exploit public-facing application \[T1190\] | Fix: upgrade @convex-dev/auth to 0.0.99 | via [GitHub Advisory](https://github.com/advisories/GHSA-v5f6-vr9p-5pr6)
 - 2026-12-14 | CRITICAL | GHSA-8294-qrgq-r2pw | npm/@convex-dev/auth | Exploit public-facing application \[T1190\] | Fix: upgrade @convex-dev/auth to 0.0.99 | via [GitHub Advisory](https://github.com/advisories/GHSA-8294-qrgq-r2pw)
+- 2026-12-14 | CRITICAL | GHSA-v5f6-vr9p-5pr6 | npm/@convex-dev/auth | Exploit public-facing application \[T1190\] | Fix: upgrade @convex-dev/auth to 0.0.99 | via [GitHub Advisory](https://github.com/advisories/GHSA-v5f6-vr9p-5pr6)
 - 2026-12-12 | CRITICAL | GHSA-hmvv-g278-4x95 | npm/@convex-dev/auth | Exploit public-facing application \[T1190\] | Fix: upgrade @convex-dev/auth to 0.0.98 | via [GitHub Advisory](https://github.com/advisories/GHSA-hmvv-g278-4x95)
 - 2026-12-11 | CRITICAL (EPSS 2%) | CVE-2026-135352 | nuget/microsoft.native.quic.msquic.schannel, nuget/microsoft.native.quic.msquic.openssl, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade microsoft.native.quic.msquic.schannel to 2.5.14; upgrade microsoft.native.quic.msquic.openssl to 2.5.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-4jrm-58g5-fxfv)
 - 2026-12-11 | CRITICAL (EPSS 1%) | CVE-2026-77402 | composer/spiral/framework, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade spiral/framework to 3.13.1; upgrade spiral/framework to 3.17.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-c84m-p8px-4wpx)
