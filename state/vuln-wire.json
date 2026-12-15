@@ -3423,6 +3423,48 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-15",
+"title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+"text": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903",
+"cves": [
+"CVE-2026-123903"
+],
+"nick": "",
+"product": "Broadcom VMware vCenter Server",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-18",
+"ransomware": false
+},
+"extra_link": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-15",
+"title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+"text": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119",
+"cves": [
+"CVE-2026-142119"
+],
+"nick": "",
+"product": "ONLYOFFICE Workspace",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-18",
+"ransomware": false
+},
+"extra_link": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
 }
 ],
 "cve_cache": {
