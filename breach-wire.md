@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-15 19:43 UTC** - last 14 days - 58 confirmed, 153 reported, 1054 claimed
+Last run **2026-12-15 20:31 UTC** - last 14 days - 58 confirmed, 153 reported, 1055 claimed
 
 | Status | Meaning |
 |---|---|
@@ -25,13 +25,14 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-15 | **REPORTED** | not disclosed | **Spain's Redsys** | Stolen: financial data | via [Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVPcnpZYl85RXEyYWdzRG1RdXFtUmVHakI3SlY2NWZUMzJpX0hJNklxVDVPSXUzS1RzYmZjUjdKMFZaSzVtZHRGUEFiUmhpYVJpUUxVQW50ZG01dUlsbDFqc1MtSnZQSXU4YkNXMFMzalJVbU9XMjFSTmxicWQ4NWdYMTBsbGlmZWRMaTBqVkRIM0VLMjJWNnRSWkUxZlZoRi1WN05EbEZJSmVjSEpV?oc=5)
 - 2026-12-15 | **REPORTED** | not disclosed | **UK's Sainsbury** | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWR0dmk2cnh1X2lCekMyRXJ3dGY2bHVpOFZiTXM2cjMxVlN1MFBoczVISDM0WEMwRmw4cmdlNUNsR0ViQV94QUdhYnA5SGlzNW9mVVVKUnVSbUlkbmRSLW0tZEVOWXVmQ1dMNkhoTkk1YmRjTHdtLUdhOTJfN2tmaTdIMmktRG1xb3V1aU5xcW1oMGNXNzZ0SGo1R0dNaW1HVXFxTDVib0VXUQ?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (53)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (54)</summary>
 
+- 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **A la mode** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play)
 - 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **ABB interieurs** (FR, Retail & E-Commerce) | Stolen: employee/HR data, financial data, contracts/internal docs, databases/backups (19 people) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/QUJCIGludGVyaWV1cnNAcmh5c2lkYQ==)
 - 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **atlashp.com** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 - 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **aventon.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
 - 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - syntax | **Becker & Poliakoff** | Stolen: data (10GB) | via [RansomLook](https://www.ransomlook.io/group/syntax)
-- 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **Bickery** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/payload)
+- 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **Bickery** (Retail & E-Commerce) | Stolen: customer data (200 GB) | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/Qmlja2VyeUBwYXlsb2Fk)
 - 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **BIOLAB / PAYFORT MERGED** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/sanguis)
 - 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **Brillio** (US, Professional Services) | Stolen: employee/HR data, government IDs, financial data (25,685 employees) | via [RansomLook](https://www.ransomlook.io/group/takahashi), [ransomware.live](https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk=)
 - 2026-12-15 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Brunello Cucinelli** (IT, Retail & E-Commerce) | Stolen: customer data, personal data (PII), credentials, databases/backups (9.8 MB) | via [RansomLook](https://www.ransomlook.io/group/emperador), [ransomware.live](https://www.ransomware.live/id/QnJ1bmVsbG8gQ3VjaW5lbGxpQGVtcGVyYWRvcg==)
