@@ -3842,6 +3842,27 @@
 {
 "src": "CISA KEV",
 "date": "2026-12-16",
+"title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+"text": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705",
+"cves": [
+"CVE-2026-145705"
+],
+"nick": "",
+"product": "Microsoft Windows",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-19",
+"ransomware": false
+},
+"extra_link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-16",
 "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
 "text": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
 "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225",
