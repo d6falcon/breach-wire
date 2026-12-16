@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-16 09:15 UTC** - 52 exploited or zero-day, 66 critical or high
+Last run **2026-12-16 12:31 UTC** - 53 exploited or zero-day, 66 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,8 +12,9 @@ Last run **2026-12-16 09:15 UTC** - 52 exploited or zero-day, 66 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (52)
+## Exploited or zero-day (53)
 
+- 2026-12-16 | **EXPLOITED** | CVE-2026-127507 | **Oracle24Shell**: Oracle Database Server, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html), [Tenable](https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution)
 - 2026-12-15 | **EXPLOITED** (KEV, EPSS 6%) | CVE-2026-142119 | ONLYOFFICE Workspace | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-18 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119), [Vendor advisory](https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9)
 - 2026-12-11 | **EXPLOITED** (KEV, EPSS 5%) | CVE-2026-140097 | Vite, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097), [Vendor advisory](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7)
 - 2026-12-10 | **EXPLOITED** (zero-day, KEV, EPSS 88%) | CVE-2026-105519 | Microsoft Windows, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-13 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519), [Vendor advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519), [Tenable](https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched), [The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)

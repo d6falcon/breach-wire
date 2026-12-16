@@ -3485,6 +3485,24 @@
 "extra_link": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
 },
 {
+"src": "Tenable",
+"date": "2026-12-16",
+"title": "Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database",
+"text": "Researchers at Xint demonstrated that a remote attacker could run operating system commands on a default installation of Oracle Database Free without signing in to the database. Oracle says supported releases of Oracle Database Server are affected and fixed the flaw in its December 2026 Critical Security Patch Update . Key Takeaways Oracle assigned CVE-2026-127507 a CVSSv3.1 score of 9.8. The flaw is in Oracle XML DB (XDB), a component of Oracle Database Server, and an attacker needs no credentials to reach it. Xint traced the flaw to Oracle Database 9.2.0.1, released in 2002, about 24 years ago. A review limited to public web servers could miss affected databases. Database administrators should check which networks can reach XDB through the Oracle Net listener. Background Tenable’s Resear",
+"link": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution",
+"cves": [
+"CVE-2026-127507"
+],
+"nick": "Oracle24Shell",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-16",
 "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
@@ -3534,6 +3552,10 @@
 "CVE-2026-125958": {
 "product": "N-able N-central",
 "title": "Root RCE via unsigned NSP upgrade package upload"
+},
+"CVE-2026-127507": {
+"product": "Oracle Database Server",
+"title": "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attac"
 },
 "CVE-2026-129448": {
 "product": "Apache Roller",
