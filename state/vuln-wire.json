@@ -4085,6 +4085,24 @@
 "exploited": true,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "ZDI",
+"date": "2026-12-17",
+"title": "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
+"text": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121879.",
+"link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
+"cves": [
+"CVE-2026-121879"
+],
+"nick": "",
+"product": "",
+"fix": "no patch at disclosure: restrict access, apply vendor guidance",
+"sev": "",
+"zeroday": true,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
@@ -4095,6 +4113,10 @@
 "CVE-2026-114938": {
 "product": "Oracle Java SE",
 "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0"
+},
+"CVE-2026-121879": {
+"product": "Siemens SICAM FCM Configurator",
+"title": "A vulnerability has been identified in SICAM FCM Configurator (All versions). Directory Path Traversal that allows an attacker to overwrite local files, which subsequently can lead to arbitrary code execution."
 },
 "CVE-2026-123007": {
 "product": "F5 NGINX Plus",
