@@ -4035,6 +4035,40 @@
 "extra_link": ""
 },
 {
+"src": "BleepingComputer",
+"date": "2026-12-17",
+"title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+"text": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+"link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+"cves": [],
+"nick": "IIS2Bleed",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "SecurityWeek",
+"date": "2026-12-17",
+"title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+"text": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+"link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+"cves": [
+"CVE-2026-145705"
+],
+"nick": "IIS2Bleed",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-17",
 "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
