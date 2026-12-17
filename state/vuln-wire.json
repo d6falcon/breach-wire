@@ -1,40 +1,6 @@
 {
 "observations": [
 {
-"src": "Rapid7",
-"date": "2026-11-16",
-"title": "Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited",
-"text": "Overview On November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436 , a critical unsafe reflection vulnerability ( CWE-470 ) in Axis 1.x that allows for unauthenticated remote code execution (RCE). Apache Axis is a Simple Object Access Protocol (SOAP) implementation used for the creation of Java Web services. CISA has assigned CVE-2026-90436 a CVSS score of 9.8 Critical . Since the initial November 6 disclosure, it has transpired that some versions of Atlassian Confluence Data Center and N-able N-central use the affected Axis library and are vulnerable to CVE-2026-90436. Both products require a non-default configuration in order to be vulnerable. CVE-2026-90436 is now being actively exploited in the wild against both known affected products. On November 13, 2026, Rapid7 M",
-"link": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited",
-"cves": [
-"CVE-2026-90436"
-],
-"nick": "",
-"product": "",
-"fix": "upgrade to 9.2.28",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "The Hacker News",
-"date": "2026-11-16",
-"title": "BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's Code-Signing Server",
-"text": "An investigation into suspicious activity within a Russian software developer's network has uncovered a months-long compromise of its development infrastructure and a software code-signing server. The activity, documented by Kaspersky's ICS CERT team after it was contacted by the affected developer in June 2025, has been attributed to a threat actor named BO Team (aka Black Owl, Hoody Hyena,",
-"link": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
-"cves": [],
-"nick": "Log4Shell",
-"product": "",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "BleepingComputer",
 "date": "2026-11-17",
 "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
@@ -3974,6 +3940,24 @@
 "nick": "",
 "product": "npm/vite",
 "fix": "upgrade vite to 8.3.7; upgrade vite to 8.2.5",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-16",
+"title": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+"text": "Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622\n\nSolved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct repository. \n### Impact\n\nThe `PUT /datastore/image` endpoint accepts a caller-controlled `image` query parameter that is used as the image ID without validation. `LocalDatastore.add_image()` appends the file extension to this ID, joins it onto the datastore image directory, and writes the uploaded file to the resulting path with `shutil.copy()`. Because the resolved path is never checked to be inside the datastore, a value such as `../../../tmp/x` writes the uploaded content to any location the MONAI Label process can write to. `LocalDatastore.save_label()` (`",
+"link": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+"cves": [
+"CVE-2026-133968"
+],
+"nick": "",
+"product": "pip/monailabel",
+"fix": "upgrade monailabel to 0.8.6",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,
