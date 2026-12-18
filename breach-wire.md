@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-18 15:10 UTC** - last 14 days - 55 confirmed, 143 reported, 1211 claimed
+Last run **2026-12-18 16:31 UTC** - last 14 days - 57 confirmed, 143 reported, 1212 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,10 +15,12 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-18
 
 - 2026-12-18 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | ? "Blue Badge holders' personal details exposed in parking supplier breach" | Stolen: customer data, financial data | via [The Register](https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266)
+- 2026-12-18 | **CONFIRMED** | Exploited public-facing app \[T1190\] | ? "British tax agency was hacked and never told 8.5 million people their data was stolen" | Stolen: financial data (8.5 million people) | via [The Record](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
+- 2026-12-18 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | ? "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft" | Stolen: not disclosed | via [The Record](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)
 - 2026-12-18 | **REPORTED** | not disclosed | ? "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs" | Stolen: customer data, personal data (PII), government IDs | via [DataBreaches.net](https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/)
 - 2026-12-18 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **AMP** | Stolen: data (4,950 individuals) | via [Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (93)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (94)</summary>
 
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Accounting documents archive** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **AECID = Spanish Agency for International Development Cooperation** | Stolen: personal data (PII), employee/HR data, health data, government IDs (1.38 TB) | via [RansomLook](https://www.ransomlook.io/group/hyflock)
@@ -110,6 +112,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **VP Lending** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Water Resources Management Authority** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **Wi\_\_\_\_\_ Law Firm** (Professional Services) | Stolen: personal data (PII) | via [ransomware.live](https://www.ransomware.live/id/V2lfX19fXyBMYXcgRmlybUBTdWItUm9zYQ==)
+- 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **Wilshire Law Firm** (US, Professional Services) | Stolen: customer data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/V2lsc2hpcmUgTGF3IEZpcm1AU3ViLVJvc2E=)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **www.issep.be** (BE, Education) | Stolen: personal data (PII), health data (200 GB) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **YZGGZY Server Application Dump** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Zambian organizational mixed document archive** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
