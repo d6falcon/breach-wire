@@ -4057,6 +4057,22 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "Rapid7",
+"date": "2026-12-18",
+"title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit",
+"text": "",
+"link": "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin",
+"cves": [],
+"nick": "PHP2Shell",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
