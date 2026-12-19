@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-19 05:31 UTC** - last 14 days - 54 confirmed, 132 reported, 1127 claimed
+Last run **2026-12-19 08:31 UTC** - last 14 days - 54 confirmed, 133 reported, 1128 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,11 +14,13 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-19
 
+- 2026-12-19 | **REPORTED** | not disclosed | ? "Australian retailer Kmart apologises after customers hit in cyberattack - Reuters" | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (2)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (3)</summary>
 
-- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - endzone | **Banlaw.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/endzone)
-- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - the cabal | **USPS — Sample Pack** | Stolen: data (7.7 MB) | via [RansomLook](https://www.ransomlook.io/group/the%20cabal)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - endzone | **Banlaw.com** (AU, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/endzone), [ransomware.live](https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi** | Stolen: financial data, databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - the cabal | **USPS — Sample Pack** (US, Government & Defense) | Stolen: data (7.7 MB) | via [RansomLook](https://www.ransomlook.io/group/the%20cabal), [ransomware.live](https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA==)
 
 </details>
 
