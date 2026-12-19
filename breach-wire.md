@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-19 14:25 UTC** - last 14 days - 54 confirmed, 133 reported, 1170 claimed
+Last run **2026-12-19 16:31 UTC** - last 14 days - 55 confirmed, 133 reported, 1173 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,23 +14,27 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-19
 
+- 2026-12-19 | **CONFIRMED** | not disclosed | **Konami** | Stolen: data (2.24 million accounts) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
 - 2026-12-19 | **REPORTED** | not disclosed | ? "Australian retailer Kmart apologises after customers hit in cyberattack - Reuters" | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (45)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (48)</summary>
 
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **1 Point Interactive** | Stolen: customer data, databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - ransomhouse | **\[DISCLOSED\]Southwest Recovery Services** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/ransomhouse)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Alvarez Asesoría** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Apex Footwear Limited** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **AROBS Transilvania Software** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Azienda Ospedaliero-Universitaria Pisana** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - endzone | **Banlaw.com** (AU, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/endzone), [ransomware.live](https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l)
-- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **Beetmann** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/metaencryptor)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **Beetmann** (MX) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/metaencryptor), [ransomware.live](https://www.ransomware.live/id/QmVldG1hbm5AbWV0YWVuY3J5cHRvcg==)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Casa de David Tabernáculo Espírita para Excepcionais** | Stolen: health data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/bavacai)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **Cens** | Stolen: data (1 GB) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Dika Account EOOD** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Domcor Health, Safety & Security Inc** | Stolen: customer data, employee/HR data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Emmbros Autocomp Ltd** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Equity Chartered Accountants Ltd** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **EuSiB gAG Europäische Stiftung für innovative Bildung** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **ExteNet Systems** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **FAS Automotive** | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Fitas Elasticas Estrela Do Nordeste Ltda** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Hebei Zhongye Communication Technology Service Co., Ltd** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
@@ -43,7 +47,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Magnolia Silver Jewellery Group Ltd** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Medva GIS Ltd** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Modern Beauty Supplies** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
-- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **MSU Billings Foundation** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/metaencryptor)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **MSU Billings Foundation** (US, Education) | Stolen: financial data, student records | via [RansomLook](https://www.ransomlook.io/group/metaencryptor), [ransomware.live](https://www.ransomware.live/id/TVNVIEJpbGxpbmdzIEZvdW5kYXRpb25AbWV0YWVuY3J5cHRvcg==)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **One Budget Hotel** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi** | Stolen: financial data, databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Prima Hak d.o.o** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
@@ -52,7 +56,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Rosado 13 - Comercial De Combustiveis Ltda** | Stolen: financial data, databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Rumahduit** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Save Direct** | Stolen: customer data, employee/HR data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
-- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **Savills PLC** | Stolen: data (231 GB) | via [RansomLook](https://www.ransomlook.io/group/metaencryptor)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **Savills PLC** (GB, Professional Services) | Stolen: data (231 GB, 231 Gb) | via [RansomLook](https://www.ransomlook.io/group/metaencryptor), [ransomware.live](https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg==)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **SolidCAM** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/metaencryptor)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Studio Dentistico Salaris** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Tanzania Immigration Services Department** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
