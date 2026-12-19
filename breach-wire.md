@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-19 20:31 UTC** - last 14 days - 56 confirmed, 133 reported, 1173 claimed
+Last run **2026-12-19 23:14 UTC** - last 14 days - 56 confirmed, 134 reported, 1183 claimed
 
 | Status | Meaning |
 |---|---|
@@ -12,10 +12,29 @@ Last run **2026-12-19 20:31 UTC** - last 14 days - 56 confirmed, 133 reported, 1
 
 TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: triage hints, not attribution. "What was stolen" lists data categories and volumes only; no leaked values are copied here. `?` = company not parsed from the headline; follow the source.
 
+## 2026-12-20
+
+
+<details><summary>Claimed on leak sites / dark web / Telegram (10)</summary>
+
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **BTEE Airport Leak** | Stolen: customer data, personal data (PII), employee/HR data, credentials (14 GB, 7.5M rows) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **CIRSA** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/sanguis)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **City of Liddes** | Stolen: personal data (PII), employee/HR data, government IDs, financial data (2.9 GB, 4,566 people) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **ISCKSA** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/sanguis)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **JMCO Full Festivals** | Stolen: customer data, personal data (PII), employee/HR data, health data (4 GB, 944,594 individuals) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **Kimai Valais** | Stolen: customer data, employee/HR data, health data, financial data (2 MB, 370 users) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **Letunnel.com** | Stolen: employee/HR data, credentials, source code, mailboxes (30 MB) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **NAZIH GROUP** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/sanguis)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Office Public de l'Habitat d'Aubervilliers** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **Valais State Employee Union** | Stolen: customer data, personal data (PII), employee/HR data, financial data (180 MB) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
+
+</details>
+
 ## 2026-12-19
 
 - 2026-12-19 | **CONFIRMED** | not disclosed | **Konami** | Stolen: data (2.24 million accounts) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
 - 2026-12-19 | **CONFIRMED** | not disclosed | **Oxnard Union** | Stolen: customer data, personal data (PII), employee/HR data, student records | via [DataBreaches.net](https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/)
+- 2026-12-19 | **REPORTED** | not disclosed | ? "About 350,000 Albertans may be affected by cyberattack, province says" | Stolen: personal data (PII), health data (350,000 people) | via [DataBreaches.net](https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/)
 - 2026-12-19 | **REPORTED** | not disclosed | ? "Australian retailer Kmart apologises after customers hit in cyberattack - Reuters" | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5)
 
 <details><summary>Claimed on leak sites / dark web / Telegram (48)</summary>
@@ -76,7 +95,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-18 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | ? "Blue Badge holders' personal details exposed in parking supplier breach" | Stolen: customer data, financial data | via [The Register](https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266)
 - 2026-12-18 | **CONFIRMED** | Exploited public-facing app \[T1190\] | ? "British tax agency was hacked and never told 8.5 million people their data was stolen" | Stolen: financial data (8.5 million people) | via [The Record](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
 - 2026-12-18 | **CONFIRMED** | Third-party/trusted relationship \[T1199\] | ? "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft" | Stolen: not disclosed | via [The Record](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)
-- 2026-12-18 | **CONFIRMED** | not disclosed | **Quest Diagnostics** | Stolen: health data (2.45 million patients) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+- 2026-12-18 | **CONFIRMED** | not disclosed | **Quest Diagnostics** | Stolen: health data (2.45 million patients, 2 million people) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/), [Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTk9Sd2drOGFBY3BYWWxCdkR0V0Z4d2lNeUJkRDZrNGQyNHhVTkkzR1Z0YXdMR1NSdEE1d1NEVExyMzUyc19mNlFfNnNqTC1zUXZTYVA4aUdyN05oRnNLODVTRHZCLUVORWFfMWprb2U2eVNHX2hCTXpzMjFLcXlRNzFfZTFTc2RFcGQzeE9TRF9QbGZfMndmaldRV2dDaGdPaHc5ckJLb19NNWdNdmJPOFYxTERXazVHWDI4TnRfYl9TUQ?oc=5)
 - 2026-12-18 | **REPORTED** | not disclosed | **2 Polish Energy Companies** | Stolen: not disclosed | via [Dark Reading](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption)
 - 2026-12-18 | **REPORTED** | not disclosed | ? "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs" | Stolen: customer data, personal data (PII), government IDs | via [DataBreaches.net](https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/)
 - 2026-12-18 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **AMP** | Stolen: data (4,950 individuals) | via [Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5)
@@ -132,7 +151,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - alduin | **Carlsberg Polska - 222K** (Poland) | Stolen: customer data, personal data (PII), financial data | via [RansomLook](https://www.ransomlook.io/group/alduin), [TG RansomFeedNews](https://t.me/RansomFeedNews/18258)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Cheeky Grin** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Chem's Prim** | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
-- 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **Chiomenti** (IT, Professional Services) | Stolen: customer data, employee/HR data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz)
+- 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **Chiomenti** (IT, Professional Services) | Stolen: customer data, employee/HR data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Chrome Valley Lodge** | Stolen: employee/HR data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **CIA DO MARMORE** (Brazil) | Stolen: employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai), [TG RansomFeedNews](https://t.me/RansomFeedNews/18263)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - shiba | **City & County Of Honolulu** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18259)
@@ -167,7 +186,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Infor OS server documentation archive** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Interplast** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - payoutsking | **Ip** (Non Disponibile) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18265)
-- 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **iqvia.com** (US, Healthcare) | Stolen: employee/HR data, health data, financial data | via [ransomware.live](https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz)
+- 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **iqvia.com** (US, Healthcare) | Stolen: employee/HR data, health data, financial data | via [ransomware.live](https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **IT configuration and server files** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **IT Infrastructure Monitoring Archive** (Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai), [ransomware.live](https://www.ransomware.live/id/SVQgSW5mcmFzdHJ1Y3R1cmUgTW9uaXRvcmluZyBBcmNoaXZlQG1lZHVzYWxvY2tlcg==)
 - 2026-12-18 | CLAIMED | Ransomware \[T1486\] - bavacai | **IT network inventory and backup archive** | Stolen: databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
@@ -178,7 +197,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Iwatani Corporation** (Japan) | Stolen: employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/bavacai), [TG RansomFeedNews](https://t.me/RansomFeedNews/18261)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **J G Combate Comercio Varejista De Moveis** (BR, Retail & E-Commerce) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai), [ransomware.live](https://www.ransomware.live/id/SiBHIENvbWJhdGUgQ29tZXJjaW8gVmFyZWppc3RhIERlIE1vdmVpc0BtZWR1c2Fsb2NrZXI=)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Jain Electricals** | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
-- 2026-12-18 | CLAIMED | Exploited public-facing app \[T1190\] - 2027 Dataleaks | **knightsplc.com** (GB, Financial Services) | Stolen: customer data, health data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M=)
+- 2026-12-18 | CLAIMED | Exploited public-facing app \[T1190\] - 2027 Dataleaks | **knightsplc.com** (GB, Financial Services) | Stolen: customer data, health data, financial data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M=), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **kreiskrankenhaus-greiz.de** (Germany) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [TG RansomFeedNews](https://t.me/RansomFeedNews/18271)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Levitt-Safety** (CA, Manufacturing) | Stolen: personal data (PII), employee/HR data, health data, financial data | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Lindah & Newpc** | Stolen: health data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
