@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-20 08:31 UTC** - last 14 days - 53 confirmed, 134 reported, 1165 claimed
+Last run **2026-12-20 12:31 UTC** - last 14 days - 53 confirmed, 134 reported, 1168 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,6 +15,14 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-20
 
 - 2026-12-20 | **REPORTED** | not disclosed | ? "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach" | Stolen: customer data, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/)
+
+<details><summary>Claimed on leak sites / dark web / Telegram (3)</summary>
+
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Syntax | **Bolttech** (SG, Financial Services) | Stolen: data (34 MB) | via [ransomware.live](https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Panzer | **MC Real Estate Investments** (Other) | Stolen: data (42GB) | via [ransomware.live](https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **scigage** (US, Technology) | Stolen: customer data, contracts/internal docs (100 GB) | via [ransomware.live](https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20=)
+
+</details>
 
 ## 2026-12-19
 
