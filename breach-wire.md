@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-19 23:14 UTC** - last 14 days - 56 confirmed, 134 reported, 1183 claimed
+Last run **2026-12-20 00:31 UTC** - last 14 days - 53 confirmed, 132 reported, 1163 claimed
 
 | Status | Meaning |
 |---|---|
@@ -19,7 +19,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **BTEE Airport Leak** | Stolen: customer data, personal data (PII), employee/HR data, credentials (14 GB, 7.5M rows) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **CIRSA** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/sanguis)
-- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **City of Liddes** | Stolen: personal data (PII), employee/HR data, government IDs, financial data (2.9 GB, 4,566 people) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **City of Liddes** | Stolen: personal data (PII), employee/HR data, government IDs, financial data (2.9 GB) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **ISCKSA** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/sanguis)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **JMCO Full Festivals** | Stolen: customer data, personal data (PII), employee/HR data, health data (4 GB, 944,594 individuals) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - ven0m | **Kimai Valais** | Stolen: customer data, employee/HR data, health data, financial data (2 MB, 370 users) | via [RansomLook](https://www.ransomlook.io/group/ven0m)
@@ -37,7 +37,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-19 | **REPORTED** | not disclosed | ? "About 350,000 Albertans may be affected by cyberattack, province says" | Stolen: personal data (PII), health data (350,000 people) | via [DataBreaches.net](https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/)
 - 2026-12-19 | **REPORTED** | not disclosed | ? "Australian retailer Kmart apologises after customers hit in cyberattack - Reuters" | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (48)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (49)</summary>
 
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **1 Point Interactive** | Stolen: customer data, databases/backups | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - ransomhouse | **\[DISCLOSED\]Southwest Recovery Services** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/ransomhouse)
@@ -85,6 +85,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **TW-2 Architects** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - the cabal | **USPS — Sample Pack** (US, Government & Defense) | Stolen: data (7.7 MB) | via [RansomLook](https://www.ransomlook.io/group/the%20cabal), [ransomware.live](https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA==)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Volkswagen Konzernlogistik GmbH & Co. OHG** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **W\_\_\_\_\_\_\_ Law Firm** (Professional Services) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/V19fX19fX18gTGF3IEZpcm1AU3ViLVJvc2E=)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - metaencryptor | **Welgen One of Kentucky, LLC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/metaencryptor)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Woodlane Cabinet Company** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 
@@ -1476,40 +1477,6 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Belgium** (BE) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [ransomware.live](https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl), [TG RansomFeedNews](https://t.me/RansomFeedNews/17998)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Unknown - Spain** (ES) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [ransomware.live](https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ==), [TG RansomFeedNews](https://t.me/RansomFeedNews/17999)
 - 2026-12-06 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 Dataleaks | **Velocity Trade** (AU, Financial Services) | Stolen: financial data | via [ransomware.live](https://www.ransomware.live/id/VmVsb2NpdHkgVHJhZGVAMjAyNyBEYXRhbGVha3M=), [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks)
-
-</details>
-
-## 2026-12-05
-
-- 2026-12-05 | **CONFIRMED** | not disclosed | ? "GL.iNet admits using reverse shells on routers during breach response" | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
-- 2026-12-05 | **CONFIRMED** | not disclosed | ? "Hong Kong accounting body data breach exposes 110,000 people’s records" | Stolen: customer data, personal data (PII), financial data, credentials (110,000 people) | via [DataBreaches.net](https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/)
-- 2026-12-05 | **CONFIRMED** | Exploited public-facing app \[T1190\] + Third-party/trusted relationship \[T1199\] | **Mixpanel** | Stolen: customer data, credentials | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/), [SecurityWeek](https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/)
-- 2026-12-05 | **REPORTED** | not disclosed | ? "China-linked hackers used AI to breach US agencies, NYT reports - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5)
-- 2026-12-05 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "Hackers Exploit Critical WP Rocket Flaw to Breach WordPress Sites" | Stolen: not disclosed | via [TG cyber_security_channel](https://t.me/Cyber_Security_Channel/114124)
-
-<details><summary>Claimed on leak sites / dark web / Telegram (21)</summary>
-
-- 2026-12-05 | CLAIMED | not disclosed | ? "BreachForums leak was copied on handover day in August, not stolen in November" | Stolen: databases/backups | via [Security Affairs](https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html)
-- 2026-12-05 | CLAIMED | not disclosed | ? "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records" | Stolen: health data | via [DataBreaches.net](https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - kotik | **bloomapp.com** (US, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/kotik), [ransomware.live](https://www.ransomware.live/id/Ymxvb21hcHAuY29tQEtvdGlr)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **Certificate Retrieval System / Nexent Innovations** (US, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/spirals), [ransomware.live](https://www.ransomware.live/id/Q2VydGlmaWNhdGUgUmV0cmlldmFsIFN5c3RlbSB8IE5leGVudCBJbm5vdmF0aW9uc0BTcGlyYWxz), [TG RansomFeedNews](https://t.me/RansomFeedNews/17977)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - interlock | **Cleveland Independent School District** (USA) | Stolen: personal data (PII), employee/HR data, student records | via [RansomLook](https://www.ransomlook.io/group/interlock), [TG RansomFeedNews](https://t.me/RansomFeedNews/17991)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Enteracloud** (US, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/RW50ZXJhY2xvdWRAcWlsaW4=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17995)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **Graphic Packaging International** (US, Manufacturing) | Stolen: personal data (PII), employee/HR data, government IDs (31,745 employees) | via [RansomLook](https://www.ransomlook.io/group/takahashi), [ransomware.live](https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17976)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - lamashtu | **Hunza Group** (PK, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lamashtu), [ransomware.live](https://www.ransomware.live/id/SHVuemEgR3JvdXBAbGFtYXNodHU=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17992)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - wallstreet | **iDocket** (US, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/wallstreet), [ransomware.live](https://www.ransomware.live/id/aURvY2tldEBXYWxsc3RyZWV0), [TG RansomFeedNews](https://t.me/RansomFeedNews/17993)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - akira | **Leware Construction Company of Florida** (US, Manufacturing) | Stolen: customer data, personal data (PII), employee/HR data, government IDs (30 GB) | via [ransomware.live](https://www.ransomware.live/id/TGV3YXJlIENvbnN0cnVjdGlvbiBDb21wYW55IG9mIEZsb3JpZGFAYWtpcmE=)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **Liberty Mutual LEAK DATE: 2026-12-04** | Stolen: customer data (47 GB) | via [RansomLook](https://www.ransomlook.io/group/redwire)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - lamashtu | **Mudajaya Group Berhad** (MY, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lamashtu), [ransomware.live](https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1), [TG RansomFeedNews](https://t.me/RansomFeedNews/17990)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **NCM Engineering** (GB, Manufacturing) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - scarlettgroup | **specialty-hospital.com** (Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/scarlettgroup), [ransomware.live](https://www.ransomware.live/id/c3BlY2lhbHR5LWhvc3BpdGFsLmNvbUBTY2FybGV0dGdyb3Vw), [TG RansomFeedNews](https://t.me/RansomFeedNews/17974)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - h4x0r LAaB | **SUPERYACHTSCREW** (IO, Hospitality) | Stolen: personal data (PII) (41 records) | via [ransomware.live](https://www.ransomware.live/id/U1VQRVJZQUNIVFNDUkVXQGg0eDByIExBYUI=), [RansomLook](https://www.ransomlook.io/group/h4x0r%20laab)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Torres Martinez Desert Cahuilla Indians** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/pear)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - soul | **Turkish Airlines Business Class Services** (TR, Transportation) | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/soul), [ransomware.live](https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA=), [TG RansomFeedNews](https://t.me/RansomFeedNews/17975)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **UChicago Medicine LEAK DATE: 2026-12-04** | Stolen: personal data (PII), health data, student records | via [RansomLook](https://www.ransomlook.io/group/redwire)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **University of Rochester Medical Center LEAK DATE: 2026-12-04** | Stolen: personal data (PII), health data, student records | via [RansomLook](https://www.ransomlook.io/group/redwire)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **UNKNOWN - United States** (US) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/vexy), [ransomware.live](https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl), [TG RansomFeedNews](https://t.me/RansomFeedNews/17994)
-- 2026-12-05 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **ZYCA** (AU, Professional Services) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/WllDQSAoWmFtc2t5IFlhbyBDaGFydGVyZWQgQWNjb3VudGFudHMpQHFpbGlu)
 
 </details>
 
