@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-20 16:31 UTC** - last 14 days - 53 confirmed, 134 reported, 1171 claimed
+Last run **2026-12-20 20:12 UTC** - last 14 days - 53 confirmed, 134 reported, 1178 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,13 +16,20 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-20 | **REPORTED** | not disclosed | ? "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach" | Stolen: customer data, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (13)</summary>
 
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Barracuda | **Barton Kramer Inc** (US) | Stolen: databases/backups | via [ransomware.live](https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ==)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Syntax | **Bolttech** (SG, Financial Services) | Stolen: data (34 MB) | via [ransomware.live](https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **catalyst.com** (Technology) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **First Community Credit Union** (US, Financial Services) | Stolen: customer data, personal data (PII), government IDs, financial data (1,176 GB, 46,875 members) | via [ransomware.live](https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Greater Augusta Utility District** (US, Energy & Utilities) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4=)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Hotel Central GmbH** (AT, Hospitality) | Stolen: employee/HR data, health data, government IDs, financial data (19,504 records) | via [ransomware.live](https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE=)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - kazu | **HOY-VOY: Driving Education Platform** (ES, Education) | Stolen: student records | via [ransomware.live](https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ==)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Panzer | **MC Real Estate Investments** (Other) | Stolen: data (42GB) | via [ransomware.live](https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Neptune Marine** (Transportation) | Stolen: personal data (PII), employee/HR data, health data, government IDs | via [ransomware.live](https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ==)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Barracuda | **Rocky View County** (CA, Government & Defense) | Stolen: customer data, employee/HR data, health data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **scigage** (US, Technology) | Stolen: customer data, contracts/internal docs (100 GB) | via [ransomware.live](https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20=)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Barracuda | **Standish-Sterling Community Schools** (US, Education) | Stolen: employee/HR data, financial data, student records | via [ransomware.live](https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Zalutsky & Pinski, Ltd** (US) | Stolen: financial data | via [ransomware.live](https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy)
 
 </details>
