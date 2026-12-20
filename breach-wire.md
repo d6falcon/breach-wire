@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-20 05:25 UTC** - last 14 days - 53 confirmed, 134 reported, 1165 claimed
+Last run **2026-12-20 08:31 UTC** - last 14 days - 53 confirmed, 134 reported, 1165 claimed
 
 | Status | Meaning |
 |---|---|
@@ -47,7 +47,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **ExteNet Systems** (US, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **FAS Automotive** | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Fitas Elasticas Estrela Do Nordeste Ltda** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
-- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **GoJitsu** | Stolen: databases/backups (2.4 GB) | via [RansomLook](https://www.ransomlook.io/group/emperador)
+- 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **GoJitsu** (Technology) | Stolen: databases/backups (2.4 GB) | via [RansomLook](https://www.ransomlook.io/group/emperador), [ransomware.live](https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Hebei Zhongye Communication Technology Service Co., Ltd** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - falcon | **Hilcorp Energy Company** (US, Energy & Utilities) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/falcon), [ransomware.live](https://www.ransomware.live/id/SGlsY29ycCBFbmVyZ3kgQ29tcGFueUBGYWxjb24=)
 - 2026-12-19 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Hospital de Caridade Santa Rita** | Stolen: customer data, employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/bavacai)
