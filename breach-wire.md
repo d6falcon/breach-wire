@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-20 14:42 UTC** - last 14 days - 53 confirmed, 134 reported, 1169 claimed
+Last run **2026-12-20 16:31 UTC** - last 14 days - 53 confirmed, 134 reported, 1171 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,12 +16,14 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-20 | **REPORTED** | not disclosed | ? "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach" | Stolen: customer data, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (4)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
 
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Syntax | **Bolttech** (SG, Financial Services) | Stolen: data (34 MB) | via [ransomware.live](https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **catalyst.com** (Technology) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Hotel Central GmbH** (AT, Hospitality) | Stolen: employee/HR data, health data, government IDs, financial data (19,504 records) | via [ransomware.live](https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE=)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Panzer | **MC Real Estate Investments** (Other) | Stolen: data (42GB) | via [ransomware.live](https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **scigage** (US, Technology) | Stolen: customer data, contracts/internal docs (100 GB) | via [ransomware.live](https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20=)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Zalutsky & Pinski, Ltd** (US) | Stolen: financial data | via [ransomware.live](https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy)
 
 </details>
 
