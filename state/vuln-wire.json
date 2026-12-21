@@ -921,6 +921,24 @@
 {
 "src": "GitHub Advisory",
 "date": "2026-11-30",
+"title": "Duplicate Advisory: SQL injection in mysql2 under the server's NO_BACKSLASH_ESCAPES SQL mode",
+"text": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-f763-mv98-7rv9. This link is maintained to preserve external references.\n\n## Original Description\nmysql2 before 3.25.0 contains an sql injection vulnerability in Connection.format() and Connection.escape() because quotes are always backslash-escaped regardless of session SQL mode. When NO_BACKSLASH_ESCAPES is enabled, attackers can pass crafted values through ? placeholders in connection.query() to close string literals and append SQL, disclosing or modifying data. Improper Neutralization of Special Elements used in an SQL Command",
+"link": "https://github.com/advisories/GHSA-fx9j-5664-pqx4",
+"cves": [
+"GHSA-fx9j-5664-pqx4"
+],
+"nick": "",
+"product": "npm/mysql2",
+"fix": "no patched version yet",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-11-30",
 "title": "Apache Struts: Path-based access control bypass via action path mapping",
 "text": "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action",
 "link": "https://github.com/advisories/GHSA-mxcr-j5q5-7m98",
