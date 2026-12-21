@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-21 04:31 UTC** - last 14 days - 51 confirmed, 133 reported, 1159 claimed
+Last run **2026-12-21 05:58 UTC** - last 14 days - 51 confirmed, 133 reported, 1180 claimed
 
 | Status | Meaning |
 |---|---|
@@ -11,6 +11,35 @@ Last run **2026-12-21 04:31 UTC** - last 14 days - 51 confirmed, 133 reported, 1
 | CLAIMED | Ransomware leak site, dark-web forum or Telegram claim. Unverified; groups exaggerate and re-post |
 
 TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: triage hints, not attribution. "What was stolen" lists data categories and volumes only; no leaked values are copied here. `?` = company not parsed from the headline; follow the source.
+
+## 2026-12-21
+
+
+<details><summary>Claimed on leak sites / dark web / Telegram (21)</summary>
+
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #405** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDA1QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #406** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDA2QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #407** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDA3QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #408** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDA4QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #409** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDA5QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #410** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDEwQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #411** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDExQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #412** (US) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDEyQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #413** (US) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDEzQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #414** (US) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDE0QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #415** (US) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDE1QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #416** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDE2QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #417** (AR) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDE3QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #418** (DE) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDE4QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #419** (BE) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDE5QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #420** (BR) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDIwQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #421** (ZA) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDIxQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #422** (VN) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDIyQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #423** (US) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDIzQE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #424** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDI0QE4wbg==)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - Spirals | **MDCARE Vision Infonet** (Healthcare) | Stolen: health data, financial data | via [ransomware.live](https://www.ransomware.live/id/TURDQVJFIFZpc2lvbiBJbmZvbmV0QFNwaXJhbHM=)
+
+</details>
 
 ## 2026-12-20
 
