@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-21 00:31 UTC** - last 14 days - 51 confirmed, 132 reported, 1158 claimed
+Last run **2026-12-21 04:31 UTC** - last 14 days - 51 confirmed, 133 reported, 1159 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,9 +15,10 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-20
 
 - 2026-12-20 | **REPORTED** | not disclosed | ? "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach" | Stolen: customer data, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/)
+- 2026-12-20 | **REPORTED** | not disclosed | ? "Fuel leak halts launch countdown for SpaceX’s super-sized Starship - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5)
 - 2026-12-20 | **REPORTED** | Third-party/trusted relationship \[T1199\] | **Eurostar** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (17)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (18)</summary>
 
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Alduin | **Auto Contrôle Savoyard** (FR, Manufacturing) | Stolen: customer data, personal data (PII) | via [ransomware.live](https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Barracuda | **Barton Kramer Inc** (US) | Stolen: databases/backups | via [ransomware.live](https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ==)
@@ -34,6 +35,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Wallstreet | **QSR24h** (PL, Hospitality) | Stolen: customer data | via [ransomware.live](https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ=)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Barracuda | **Rocky View County** (CA, Government & Defense) | Stolen: customer data, employee/HR data, health data, contracts/internal docs | via [ransomware.live](https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - incransom | **scigage** (US, Technology) | Stolen: customer data, contracts/internal docs (100 GB) | via [ransomware.live](https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20=)
+- 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Somerset Academy of Las Vegas, Las Vegas, Nevada** (US, Education) | Stolen: customer data, employee/HR data, government IDs, financial data (1,906 GB, 9,528 students) | via [ransomware.live](https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE=)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - Barracuda | **Standish-Sterling Community Schools** (US, Education) | Stolen: employee/HR data, financial data, student records | via [ransomware.live](https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh)
 - 2026-12-20 | CLAIMED | Exfiltration + extortion \[T1657\] - pear | **Zalutsky & Pinski, Ltd** (US) | Stolen: financial data | via [ransomware.live](https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy)
 
