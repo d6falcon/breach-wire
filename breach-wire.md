@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-21 05:58 UTC** - last 14 days - 51 confirmed, 133 reported, 1180 claimed
+Last run **2026-12-21 08:31 UTC** - last 14 days - 51 confirmed, 133 reported, 1181 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,7 +15,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-21
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (21)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (22)</summary>
 
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #405** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDA1QE4wbg==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #406** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDA2QE4wbg==)
@@ -38,6 +38,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #423** (US) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDIzQE4wbg==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - N0n | **Company #424** (US) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/Q29tcGFueSAjNDI0QE4wbg==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - Spirals | **MDCARE Vision Infonet** (Healthcare) | Stolen: health data, financial data | via [ransomware.live](https://www.ransomware.live/id/TURDQVJFIFZpc2lvbiBJbmZvbmV0QFNwaXJhbHM=)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - Black X | **newbern** (US, Other) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/bmV3YmVybkBCbGFjayBY)
 
 </details>
 
@@ -72,7 +73,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-19
 
-- 2026-12-19 | **CONFIRMED** | not disclosed | **Konami** | Stolen: data (2.24 million accounts) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
+- 2026-12-19 | **CONFIRMED** | not disclosed | **Konami** | Stolen: personal data (2.24 million accounts, PII) (2.2 Million records) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/), [SecurityWeek](https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/)
 - 2026-12-19 | **CONFIRMED** | not disclosed | **Oxnard Union** | Stolen: customer data, personal data (PII), employee/HR data, student records | via [DataBreaches.net](https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/)
 - 2026-12-19 | **REPORTED** | not disclosed | ? "About 350,000 Albertans may be affected by cyberattack, province says" | Stolen: personal data (PII), health data (350,000 people) | via [DataBreaches.net](https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/)
 - 2026-12-19 | **REPORTED** | not disclosed | ? "Australian retailer Kmart apologises after customers hit in cyberattack - Reuters" | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9WQWFjUHE3dzcwcWJiNWItX1puT24wUHF4bjRuT2MwcjFnQzgxOVV6SERSVlR3bXFhZjhoOUo0bFF1dkx4SWJzVl9EWk52U1BxeThtcGdnb3F4MHJUdGs5UDVaRHh5SFN4TjJfWldDX2ZWUkdheE1VcHNMMnFYc0ozVTVGWmhCYVd4cXRyb3dQTldLLVJ4SC13WnpjM1F0OTFja3UwaFdDZ0NHc0l4YlhickNydEs4UGxPTTZn?oc=5)
