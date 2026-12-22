@@ -3624,6 +3624,24 @@
 {
 "src": "GitHub Advisory",
 "date": "2026-12-22",
+"title": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+"text": "## Summary\nOpenAM sandboxes Groovy scripts with `org.kohsuke.groovy.sandbox`, which only intercepts **runtime** calls. The Groovy compiler is configured with no AST-transform restriction, so compile-time annotations such as `@groovy.transform.ASTTest` and `@Grab` execute arbitrary code **during compilation**, before the runtime sandbox applies. Validating or creating a server-side script compiles it, so submitting a script is enough to run code.\n\n## Impact\nAny authenticated user with **script validate or create rights in any realm** — including delegated realm administrators, not only the super-admin — can execute arbitrary OS commands as the OpenAM JVM user, compromising the whole instance and every realm/tenant it hosts. The `validate` action alone triggers execution; no persistence or s",
+"link": "https://github.com/advisories/GHSA-5hgj-6j53-p729",
+"cves": [
+"CVE-2026-62261"
+],
+"nick": "",
+"product": "maven/org.openidentityplatform.openam:openam-scripting",
+"fix": "upgrade org.openidentityplatform.openam:openam-scripting to 16.1.2",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-22",
 "title": "vm2 host Promise species handling allows sandbox escape",
 "text": "### Summary\nWhen the embedder hands the sandbox a **host-realm `Promise`** (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that:\n\n1. The sandbox-side `.then/.catch/.finally` species neutralization is installed only on the sandbox intrinsic `Promise.prototype`; a **host** Promise keeps the host `Promise.prototype` methods, which never run it.\n2. The bridge's rejection-callback sanitizer only wraps a `then`/`catch` slot **when that slot holds a function** (`makeSanitizedPromiseCallback`, `lib/bridge.js:1172`; `normalizeHostPromiseCallbacks`, `:1271`). Calling `p.then()` / `p.catch()` with **no `onRejected`** makes V8 substitute its internal `Thrower`, which re-throws the raw h",
 "link": "https://github.com/advisories/GHSA-6454-5x88-m6jw",
@@ -3633,6 +3651,42 @@
 "nick": "",
 "product": "npm/vm2",
 "fix": "upgrade vm2 to 3.12.1",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-22",
+"title": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+"text": "- Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n- Vulnerability — pickle.loads() before signature verification (line 6797)\nCONFIRMED. The exact sequence is:\nmessage = pickle.loads(data) # line 6797 — deserializes first\nif not self._verify_signature(...): # line 6802 — verifies AFTER\nThis is a real pre-auth deserialization vulnerability.\nAny attacker who can reach the socket can send crafted pickle\ndata that executes arbitrary code BEFORE the signature is ever checked.\n\n- Patches\nThe Problem Has been Patched, the underlying patches are:\nFixed in 0.8.2:\n→ Empty allowed_ips in PRODUCTION/HARDENED mode now DENIES\nexternal IPs instead of allowing all\n→ Startup validation warns about dangerous conf",
+"link": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+"cves": [
+"CVE-2026-97386"
+],
+"nick": "",
+"product": "pip/AbstractIntegratedModule",
+"fix": "no patched version yet",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-22",
+"title": "OpenAM has remote code execution via XACML policy import",
+"text": "## Summary\n\nThe XACML policy import endpoint (`/xacml/policies`) instantiates arbitrary classes from attacker-controlled XACML XML. `XACMLPrivilegeUtils.createDefaultObject()` calls `Class.forName(className).newInstance()`, where `className` is taken from the `DataType` attribute of `<AttributeValue>` elements in the imported policy, with no allowlist. The `instanceof` type check runs only *after* instantiation, so the target class's static initializer and constructor already execute. Any class on the OpenAM classpath with a no-argument constructor can be instantiated, enabling **remote code execution**. A related sink in the resource-attribute path (`ResourceAttributeUtil`) is reachable from the same import.\n\n## Impact\n\n- Remote code execution via arbitrary class instantiation (static ini",
+"link": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx",
+"cves": [
+"CVE-2026-63468"
+],
+"nick": "",
+"product": "maven/org.openidentityplatform.openam:openam-entitlements",
+"fix": "upgrade org.openidentityplatform.openam:openam-entitlements to 16.1.2",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,

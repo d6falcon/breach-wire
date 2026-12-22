@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-22 19:31 UTC** - 79 exploited or zero-day, 55 critical or high
+Last run **2026-12-22 20:31 UTC** - 79 exploited or zero-day, 58 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -94,13 +94,16 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-23 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-131914 | Idunno AntiCsrf, deserialisation | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-27 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131914), [Vendor advisory](https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md), [The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html)
 - 2026-11-23 | **EXPLOITED** (zero-day, KEV, EPSS 2%) | CVE-2026-134624 | N-able MailAssure, SSRF | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-134624), [Vendor advisory](https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA), [The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html)
 
-## Critical and high, not known exploited (55)
+## Critical and high, not known exploited (58)
 
 <details><summary>Show</summary>
 
 - 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-145650 | npm/pnpm, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade pnpm to 12.10.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-jg5c-8mvg-5wph)
+- 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-62261 | maven/org.openidentityplatform.openam:openam-scripting, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade org.openidentityplatform.openam:openam-scripting to 16.1.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-5hgj-6j53-p729)
+- 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-97386 | pip/AbstractIntegratedModule, deserialisation | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-cj6c-8r52-wgg4)
 - 2026-12-22 | CRITICAL (EPSS 0.5%) | CVE-2026-93603 | npm/vm2, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vm2 to 3.12.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-j89j-5m6r-cr2q)
 - 2026-12-22 | CRITICAL (EPSS 0.5%) | CVE-2026-93606 | npm/vm2 | Exploit public-facing application \[T1190\] | Fix: upgrade vm2 to 3.12.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-6454-5x88-m6jw)
+- 2026-12-22 | CRITICAL | CVE-2026-63468 | maven/org.openidentityplatform.openam:openam-entitlements, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade org.openidentityplatform.openam:openam-entitlements to 16.1.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-f4gj-9m66-8rcx)
 - 2026-12-17 | CRITICAL (EPSS 18%) | CVE-2026-143945 | npm/node, memory corruption | Exploit public-facing application \[T1190\] | Fix: upgrade node to 26.15.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-x786-6gw9-p85p)
 - 2026-12-14 | HIGH (EPSS 90%) | CVE-2026-123158 | OpenBSD OpenSSH, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [Fortinet PSIRT](https://fortiguard.fortinet.com/psirt/FG-IR-26-297)
 - 2026-12-14 | CRITICAL | GHSA-8294-qrgq-r2pw | npm/@convex-dev/auth | Exploit public-facing application \[T1190\] | Fix: upgrade @convex-dev/auth to 0.0.99 | via [GitHub Advisory](https://github.com/advisories/GHSA-8294-qrgq-r2pw)
