@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-22 11:53 UTC** - last 14 days - 50 confirmed, 126 reported, 1217 claimed
+Last run **2026-12-22 12:31 UTC** - last 14 days - 50 confirmed, 127 reported, 1218 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,8 +15,9 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-22
 
 - 2026-12-22 | **REPORTED** | not disclosed | ? "Australian insurer nib probes unauthorised access to member data - Reuters" | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR2FuNm5tNFJvaTNqZ20wS2k1dmxOZlNrZmgzcnVCOExLZmRpdm5wdnhEWmM3SGNESmg5NGhHbjl6Rm5ZcklsbXQ4ZTVrVzU4VHJEZVZlbGU4WUpPaUlvMXNtN0N0UHk4bzJreWNLZTNxUDNSZ051NmZyeVkxaXRsZzJCdEpudFcxLXcxdTFCTXNCM20xNmtpNU1VdG1DQXphVUFsRUZ4bU1KSVA1NmxjT281ZW4?oc=5)
+- 2026-12-22 | **REPORTED** | not disclosed | ? "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners" | Stolen: health data | via [SecurityWeek](https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (66)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (67)</summary>
 
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **ABIOMED** | Stolen: employee/HR data, health data (516 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **ACWA Power** | Stolen: data (351 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
@@ -78,6 +79,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Shabra Group** | Stolen: customer data, employee/HR data (300 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Sprint Logistics** | Stolen: customer data, employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Storr Office Environments** | Stolen: customer data, employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
+- 2026-12-22 | CLAIMED | not disclosed | **Tax Agency** | Stolen: financial data (8.5 million people) | via [The Record](https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Thousand Islands Playhouse** | Stolen: data (120 GB, 48,800 people) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Trevali** | Stolen: data (1.2 TB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Vale** | Stolen: data (1.1 TB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
@@ -173,7 +175,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **securex.be** (BE, Technology) | Stolen: customer data, employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c2VjdXJleC5iZUAyMDI3IERhdGFsZWFrcw==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Spanische Agentur für internationale Entwicklung** (ES, Government & Defense) | Stolen: employee/HR data, databases/backups (1.38 TB, 64 users) | via [RansomLook](https://www.ransomlook.io/group/eclipse), [ransomware.live](https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Spring Run Golf Club** (US, Hospitality) | Stolen: customer data, employee/HR data, financial data (25 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/U3ByaW5nIFJ1biBHb2xmIENsdWJAQW9xaW4=)
-- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **sw-au.com** (AU) | Stolen: customer data, personal data (PII), employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c3ctYXUuY29tQDIwMjcgRGF0YWxlYWtz)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - Vortex | **TAKKION** | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/VEFLS0lPTkBWb3J0ZXg=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **thebartonpartnership.com** (GB, Professional Services) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/dGhlYmFydG9ucGFydG5lcnNoaXAuY29tQDIwMjcgRGF0YWxlYWtz)
