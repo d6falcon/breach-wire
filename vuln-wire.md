@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-21 20:31 UTC** - 77 exploited or zero-day, 50 critical or high
+Last run **2026-12-22 00:31 UTC** - 77 exploited or zero-day, 51 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -92,7 +92,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-23 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-131914 | Idunno AntiCsrf, deserialisation | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-27 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131914), [Vendor advisory](https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md), [The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html)
 - 2026-11-23 | **EXPLOITED** (zero-day, KEV, EPSS 2%) | CVE-2026-134624 | N-able MailAssure, SSRF | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-134624), [Vendor advisory](https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA), [The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html)
 
-## Critical and high, not known exploited (50)
+## Critical and high, not known exploited (51)
 
 <details><summary>Show</summary>
 
@@ -117,6 +117,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-09 | CRITICAL (EPSS 0.5%) | CVE-2026-103934 | npm/@enclave-vm/core, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade @enclave-vm/core to 2.15.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-r2vf-x7cg-3g52)
 - 2026-12-09 | CRITICAL (EPSS 0.4%) | CVE-2026-95855 | npm/@circleci/mcp-server-circleci | Exploit public-facing application \[T1190\] | Fix: upgrade @circleci/mcp-server-circleci to 0.17.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-jwj7-74jh-p5c4)
 - 2026-12-09 | CRITICAL (EPSS 0.4%) | CVE-2026-129311 | npm/@enclave-vm/core | Exploit public-facing application \[T1190\] | Fix: upgrade @enclave-vm/core to 2.19.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-7h2h-f5h3-mjg5)
+- 2026-12-08 | CRITICAL (EPSS 2%) | CVE-2026-120506 | pip/orjson, memory corruption | Exploit public-facing application \[T1190\] | Fix: no patched version yet | via [GitHub Advisory](https://github.com/advisories/GHSA-x24x-6cph-g679)
 - 2026-12-08 | CRITICAL (EPSS 0.8%) | CVE-2026-82401 | go/gogs.io/gogs | Exploit public-facing application \[T1190\] | Fix: upgrade gogs.io/gogs to 0.14.4 | via [GitHub Advisory](https://github.com/advisories/GHSA-2grc-qr7q-6m36)
 - 2026-12-08 | CRITICAL (EPSS 0.2%) | CVE-2026-126837 | npm/mongodb | Exploit public-facing application \[T1190\] | Fix: upgrade mongodb to 7.8.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-qmhq-mh7j-xr7c)
 - 2026-12-08 | CRITICAL | GHSA-g4r6-w5jw-q3j6 | nuget/microsoft.native.quic.msquic.schannel, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade microsoft.native.quic.msquic.schannel to 2.5.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-g4r6-w5jw-q3j6)
