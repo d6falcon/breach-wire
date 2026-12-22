@@ -1390,6 +1390,24 @@
 "extra_link": ""
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-06",
+"title": "Duplicate Advisory: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+"text": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-jg5c-8mvg-5wph. This link is maintained to preserve external references.\n\n## Original Description\npnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution. Improper Limitation of a Pathname to a Restricted Directory",
+"link": "https://github.com/advisories/GHSA-385w-h9pq-mg7q",
+"cves": [
+"GHSA-385w-h9pq-mg7q"
+],
+"nick": "",
+"product": "npm/pnpm",
+"fix": "no patched version yet",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "BleepingComputer",
 "date": "2026-12-07",
 "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
@@ -3562,6 +3580,122 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-22",
+"title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+"text": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+"cves": [
+"CVE-2026-138442"
+],
+"nick": "",
+"product": "ServiceNow AI Platform",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-25",
+"ransomware": false
+},
+"extra_link": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-22",
+"title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+"text": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
+"cves": [
+"CVE-2026-145459"
+],
+"nick": "",
+"product": "Apple iOS and iPadOS",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-25",
+"ransomware": false
+},
+"extra_link": "https://support.apple.com/en-us/150281"
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-22",
+"title": "vm2 host Promise species handling allows sandbox escape",
+"text": "### Summary\nWhen the embedder hands the sandbox a **host-realm `Promise`** (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that:\n\n1. The sandbox-side `.then/.catch/.finally` species neutralization is installed only on the sandbox intrinsic `Promise.prototype`; a **host** Promise keeps the host `Promise.prototype` methods, which never run it.\n2. The bridge's rejection-callback sanitizer only wraps a `then`/`catch` slot **when that slot holds a function** (`makeSanitizedPromiseCallback`, `lib/bridge.js:1172`; `normalizeHostPromiseCallbacks`, `:1271`). Calling `p.then()` / `p.catch()` with **no `onRejected`** makes V8 substitute its internal `Thrower`, which re-throws the raw h",
+"link": "https://github.com/advisories/GHSA-6454-5x88-m6jw",
+"cves": [
+"CVE-2026-93606"
+],
+"nick": "",
+"product": "npm/vm2",
+"fix": "upgrade vm2 to 3.12.1",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-22",
+"title": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+"text": "**Affected:** vm2 3.11.8 (fork), Node.js 26\n**Impact:** Full host code execution from sandboxed script\n**Requires:** the embedder exposes a non-strict (sloppy-mode) host function to the sandbox\n\n## Summary\n\nIf the host exposes an ordinary function into the sandbox and sandboxed code calls it without a receiver, V8 binds `this` to the host's global object. vm2 passes that global straight back, so the sandbox can read `this.process` and run arbitrary commands on the host.\n\nExposing functions is vm2's normal use case, so this breaks the sandbox's core guarantee.\n\n## Root cause\n\n`lib/bridge.js`, the `apply` trap on `BaseHandler`:\n\n```js\ncontext = otherFromThis(context);              // ~L2273: nullish stays nullish\n...\nret = otherReflectApply(object, context, args); // ~L2299: host fn invoked ",
+"link": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q",
+"cves": [
+"CVE-2026-93603"
+],
+"nick": "",
+"product": "npm/vm2",
+"fix": "upgrade vm2 to 3.12.1",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-22",
+"title": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+"text": "## Summary\n\nOn the Rust pnpm v12 install path, a dependency's `package.json` `version` string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a project runs with `enable-global-virtual-store=true`, a fresh or resolving install (`pnpm install` with no or a stale lockfile, `pnpm add`, `pnpm update`) of an attacker-published tarball or git dependency whose manifest carries a traversal `version` such as `\"../../../../../../tmp/PWNED\"` builds a store-relative path that escapes the store. The escaped directory is created, and the dependency's content-addressed files are then imported into it, giving an attacker who controls a resolved dependency an arbitrary-path file write and overwrite at install time. The fresh/resolution install path",
+"link": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph",
+"cves": [
+"CVE-2026-145650"
+],
+"nick": "",
+"product": "npm/pnpm",
+"fix": "upgrade pnpm to 12.10.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Rapid7",
+"date": "2026-12-22",
+"title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+"text": "Overview While performing continuous red-teaming exercises through Vector Command , Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an unauthenticated deserialization leading to RCE, an unauthenticated arbitrary file write, and an unauthenticated directory read. Product description ScanWorkX is a barcode-driven warehouse solution to help facilitate production picking operations. Impact The main deserialization vulnerability allows for an unauthenticated attacker to submit a crafted packet to the ScanWorkX service running on port 20001 to trigger code execution in the context of the service account running the ScanWorkX service on the host. Additionally, the file write vulnerability allows an unauthenticated attacker to write any arbitrary file type to the se",
+"link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+"cves": [
+"CVE-2026-113805",
+"CVE-2026-113806",
+"CVE-2026-113807"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "SecurityWeek",
 "date": "2026-12-22",
 "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
@@ -3603,6 +3737,7 @@
 "product": "PHP",
 "title": "RCE via OOM corruption"
 },
+"CVE-2026-113805": {},
 "CVE-2026-114938": {
 "product": "Oracle Java SE",
 "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0"
