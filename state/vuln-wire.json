@@ -3444,7 +3444,7 @@
 "src": "CISA KEV",
 "date": "2026-12-18",
 "title": "Acronis Backup Improper Authorization Vulnerability",
-"text": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+"text": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
 "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
 "cves": [
 "CVE-2026-152070"
