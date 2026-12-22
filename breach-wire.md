@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-22 02:15 UTC** - last 14 days - 50 confirmed, 124 reported, 1151 claimed
+Last run **2026-12-22 04:31 UTC** - last 14 days - 50 confirmed, 124 reported, 1157 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,8 +15,13 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-22
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
 
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - space bears | **Athena Care Homes** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/space%20bears)
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - black x | **Bayawan City** | Stolen: personal data (PII), employee/HR data, health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/black%20x)
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - space bears | **Hallmark Luxury Care Homes** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/space%20bears)
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **L & Co PLT** | Stolen: customer data, government IDs, financial data (230 GB) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **MediCard / AIA** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/spirals)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Seneca Insurance** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
 
 </details>
@@ -34,7 +39,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-21 | **REPORTED** | not disclosed | **Portugal's Caixa Geral de Depositos** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1peG9JWUdWZXZVNnNLVXVlQVhBNjRNQW1aaHd4WVBJTmd3NnZfblNSNkVuWVlRMVZybzRIdWxhSHUyR2dlb1VBMXJsRUQ2MTkxVlVLWnpnUWphM1pkSTRwRDBNTmV4SVBycGRWV0NBcnVBZW5lM0ZZUzV5alIwNnB3RjlBd0cwLTdGcGtFN0VHSTI0QkpHdXktbS1ScXhTakE?oc=5)
 - 2026-12-21 | **REPORTED** | not disclosed | **Yazio** | Stolen: personal data (PII) (26.5 million users) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (80)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (81)</summary>
 
 - 2026-12-21 | CLAIMED | not disclosed | ? "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database" | Stolen: employee/HR data, databases/backups | via [DataBreaches.net](https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **accace.com** (DE, Professional Services) | Stolen: customer data, personal data (PII), employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/YWNjYWNlLmNvbUAyMDI3IERhdGFsZWFrcw==)
@@ -95,7 +100,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **pacificradiology.com** (US, Healthcare) | Stolen: personal data (PII), employee/HR data, health data, credentials | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/cGFjaWZpY3JhZGlvbG9neS5jb21AMjAyNyBEYXRhbGVha3M=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - global secret group | **Palomar Technologies** (US, Technology) | Stolen: employee/HR data (1.52 TB) | via [RansomLook](https://www.ransomlook.io/group/global%20secret%20group), [ransomware.live](https://www.ransomware.live/id/UGFsb21hciBUZWNobm9sb2dpZXNAR2xvYmFsIFNlY3JldCBHcm91cA==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - global secret group | **PEACE, Inc** (US) | Stolen: employee/HR data (235 GB) | via [RansomLook](https://www.ransomlook.io/group/global%20secret%20group), [ransomware.live](https://www.ransomware.live/id/UEVBQ0UsIEluYy5AR2xvYmFsIFNlY3JldCBHcm91cA==)
-- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Pioneer Drive Baptist Church** | Stolen: data (65 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Pioneer Drive Baptist Church** (US, Other) | Stolen: data (65 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project), [ransomware.live](https://www.ransomware.live/id/UGlvbmVlciBEcml2ZSBCYXB0aXN0IENodXJjaEBEYXJrIFByb2plY3Q=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **polo.works** (DE, Technology) | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/cG9sby53b3Jrc0AyMDI3IERhdGFsZWFrcw==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Premier Care Dental Management & Dental 365** (US, Healthcare) | Stolen: customer data, personal data, health data (PII), employee/HR data, health data (348 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project), [ransomware.live](https://www.ransomware.live/id/UHJlbWllciBDYXJlIERlbnRhbCBNYW5hZ2VtZW50ICYgRGVudGFsIDM2NUBEYXJrIFByb2plY3Q=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - money message | **Punjab Milk Foods** (IN, Agriculture and Food Production) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/money%20message), [ransomware.live](https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl)
@@ -106,8 +111,9 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **securex.be** (BE, Technology) | Stolen: customer data, employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c2VjdXJleC5iZUAyMDI3IERhdGFsZWFrcw==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Spanische Agentur für internationale Entwicklung** (ES, Government & Defense) | Stolen: employee/HR data, databases/backups (1.38 TB, 64 users) | via [RansomLook](https://www.ransomlook.io/group/eclipse), [ransomware.live](https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Spring Run Golf Club** (US, Hospitality) | Stolen: customer data, employee/HR data, financial data (25 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/U3ByaW5nIFJ1biBHb2xmIENsdWJAQW9xaW4=)
-- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data (PII) (PII) (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **sw-au.com** (AU) | Stolen: customer data, personal data (PII), employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c3ctYXUuY29tQDIwMjcgRGF0YWxlYWtz)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - Vortex | **TAKKION** | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/VEFLS0lPTkBWb3J0ZXg=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **thebartonpartnership.com** (GB, Professional Services) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/dGhlYmFydG9ucGFydG5lcnNoaXAuY29tQDIwMjcgRGF0YWxlYWtz)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **tonkin.com.au** (AU, Other) | Stolen: customer data, personal data (PII), financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/dG9ua2luLmNvbS5hdUAyMDI3IERhdGFsZWFrcw==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - dark project | **Totowa Public Schools** (US, Education) | Stolen: student records (24 GB) | via [RansomLook](https://www.ransomlook.io/group/dark%20project), [ransomware.live](https://www.ransomware.live/id/VG90b3dhIFB1YmxpYyBTY2hvb2xzQERhcmsgUHJvamVjdA==)
