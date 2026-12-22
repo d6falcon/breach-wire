@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-22 08:31 UTC** - 78 exploited or zero-day, 51 critical or high
+Last run **2026-12-22 11:53 UTC** - 78 exploited or zero-day, 51 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -14,7 +14,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 
 ## Exploited or zero-day (78)
 
-- 2026-12-22 | **ZERO-DAY** | CVE-2026-145459 | Apple iOS and iPadOS, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html), [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)
+- 2026-12-22 | **ZERO-DAY** | CVE-2026-145459 | Apple iOS and iPadOS, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/), [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
 - 2026-12-18 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-146888 | Mitel MiCollab, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-21 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888), [Vendor advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015)
 - 2026-12-18 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-152079 | Acronis Backup, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079), [Vendor advisory](https://security-advisory.acronis.com/advisories/SEC-12778)
 - 2026-12-18 | **EXPLOITED** (KEV, EPSS 3%) | CVE-2026-146859 | Mitel MiCollab, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-21 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146859), [Vendor advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015)
