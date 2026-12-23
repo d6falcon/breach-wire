@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-23 16:31 UTC** - 79 exploited or zero-day, 60 critical or high
+Last run **2026-12-23 19:12 UTC** - 83 exploited or zero-day, 60 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,8 +12,12 @@ Last run **2026-12-23 16:31 UTC** - 79 exploited or zero-day, 60 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (79)
+## Exploited or zero-day (83)
 
+- 2026-12-23 | **EXPLOITED** (KEV, EPSS 26%) | CVE-2026-125615 | Six Apart Movable Type, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615), [Vendor advisory](https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html)
+- 2026-12-23 | **EXPLOITED** (KEV, EPSS 0.8%) | CVE-2026-156441 | Quantum CatDV, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-12-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441), [Vendor advisory](https://www.quantum.com/en/service-support/downloads-and-firmware/catdv)
+- 2026-12-23 | **EXPLOITED** (KEV, EPSS 0.8%) | CVE-2026-144980 | Six Apart Movable Type, info disclosure | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980), [Vendor advisory](https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html)
+- 2026-12-23 | **EXPLOITED** (KEV, EPSS 0.5%) | CVE-2026-156442 | Quantum CatDV | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442), [Vendor advisory](https://www.quantum.com/en/service-support/downloads-and-firmware/catdv)
 - 2026-12-22 | **EXPLOITED** (KEV, EPSS 3%) | CVE-2026-138442 | ServiceNow AI Platform, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-25 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442), [Vendor advisory](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765)
 - 2026-12-22 | **EXPLOITED** (zero-day, KEV, EPSS 0.6%) | CVE-2026-145459 | Apple iOS and iPadOS, SQL injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-25 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459), [Vendor advisory](https://support.apple.com/en-us/150281), [SecurityWeek](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/), [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
 - 2026-12-18 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-146888 | Mitel MiCollab, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-21 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888), [Vendor advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015)

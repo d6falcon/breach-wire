@@ -3804,6 +3804,90 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-23",
+"title": "Six Apart Movable Type OS Command Injection Vulnerability",
+"text": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
+"cves": [
+"CVE-2026-125615"
+],
+"nick": "",
+"product": "Six Apart Movable Type",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-26",
+"ransomware": false
+},
+"extra_link": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-23",
+"title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+"text": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
+"cves": [
+"CVE-2026-144980"
+],
+"nick": "",
+"product": "Six Apart Movable Type",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-26",
+"ransomware": false
+},
+"extra_link": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-23",
+"title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+"text": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
+"cves": [
+"CVE-2026-156441"
+],
+"nick": "",
+"product": "Quantum CatDV",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-26",
+"ransomware": false
+},
+"extra_link": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-23",
+"title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+"text": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+"cves": [
+"CVE-2026-156442"
+],
+"nick": "",
+"product": "Quantum CatDV",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2026-12-26",
+"ransomware": false
+},
+"extra_link": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv"
+},
+{
 "src": "Palo Alto",
 "date": "2026-12-23",
 "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
