@@ -3802,6 +3802,43 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "Palo Alto",
+"date": "2026-12-23",
+"title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+"text": "",
+"link": "https://security.paloaltonetworks.com/CVE-2026-109618",
+"cves": [
+"CVE-2026-109618",
+"CVE-2026-109619"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Palo Alto",
+"date": "2026-12-23",
+"title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+"text": "",
+"link": "https://security.paloaltonetworks.com/CVE-2026-111497",
+"cves": [
+"CVE-2026-111497"
+],
+"nick": "",
+"product": "Palo Alto Portfolio Status",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
