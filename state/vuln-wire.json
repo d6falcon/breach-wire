@@ -1147,6 +1147,24 @@
 "extra_link": ""
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-02",
+"title": "Spring Boot request matchers may allow authorization bypass through trailing-slash path normalization",
+"text": "Request matchers created by EndpointRequest and PathRequest may not correctly handle paths with trailing slashes.\nThis may prevent security matching rules from having the intended effect and leave a path unintentionally unsecured. Improper Limitation of a Pathname to a Restricted Directory",
+"link": "https://github.com/advisories/GHSA-qrf8-rpgm-gx6r",
+"cves": [
+"CVE-2026-59414"
+],
+"nick": "",
+"product": "maven/org.springframework.boot:spring-boot-security",
+"fix": "upgrade org.springframework.boot:spring-boot-security to 4.0.10; upgrade org.springframework.boot:spring-boot-security to 4.1.3",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "Tenable",
 "date": "2026-12-02",
 "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",

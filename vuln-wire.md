@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-22 20:31 UTC** - 79 exploited or zero-day, 58 critical or high
+Last run **2026-12-23 00:31 UTC** - 79 exploited or zero-day, 59 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -94,7 +94,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-23 | **EXPLOITED** (KEV, EPSS 4%) | CVE-2026-131914 | Idunno AntiCsrf, deserialisation | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-27 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131914), [Vendor advisory](https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md), [The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html)
 - 2026-11-23 | **EXPLOITED** (zero-day, KEV, EPSS 2%) | CVE-2026-134624 | N-able MailAssure, SSRF | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-134624), [Vendor advisory](https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA), [The Hacker News](https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html)
 
-## Critical and high, not known exploited (58)
+## Critical and high, not known exploited (59)
 
 <details><summary>Show</summary>
 
@@ -137,6 +137,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-03 | CRITICAL (EPSS 0.4%) | CVE-2026-65840 | go/github.com/getfider/fider | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/getfider/fider to 0.36.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-vxjw-gv4f-vq58)
 - 2026-12-02 | CRITICAL (EPSS 3%) | CVE-2026-124827 | **Django4Shell**: djangoproject Django, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html), [SecurityWeek](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
 - 2026-12-02 | CRITICAL (EPSS 2%) | CVE-2026-132092 | pip/Django, SQL injection | Exploit public-facing application \[T1190\] | Fix: upgrade Django to 5.2.20; upgrade Django to 6.0.11 | via [GitHub Advisory](https://github.com/advisories/GHSA-c7wh-8726-4mmj)
+- 2026-12-02 | CRITICAL (EPSS 0.8%) | CVE-2026-59414 | maven/org.springframework.boot:spring-boot-security, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade org.springframework.boot:spring-boot-security to 4.0.10; upgrade org.springframework.boot:spring-boot-security to 4.1.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-qrf8-rpgm-gx6r)
 - 2026-12-01 | CRITICAL (EPSS 1%) | CVE-2026-137199 | npm/cross-spawn, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade cross-spawn to 7.1.0; upgrade cross-spawn to 6.0.7 | via [GitHub Advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
 - 2026-12-01 | CRITICAL (EPSS 0.8%) | CVE-2026-140016 | rubygems/websocket-driver, DoS | Application or system exploitation (DoS) \[T1499.004\] | Fix: upgrade websocket-driver to 0.9.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-pf93-24xc-xgxc)
 - 2026-12-01 | CRITICAL (EPSS 0.6%) | CVE-2026-140004 | npm/websocket-driver, DoS | Application or system exploitation (DoS) \[T1499.004\] | Fix: upgrade websocket-driver to 0.8.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-v36f-rjg3-3v46)
