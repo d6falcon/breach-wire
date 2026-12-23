@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-23 00:31 UTC** - last 14 days - 49 confirmed, 115 reported, 1228 claimed
+Last run **2026-12-23 00:36 UTC** - last 14 days - 49 confirmed, 116 reported, 1229 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,6 +14,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-23
 
+- 2026-12-23 | **REPORTED** | not disclosed | **Rethinking** | Stolen: contracts/internal docs | via [DataBreaches.net](https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/)
 
 <details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
 
@@ -39,8 +40,9 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-22 | **REPORTED** | not disclosed | ? "Suspected cyberattack disrupts major Russian pharmacy chains" | Stolen: customer data | via [The Record](https://therecord.media/russia-pharmacies-cyberattack-outage)
 - 2026-12-22 | **REPORTED** | Exploited public-facing app \[T1190\] | **HMRC** | Stolen: personal data (PII), financial data | via [DataBreaches.net](https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (116)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (117)</summary>
 
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - Redwire | **1-800Accountant** (US, Professional Services) | Stolen: customer data, employee/HR data, financial data (39 GB, 2 million records) | via [ransomware.live](https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU=)
 - 2026-12-22 | CLAIMED | not disclosed | ? "ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns" | Stolen: customer data | via [Security Affairs](https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **ABIOMED** | Stolen: employee/HR data, health data (516 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **ACWA Power** | Stolen: data (351 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
@@ -120,7 +122,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **NeuroCheck** (Germany) | Stolen: customer data, employee/HR data (800 GB, 37 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18328)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Northwest Synergy** | Stolen: customer data, employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Nutricia MMP Danone Multi Nutrition** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
-- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - global secret group | **Opus Packaging** | Stolen: employee/HR data (125 GB) | via [RansomLook](https://www.ransomlook.io/group/global%20secret%20group)
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - global secret group | **Opus Packaging** (US, Manufacturing) | Stolen: employee/HR data (125 GB) | via [RansomLook](https://www.ransomlook.io/group/global%20secret%20group), [ransomware.live](https://www.ransomware.live/id/T3B1cyBQYWNrYWdpbmdAR2xvYmFsIFNlY3JldCBHcm91cA==)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Opus Technologies** | Stolen: customer data, employee/HR data, health data, financial data (200 users) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **Oralhome** (CO, Healthcare) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play), [ransomware.live](https://www.ransomware.live/id/T3JhbGhvbWVAcGxheQ==)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Panion BF Biotech** (Taiwan) | Stolen: employee/HR data, health data (675 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18325)
@@ -131,7 +133,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Pollak Food & Medical Distributors** (US, Agriculture and Food Production) | Stolen: customer data, employee/HR data, health data, financial data (830 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/UG9sbGFrIEZvb2QgJiBNZWRpY2FsIERpc3RyaWJ1dG9yc0BBb3Fpbg==)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Premier Medical Laboratory, Inc** (US, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/UHJlbWllciBNZWRpY2FsIExhYm9yYXRvcnksIEluY0BpbmNyYW5zb20=)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Protean Construction Products** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
-- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **rba.es** | Stolen: customer data, personal data (PII), employee/HR data, financial data (907 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
+- 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **rba.es** (ES, Professional Services) | Stolen: customer data, personal data (PII), employee/HR data, financial data (907 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/cmJhLmVzQEJyYWluQ2lwaGVy)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - play | **RCO Services** (US, Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/play), [ransomware.live](https://www.ransomware.live/id/UkNPIFNlcnZpY2VzQHBsYXk=)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **REACH4 Communications** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-22 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Reinova S.p.A** | Stolen: data (564 GB) | via [RansomLook](https://www.ransomlook.io/group/climax)
@@ -246,7 +248,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **securex.be** (BE, Technology) | Stolen: customer data, employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c2VjdXJleC5iZUAyMDI3IERhdGFsZWFrcw==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Spanische Agentur für internationale Entwicklung** (ES, Government & Defense) | Stolen: employee/HR data, databases/backups (1.38 TB, 64 users) | via [RansomLook](https://www.ransomlook.io/group/eclipse), [ransomware.live](https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Spring Run Golf Club** (US, Hospitality) | Stolen: customer data, employee/HR data, financial data (25 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/U3ByaW5nIFJ1biBHb2xmIENsdWJAQW9xaW4=)
-- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **sw-au.com** (AU) | Stolen: customer data, personal data (PII), employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c3ctYXUuY29tQDIwMjcgRGF0YWxlYWtz)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - Vortex | **TAKKION** | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/VEFLS0lPTkBWb3J0ZXg=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **thebartonpartnership.com** (GB, Professional Services) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/dGhlYmFydG9ucGFydG5lcnNoaXAuY29tQDIwMjcgRGF0YWxlYWtz)
