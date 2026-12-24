@@ -3813,9 +3813,31 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-24",
+"title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+"text": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+"link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+"cves": [
+"CVE-2026-107101"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
+"CVE-2026-107101": {
+"product": "Trellix HX Console",
+"title": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information."
+},
 "CVE-2026-109618": {
 "product": "PHP",
 "title": "RCE via OOM corruption"

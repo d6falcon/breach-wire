@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-24 08:31 UTC** - last 14 days - 53 confirmed, 114 reported, 1190 claimed
+Last run **2026-12-24 11:46 UTC** - last 14 days - 53 confirmed, 116 reported, 1191 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,8 +15,10 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-24
 
 - 2026-12-24 | **REPORTED** | not disclosed | ? "Data breach at South Korean power corp leads to leak of classified military documents - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPck53c1VlN3hRS1ZyVEdxQXgzQWhYQXRxODcwTVZCTVBSSzY4WmtkcnpmVlNuNVo2SjFqVktCVG9aM0pxWUlKSnBvakozR3RCZE9ucHRoX09OZTV2Z2d1OGFlSE5ybGFpM0hxTkxPSHdnLWhvNlhkTnJUVWNJVWxKRm1qbzZBT3NZWjFZZ0x3YU1Kdl9IVGpqeTgxS2ZaSm5ZVk94dVpTRUh1b3M1NkItRllNbXlBb2tHc0J2dWRQNmNiWUZRcEw2YQ?oc=5)
+- 2026-12-24 | **REPORTED** | not disclosed | ? "Italy finds Samsung Bioepis, Biogen, Genentech, Novartis breached EU competition rules - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaElRZUlpdy0ybGllREYyYzFaRHFnVGh4OTZWTzNDMUlPZ0dxMzVBWWtqMzk1RXhpdjFmRkNnVEZQMTZCWEJvellaOERZYlpIQnBfaFFLQmZHSEFQaWYtWDdudy1qTUVVcEt3eUlHdlBkOXI0YkZYc2NKYTI3a3BCNHlaanUyWktuYXAxUzJpNVMzSUotMGt2TENpeWhuRXBqa1poSXFsSzNpTjB5bGpYNmNxdEJILUFyY20wcHAwdjNVYzZqbGtj?oc=5)
+- 2026-12-24 | **REPORTED** | not disclosed | ? "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached - Reuters" | Stolen: health data | via [Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (17)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (18)</summary>
 
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Answering Legal** (Professional Services) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/QW5zd2VyaW5nIExlZ2FsQGV2ZXJlc3Q=)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Benincasa Law Firm** (Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/QmVuaW5jYXNhIExhdyBGaXJtQGV2ZXJlc3Q=)
@@ -24,6 +26,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Bordas & Bordas** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18400), [ransomware.live](https://www.ransomware.live/id/Qm9yZGFzICYgQm9yZGFzQGV2ZXJlc3Q=)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **CNC Catastrophe & National Claims** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18401), [ransomware.live](https://www.ransomware.live/id/Q05DIENhdGFzdHJvcGhlICYgTmF0aW9uYWwgQ2xhaW1zQGV2ZXJlc3Q=)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Column Case Management** (Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/Q29sdW1uIENhc2UgTWFuYWdlbWVudEBldmVyZXN0)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - abyss-data | **Community Resource Project** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/abyss-data)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **COMPEX** | Stolen: health data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/Q09NUEVYQGV2ZXJlc3Q=)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Department of Environmental Protection** (Government & Defense) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA==)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Esquire Deposition Solutions** (US, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/RXNxdWlyZSBEZXBvc2l0aW9uIFNvbHV0aW9uc0BldmVyZXN0)
