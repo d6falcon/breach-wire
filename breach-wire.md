@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-24 00:31 UTC** - last 14 days - 53 confirmed, 113 reported, 1174 claimed
+Last run **2026-12-24 00:33 UTC** - last 14 days - 53 confirmed, 113 reported, 1174 claimed
 
 | Status | Meaning |
 |---|---|
@@ -17,7 +17,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 <details><summary>Claimed on leak sites / dark web / Telegram (2)</summary>
 
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **ISCC / JAROUDI GROUP** | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/sanguis)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **ISCC / JAROUDI GROUP** (Saudi Arabia) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/sanguis), [TG RansomFeedNews](https://t.me/RansomFeedNews/18398)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **SUN Automation Group** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
 
 </details>
@@ -352,7 +352,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **securex.be** (BE, Technology) | Stolen: customer data, employee/HR data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c2VjdXJleC5iZUAyMDI3IERhdGFsZWFrcw==)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Spanische Agentur für internationale Entwicklung** (ES, Government & Defense) | Stolen: employee/HR data, databases/backups (1.38 TB, 64 users) | via [RansomLook](https://www.ransomlook.io/group/eclipse), [ransomware.live](https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - aoqin leaks | **Spring Run Golf Club** (US, Hospitality) | Stolen: customer data, employee/HR data, financial data (25 GB) | via [RansomLook](https://www.ransomlook.io/group/aoqin%20leaks), [ransomware.live](https://www.ransomware.live/id/U3ByaW5nIFJ1biBHb2xmIENsdWJAQW9xaW4=)
-- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
+- 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - insomnia | **Stillman Law Office** (US, Professional Services) | Stolen: customer data, contracts/internal docs, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/insomnia), [ransomware.live](https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **sw-au.com** (AU) | Stolen: customer data, personal data (PII), employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/c3ctYXUuY29tQDIwMjcgRGF0YWxlYWtz)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - Vortex | **TAKKION** | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/VEFLS0lPTkBWb3J0ZXg=)
 - 2026-12-21 | CLAIMED | Exfiltration + extortion \[T1657\] - 2027 dataleaks | **thebartonpartnership.com** (GB, Professional Services) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/2027%20dataleaks), [ransomware.live](https://www.ransomware.live/id/dGhlYmFydG9ucGFydG5lcnNoaXAuY29tQDIwMjcgRGF0YWxlYWtz)
