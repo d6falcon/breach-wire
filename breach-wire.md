@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-24 04:31 UTC** - last 14 days - 53 confirmed, 114 reported, 1190 claimed
+Last run **2026-12-24 08:31 UTC** - last 14 days - 53 confirmed, 114 reported, 1190 claimed
 
 | Status | Meaning |
 |---|---|
@@ -18,23 +18,23 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 <details><summary>Claimed on leak sites / dark web / Telegram (17)</summary>
 
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Answering Legal** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Benincasa Law Firm** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Biomedical Equipment** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Bordas & Bordas** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18400)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **CNC Catastrophe & National Claims** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18401)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Column Case Management** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **COMPEX** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Department of Environmental Protection** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Esquire Deposition Solutions** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Hankins Eastup Deaton Tonn Seay & Scarborough** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Lancer Insurance** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18402)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **MCMC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Pacific Coast Title Company** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Raines Feldman Littrell LLP** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Reddy Neumann Brown PC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Southern Oak Insurance** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **SUN Automation Group** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/18399)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Answering Legal** (Professional Services) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/QW5zd2VyaW5nIExlZ2FsQGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Benincasa Law Firm** (Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/QmVuaW5jYXNhIExhdyBGaXJtQGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Biomedical Equipment** (Healthcare) | Stolen: health data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/QmlvbWVkaWNhbCBFcXVpcG1lbnRAZXZlcmVzdA==)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Bordas & Bordas** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18400), [ransomware.live](https://www.ransomware.live/id/Qm9yZGFzICYgQm9yZGFzQGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **CNC Catastrophe & National Claims** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18401), [ransomware.live](https://www.ransomware.live/id/Q05DIENhdGFzdHJvcGhlICYgTmF0aW9uYWwgQ2xhaW1zQGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Column Case Management** (Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/Q29sdW1uIENhc2UgTWFuYWdlbWVudEBldmVyZXN0)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **COMPEX** | Stolen: health data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/Q09NUEVYQGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Department of Environmental Protection** (Government & Defense) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA==)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Esquire Deposition Solutions** (US, Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/RXNxdWlyZSBEZXBvc2l0aW9uIFNvbHV0aW9uc0BldmVyZXN0)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Hankins Eastup Deaton Tonn Seay & Scarborough** (Professional Services) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/SGFua2lucyBFYXN0dXAgRGVhdG9uIFRvbm4gU2VheSAmIFNjYXJib3JvdWdoQGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Lancer Insurance** (USA) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18402), [ransomware.live](https://www.ransomware.live/id/TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **MCMC** (MY, Other) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/TUNNQ0BldmVyZXN0)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Pacific Coast Title Company** (Financial Services) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/UGFjaWZpYyBDb2FzdCBUaXRsZSBDb21wYW55QGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Raines Feldman Littrell LLP** (Professional Services) | Stolen: customer data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/UmFpbmVzIEZlbGRtYW4gTGl0dHJlbGwgTExQQGV2ZXJlc3Q=)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Reddy Neumann Brown PC** (Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/UmVkZHkgTmV1bWFubiBCcm93biBQQ0BldmVyZXN0)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Southern Oak Insurance** (Financial Services) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **SUN Automation Group** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/18399), [ransomware.live](https://www.ransomware.live/id/U1VOIEF1dG9tYXRpb24gR3JvdXBAcWlsaW4=)
 
 </details>
 
