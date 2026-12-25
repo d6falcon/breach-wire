@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-25 20:31 UTC** - last 14 days - 59 confirmed, 108 reported, 1180 claimed
+Last run **2026-12-25 21:24 UTC** - last 14 days - 59 confirmed, 108 reported, 1180 claimed
 
 | Status | Meaning |
 |---|---|
@@ -64,7 +64,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - memory hole | **tangramint.com** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/memory%20hole), [TG RansomFeedNews](https://t.me/RansomFeedNews/18456)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **V&A Inc** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [TG RansomFeedNews](https://t.me/RansomFeedNews/18465)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Ventec Life Systems** (US, Healthcare) | Stolen: health data, databases/backups (161 GB) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh)
-- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - ammit | **Ventura Securities Limited** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/ammit)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - ammit | **Ventura Securities Limited** (India) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/ammit), [TG RansomFeedNews](https://t.me/RansomFeedNews/18470)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - ammit | **Workmate + ITVis** (Chile) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/ammit), [TG RansomFeedNews](https://t.me/RansomFeedNews/18461)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **YONGLI Belting** (China) | Stolen: employee/HR data (60 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18455)
 
