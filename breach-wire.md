@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-25 06:42 UTC** - last 14 days - 56 confirmed, 105 reported, 1138 claimed
+Last run **2026-12-25 08:31 UTC** - last 14 days - 56 confirmed, 105 reported, 1143 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,9 +16,14 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-25 | **REPORTED** | not disclosed | ? "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (6)</summary>
 
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the cabal | **Comcast - Sample** | Stolen: data (422.1 MB) | via [RansomLook](https://www.ransomlook.io/group/the%20cabal)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **CSX Group** (USA) | Stolen: personal data (PII), employee/HR data, government IDs, financial data (180,154 rows) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [TG RansomFeedNews](https://t.me/RansomFeedNews/18437)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad** | Stolen: employee/HR data, financial data, databases/backups (141 GB, 20 people) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Instacart** (USA) | Stolen: customer data, personal data (PII), employee/HR data, credentials (74 MB, 28,677 users) | via [RansomLook](https://www.ransomlook.io/group/emperador), [TG RansomFeedNews](https://t.me/RansomFeedNews/18438)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Mantina Quarries and Mantina Concrete** | Stolen: customer data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - doommageddon | **NEW ANNOUNCEMENT** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/doommageddon)
 
 </details>
 
