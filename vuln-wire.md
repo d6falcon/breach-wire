@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-25 08:31 UTC** - 78 exploited or zero-day, 58 critical or high
+Last run **2026-12-25 12:31 UTC** - 78 exploited or zero-day, 59 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -93,10 +93,11 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-25 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-133324 | Mitel MiCollab | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-28 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133324), [Vendor advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012)
 - 2026-11-25 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-133275 | Mitel MiCollab | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-28 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133275), [Vendor advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012)
 
-## Critical and high, not known exploited (58)
+## Critical and high, not known exploited (59)
 
 <details><summary>Show</summary>
 
+- 2026-12-25 | HIGH | CVE-2026-159651 | itzur Anacron | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor)
 - 2026-12-23 | CRITICAL (EPSS 100%) | CVE-2026-111497 | Palo Alto Portfolio Status | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-111497)
 - 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-145650 | npm/pnpm, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade pnpm to 12.10.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-jg5c-8mvg-5wph)
 - 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-62261 | maven/org.openidentityplatform.openam:openam-scripting, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade org.openidentityplatform.openam:openam-scripting to 16.1.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-5hgj-6j53-p729)
