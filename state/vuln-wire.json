@@ -3589,6 +3589,25 @@
 "exploited": true,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "Tenable",
+"date": "2026-12-25",
+"title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+"text": "Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then. Key takeaways PaperCut says it knows of targeted attacks on internet-facing NG/MF servers. It has not published CVE identifiers or technical details. The fixes have not been released yet. Versions 26.0.8 and 25.0.15 are scheduled for Monday, December 28, 2026 at 3 PM PT (23:00 UTC), and PaperCut says it is not feasible to bring the fixes to version 24 and earlier. Block internet access to these servers now and check them for signs of compromise. Servers that are not exposed to the internet will also need the update. Background Tenable's Research Special Operati",
+"link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+"cves": [
+"CVE-2026-82078",
+"CVE-2026-81578"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": true,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
@@ -3642,6 +3661,10 @@
 "CVE-2026-58072": {
 "product": "Veeam Service Provider Console",
 "title": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
+},
+"CVE-2026-82078": {
+"product": "PaperCut MF/NG",
+"title": "PaperCut MF/NG: Unsafe Dynamic Class Loading in Database Connector"
 }
 }
 }

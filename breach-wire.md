@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-25 04:31 UTC** - last 14 days - 56 confirmed, 104 reported, 1138 claimed
+Last run **2026-12-25 06:42 UTC** - last 14 days - 56 confirmed, 105 reported, 1138 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,6 +14,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-25
 
+- 2026-12-25 | **REPORTED** | not disclosed | ? "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
 
 <details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
 
