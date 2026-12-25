@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-25 12:31 UTC** - last 14 days - 57 confirmed, 105 reported, 1144 claimed
+Last run **2026-12-25 15:52 UTC** - last 14 days - 58 confirmed, 106 reported, 1157 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,17 +15,32 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-25
 
 - 2026-12-25 | **CONFIRMED** | Financial theft \[T1657\] | ? "North Korean Hackers Stole Record $7.4B in Cryptocurrency in 2026" | Stolen: financial data, funds/crypto | via [TG cyber_security_channel](https://t.me/Cyber_Security_Channel/114134)
+- 2026-12-25 | **CONFIRMED** | not disclosed | **South Korea** | Stolen: personal data (PII) | via [DataBreaches.net](https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/)
+- 2026-12-25 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw" | Stolen: not disclosed | via [SecurityWeek](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
 - 2026-12-25 | **REPORTED** | not disclosed | ? "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (7)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (20)</summary>
 
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Aluminum Blanking Company** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Avantia Labs, Inc** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Bayside Auto Group** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Centrum Usług Logistycznych** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - TheCabal | **Comcast** (US, Technology) | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA==)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the cabal | **Comcast - Sample** (USA) | Stolen: data (422.1 MB) | via [RansomLook](https://www.ransomlook.io/group/the%20cabal), [TG RansomFeedNews](https://t.me/RansomFeedNews/18441)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **CSX Group** (USA) | Stolen: personal data (PII), employee/HR data, government IDs, financial data (180,154 rows) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [TG RansomFeedNews](https://t.me/RansomFeedNews/18437), [ransomware.live](https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I=)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad** (IL, Hospitality) | Stolen: employee/HR data, financial data, databases/backups, personal data (141 GB, 20 people, PII), employee/HR data) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkIGFuZCBJbmJhciBIb3RlbCwgWWVodWQgYW5kIEFyYWRAcmh5c2lkYQ==)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Greenfield Industries, Inc** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **GSK InTek Co., Ltd** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - emperador | **Instacart** (USA) | Stolen: customer data, personal data (PII), employee/HR data, credentials (74 MB, 28,677 users) | via [RansomLook](https://www.ransomlook.io/group/emperador), [TG RansomFeedNews](https://t.me/RansomFeedNews/18438), [ransomware.live](https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg==)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - doommageddon | **L T L** (Non Disponibile) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18440)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Licking Heights Local School District** | Stolen: personal data (PII), government IDs, student records (80 GB, 5,465 students) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Lumos Nigeria** | Stolen: customer data, employee/HR data, financial data (25,000 customers) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Mantina Quarries and Mantina Concrete** (AU, Manufacturing) | Stolen: customer data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20=)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Melimu** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - doommageddon | **NEW ANNOUNCEMENT** (Non Disponibile) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/doommageddon), [TG RansomFeedNews](https://t.me/RansomFeedNews/18439)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **PSALM Corporation** (Philippines) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/18442)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Secure America** | Stolen: employee/HR data (200 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Ventec Life Systems** | Stolen: health data, databases/backups (161 GB) | via [RansomLook](https://www.ransomlook.io/group/rhysida)
 
 </details>
 
