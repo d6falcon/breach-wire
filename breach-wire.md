@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-26 04:31 UTC** - last 14 days - 52 confirmed, 97 reported, 1124 claimed
+Last run **2026-12-26 06:21 UTC** - last 14 days - 52 confirmed, 97 reported, 1124 claimed
 
 | Status | Meaning |
 |---|---|
@@ -17,7 +17,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 <details><summary>Claimed on leak sites / dark web / Telegram (2)</summary>
 
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Hamilton Insurance Group** (Bermuda) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18472)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Hamilton Insurance Group** (Bermuda) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18472), [ransomware.live](https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q=)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Walconsultant** (Thailand) | Stolen: data (32.80 GB) | via [RansomLook](https://www.ransomlook.io/group/climax), [TG RansomFeedNews](https://t.me/RansomFeedNews/18471)
 
 </details>
