@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-26 00:31 UTC** - last 14 days - 52 confirmed, 97 reported, 1123 claimed
+Last run **2026-12-26 04:31 UTC** - last 14 days - 52 confirmed, 97 reported, 1124 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,9 +15,10 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-26
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (1)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (2)</summary>
 
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Walconsultant** | Stolen: data (32.80 GB) | via [RansomLook](https://www.ransomlook.io/group/climax)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Hamilton Insurance Group** (Bermuda) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18472)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Walconsultant** (Thailand) | Stolen: data (32.80 GB) | via [RansomLook](https://www.ransomlook.io/group/climax), [TG RansomFeedNews](https://t.me/RansomFeedNews/18471)
 
 </details>
 
@@ -48,7 +49,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **CSX Group** (USA) | Stolen: personal data (PII), employee/HR data, government IDs, financial data (180,154 rows) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [TG RansomFeedNews](https://t.me/RansomFeedNews/18437), [ransomware.live](https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I=)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad** (IL, Hospitality) | Stolen: employee/HR data, financial data, databases/backups, personal data (141 GB, 20 people, PII), employee/HR data) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkIGFuZCBJbmJhciBIb3RlbCwgWWVodWQgYW5kIEFyYWRAcmh5c2lkYQ==)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - memory hole | **elber.ind.br** (Brazil) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/memory%20hole), [TG RansomFeedNews](https://t.me/RansomFeedNews/18459)
-- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **ESMT** (Taiwan) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/18469)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **ESMT** (Taiwan) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [TG RansomFeedNews](https://t.me/RansomFeedNews/18469), [ransomware.live](https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **Greenfield Industries, Inc** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [TG RansomFeedNews](https://t.me/RansomFeedNews/18443), [ransomware.live](https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ==)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Groupe Isautier** (France) | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18453)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **GSK InTek Co., Ltd** (TW, Healthcare) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/qilin), [ransomware.live](https://www.ransomware.live/id/R1NLIEluVGVrIENvLiwgTHRkQHFpbGlu)
