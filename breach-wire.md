@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-26 08:31 UTC** - last 14 days - 52 confirmed, 97 reported, 1132 claimed
+Last run **2026-12-26 12:31 UTC** - last 14 days - 52 confirmed, 97 reported, 1135 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,17 +15,20 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-26
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (10)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (13)</summary>
 
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **akgun.com.tr** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **amparomercadogourmet.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **ctrg.co.mz** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **durq.com.tw** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **edkmonline.com** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **akgun.com.tr** (Turkey) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18480)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **amparomercadogourmet.com** (Argentina) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18476)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - blackout | **arkade.in** (India) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/blackout), [TG RansomFeedNews](https://t.me/RansomFeedNews/18481)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **Cognex Corporation** (USA) | Stolen: employee/HR data (1,257 employees) | via [RansomLook](https://www.ransomlook.io/group/takahashi), [TG RansomFeedNews](https://t.me/RansomFeedNews/18483)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **ctrg.co.mz** (Mozambique) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18477)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **durq.com.tw** (Taiwan) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18475)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **edkmonline.com** (India) | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18479)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Hamilton Insurance Group** (Bermuda) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18472), [ransomware.live](https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q=)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **partexstargroup.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **ROLAND BERGER** (Germany) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/sanguis), [TG RansomFeedNews](https://t.me/RansomFeedNews/18473)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **southhills.edu** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **partexstargroup.com** (Bangladesh) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18478)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - takahashi | **Rheem Manufacturing Company** (USA) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/takahashi), [TG RansomFeedNews](https://t.me/RansomFeedNews/18482)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **ROLAND BERGER** (Germany) | Stolen: customer data, employee/HR data, financial data | via [RansomLook](https://www.ransomlook.io/group/sanguis), [TG RansomFeedNews](https://t.me/RansomFeedNews/18473), [ransomware.live](https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **southhills.edu** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18474)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Walconsultant** (Thailand) | Stolen: data (32.80 GB) | via [RansomLook](https://www.ransomlook.io/group/climax), [TG RansomFeedNews](https://t.me/RansomFeedNews/18471)
 
 </details>
@@ -33,7 +36,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-25
 
 - 2026-12-25 | **CONFIRMED** | Financial theft \[T1657\] | ? "North Korean Hackers Stole Record $7.4B in Cryptocurrency in 2026" | Stolen: financial data, funds/crypto | via [TG cyber_security_channel](https://t.me/Cyber_Security_Channel/114134)
-- 2026-12-25 | **CONFIRMED** | not disclosed | **Nexi** | Stolen: financial data | via [Security Affairs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html)
+- 2026-12-25 | **CONFIRMED** | not disclosed | **Nexi** | Stolen: financial data, customer data | via [Security Affairs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html), [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)
 - 2026-12-25 | **CONFIRMED** | not disclosed | **South Korea** | Stolen: personal data (PII) | via [DataBreaches.net](https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/)
 - 2026-12-25 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw" | Stolen: not disclosed | via [SecurityWeek](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
 - 2026-12-25 | **REPORTED** | not disclosed | ? "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
