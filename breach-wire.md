@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-26 06:21 UTC** - last 14 days - 52 confirmed, 97 reported, 1124 claimed
+Last run **2026-12-26 08:31 UTC** - last 14 days - 52 confirmed, 97 reported, 1132 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,9 +15,17 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-26
 
 
-<details><summary>Claimed on leak sites / dark web / Telegram (2)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (10)</summary>
 
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **akgun.com.tr** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **amparomercadogourmet.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **ctrg.co.mz** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **durq.com.tw** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **edkmonline.com** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Hamilton Insurance Group** (Bermuda) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18472), [ransomware.live](https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q=)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **partexstargroup.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - sanguis | **ROLAND BERGER** (Germany) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/sanguis), [TG RansomFeedNews](https://t.me/RansomFeedNews/18473)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **southhills.edu** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Walconsultant** (Thailand) | Stolen: data (32.80 GB) | via [RansomLook](https://www.ransomlook.io/group/climax), [TG RansomFeedNews](https://t.me/RansomFeedNews/18471)
 
 </details>
