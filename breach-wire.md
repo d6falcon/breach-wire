@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-26 20:14 UTC** - last 14 days - 53 confirmed, 101 reported, 1176 claimed
+Last run **2026-12-26 20:31 UTC** - last 14 days - 53 confirmed, 101 reported, 1180 claimed
 
 | Status | Meaning |
 |---|---|
@@ -20,7 +20,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-26 | **REPORTED** | not disclosed | ? "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan" | Stolen: credentials | via [Security Affairs](https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html)
 - 2026-12-26 | **REPORTED** | not disclosed | **The 2026 Public** | Stolen: not disclosed | via [DataBreaches.net](https://databreaches.net/2026/12/26/the-2026-public-breach-census/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (54)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (58)</summary>
 
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **akgun.com.tr** (Turkey) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18480), [ransomware.live](https://www.ransomware.live/id/YWtndW4uY29tLnRyQGxvY2tiaXQ1)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - gunra | **AMBASSADOR TOURS & amp; TRAVELS** (India) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18500)
@@ -32,6 +32,8 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - gunra | **Blanco & amp; Etcheverry** (Uruguay) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18503)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - gunra | **Blanco & Etcheverry** | Stolen: data (300 GB) | via [RansomLook](https://www.ransomlook.io/group/gunra)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - gunra | **Blokland Coldstores** (Netherlands) | Stolen: data (1200 GB) | via [RansomLook](https://www.ransomlook.io/group/gunra), [TG RansomFeedNews](https://t.me/RansomFeedNews/18502)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **Blue Cross Blue Shield of North Dakota** | Stolen: customer data, health data, government IDs, financial data | via [RansomLook](https://www.ransomlook.io/group/redwire)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **Blue KC** | Stolen: customer data, health data, government IDs | via [RansomLook](https://www.ransomlook.io/group/redwire)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - silentvault | **BWI Group** (China) | Stolen: employee/HR data (8.3 TB, 835.08M employees) | via [RansomLook](https://www.ransomlook.io/group/silentvault), [TG RansomFeedNews](https://t.me/RansomFeedNews/18485)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - HYFLOCK | **Bệnh viện Đa khoa Khánh Hòa** (VN, Healthcare) | Stolen: health data | via [ransomware.live](https://www.ransomware.live/id/QuG7h25oIHZp4buHbiDEkGEga2hvYSBLaMOhbmggSMOyYUBIWUZMT0NL)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - hyflock | **Bệnh viện Đa khoa Khánh Hòa leaks** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/hyflock)
@@ -41,6 +43,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **ctrg.co.mz** (Mozambique) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18477), [ransomware.live](https://www.ransomware.live/id/Y3RyZy5jby5tekBsb2NrYml0NQ==)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - nitrogen | **D&W Fine Pack** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/nitrogen)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **durq.com.tw** (Taiwan) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18475), [ransomware.live](https://www.ransomware.live/id/ZHVycS5jb20udHdAbG9ja2JpdDU=)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **Eating Recovery Center** | Stolen: customer data, health data, financial data | via [RansomLook](https://www.ransomlook.io/group/redwire)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **edkmonline.com** (India) | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18479), [ransomware.live](https://www.ransomware.live/id/ZWRrbW9ubGluZS5jb21AbG9ja2JpdDU=)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - silentvault | **Ellison Technologies** (USA) | Stolen: employee/HR data (281 GB, 81.5 employees) | via [RansomLook](https://www.ransomlook.io/group/silentvault), [TG RansomFeedNews](https://t.me/RansomFeedNews/18488)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - qilin | **Fiba Holding A.Ş** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/qilin)
@@ -76,6 +79,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Walconsultant** (Thailand) | Stolen: data (32.80 GB) | via [RansomLook](https://www.ransomlook.io/group/climax), [TG RansomFeedNews](https://t.me/RansomFeedNews/18471)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - gunra | **Winnitex** (Hong Kong) | Stolen: data (100 GB) | via [RansomLook](https://www.ransomlook.io/group/gunra), [TG RansomFeedNews](https://t.me/RansomFeedNews/18497)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - silentvault | **Yakima Chief Hops Inc** (USA) | Stolen: employee/HR data (536 GB, 410.98M employees) | via [RansomLook](https://www.ransomlook.io/group/silentvault), [TG RansomFeedNews](https://t.me/RansomFeedNews/18489)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - obsoft | **Yonsei University** | Stolen: data (420.86GB) | via [RansomLook](https://www.ransomlook.io/group/obsoft)
 
 </details>
 
