@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-27 06:10 UTC** - last 14 days - 52 confirmed, 95 reported, 1159 claimed
+Last run **2026-12-27 08:31 UTC** - last 14 days - 52 confirmed, 96 reported, 1159 claimed
 
 | Status | Meaning |
 |---|---|
@@ -11,6 +11,10 @@ Last run **2026-12-27 06:10 UTC** - last 14 days - 52 confirmed, 95 reported, 11
 | CLAIMED | Ransomware leak site, dark-web forum or Telegram claim. Unverified; groups exaggerate and re-post |
 
 TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: triage hints, not attribution. "What was stolen" lists data categories and volumes only; no leaked values are copied here. `?` = company not parsed from the headline; follow the source.
+
+## 2026-12-27
+
+- 2026-12-27 | **REPORTED** | not disclosed | **Electrolux** | Stolen: customer data (18,000 customers) | via [Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5)
 
 ## 2026-12-26
 
