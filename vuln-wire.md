@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-26 23:50 UTC** - 68 exploited or zero-day, 56 critical or high
+Last run **2026-12-27 00:31 UTC** - 68 exploited or zero-day, 56 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -80,8 +80,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 64%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
 - 2026-11-27 | **EXPLOITED** (KEV, EPSS 72%) | CVE-2026-120705 | OSGeo GeoServer, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705), [Vendor advisory](https://geoserver.org/vulnerability/2026/11/23/cve-update.html)
+- 2026-11-27 | **EXPLOITED** (KEV, EPSS 65%) | CVE-2026-136716 | Drupal Core | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716), [Vendor advisory](https://www.drupal.org/sa-core-2026-019)
 - 2026-11-27 | **EXPLOITED** (KEV, EPSS 40%) | CVE-2026-129243 | OSGeo GeoServer, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243), [Vendor advisory](https://geoserver.org/vulnerability/2026/11/23/cve-update.html)
-- 2026-11-26 | **EXPLOITED** (KEV, EPSS 94%) | CVE-2026-136716, CVE-2026-132165 | Drupal Core, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade drupal/core to 10.6.22; upgrade drupal/core to 11.3.22; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716), [Vendor advisory](https://www.drupal.org/sa-core-2026-019), [GitHub Advisory](https://github.com/advisories/GHSA-rxxp-22w8-2353), [The Hacker News](https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html)
 
 ## Critical and high, not known exploited (56)
 

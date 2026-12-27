@@ -1,43 +1,6 @@
 {
 "observations": [
 {
-"src": "GitHub Advisory",
-"date": "2026-11-26",
-"title": "Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels",
-"text": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13. Missing Authentication for Critical Functionality",
-"link": "https://github.com/advisories/GHSA-rxxp-22w8-2353",
-"cves": [
-"CVE-2026-132165"
-],
-"nick": "",
-"product": "composer/drupal/core",
-"fix": "upgrade drupal/core to 10.6.22; upgrade drupal/core to 11.3.22",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "The Hacker News",
-"date": "2026-11-26",
-"title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-"text": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
-"link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-"cves": [
-"CVE-2026-136716",
-"CVE-2026-132165"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "CISA KEV",
 "date": "2026-11-27",
 "title": "OSGeo GeoServer XML Injection Vulnerability",
