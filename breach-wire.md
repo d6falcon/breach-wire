@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-27 15:30 UTC** - last 14 days - 53 confirmed, 97 reported, 1173 claimed
+Last run **2026-12-27 16:31 UTC** - last 14 days - 53 confirmed, 99 reported, 1174 claimed
 
 | Status | Meaning |
 |---|---|
@@ -17,11 +17,14 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-27 | **CONFIRMED** | not disclosed | ? "Cyberattack disrupts access to Springer Nature publications worldwide" | Stolen: not disclosed | via [DataBreaches.net](https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/)
 - 2026-12-27 | **REPORTED** | not disclosed | ? "UK’s biggest cellphone company Vodafone says digital business hit by a cyberattack - AP News" | Stolen: not disclosed | via [AP](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5)
 - 2026-12-27 | **REPORTED** | not disclosed | **Electrolux** | Stolen: customer data (18,000 customers) | via [Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5)
+- 2026-12-27 | **REPORTED** | not disclosed | **Rogers** | Stolen: customer data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+- 2026-12-27 | **REPORTED** | not disclosed | **Vodafone** | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5), [AP](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (14)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (15)</summary>
 
 - 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **aeonsemi.com** (USA) | Stolen: customer data (738 GB) | via [RansomLook](https://www.ransomlook.io/group/m3rx), [TG RansomFeedNews](https://t.me/RansomFeedNews/18554)
-- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - everstake | **aliribio.com** (USA) | Stolen: data (2.05 TB) | via [RansomLook](https://www.ransomlook.io/group/everstake), [TG RansomFeedNews](https://t.me/RansomFeedNews/18549)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - everstake | **aliribio.com** (USA) | Stolen: data (2.05 TB) | via [RansomLook](https://www.ransomlook.io/group/everstake), [TG RansomFeedNews](https://t.me/RansomFeedNews/18549), [ransomware.live](https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ==)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Bedford Swan Hotel and Thermal Spa** | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/rhysida)
 - 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Best Best & Krieger LLP** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18543)
 - 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Blank Rome** (USA) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18546)
 - 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Carlisle High School** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/rhysida), [TG RansomFeedNews](https://t.me/RansomFeedNews/18552)
