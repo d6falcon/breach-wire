@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-27 08:31 UTC** - last 14 days - 52 confirmed, 96 reported, 1159 claimed
+Last run **2026-12-27 12:31 UTC** - last 14 days - 52 confirmed, 96 reported, 1166 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,9 +16,21 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-27 | **REPORTED** | not disclosed | **Electrolux** | Stolen: customer data (18,000 customers) | via [Reuters](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5)
 
+<details><summary>Claimed on leak sites / dark web / Telegram (7)</summary>
+
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Best Best & Krieger LLP** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18543)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Blank Rome** (USA) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18546)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Focus Partners** (USA) | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18547)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **GRSM** (USA) | Stolen: contracts/internal docs (4999 people) | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18545)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Steptoe & Johnson** (USA) | Stolen: customer data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18541)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Tiger Analytics** (USA) | Stolen: customer data, health data | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18548)
+- 2026-12-27 | CLAIMED | Exfiltration + extortion \[T1657\] - mimori | **Williams Mullen** (USA) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/mimori), [TG RansomFeedNews](https://t.me/RansomFeedNews/18544)
+
+</details>
+
 ## 2026-12-26
 
-- 2026-12-26 | **CONFIRMED** | not disclosed | **Orlando Health** | Stolen: health data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+- 2026-12-26 | **CONFIRMED** | not disclosed | **Orlando Health** | Stolen: health data | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/), [Security Affairs](https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html)
 - 2026-12-26 | **REPORTED** | not disclosed | ? "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities" | Stolen: student records | via [DataBreaches.net](https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/)
 - 2026-12-26 | **REPORTED** | not disclosed | ? "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack" | Stolen: personal data (PII) (300,000 accounts) | via [DataBreaches.net](https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/)
 - 2026-12-26 | **REPORTED** | not disclosed | ? "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan" | Stolen: credentials | via [Security Affairs](https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html)
@@ -171,7 +183,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - rhysida | **Ventec Life Systems** (US, Healthcare) | Stolen: health data, databases/backups (161 GB) | via [RansomLook](https://www.ransomlook.io/group/rhysida), [ransomware.live](https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - ammit | **Ventura Securities Limited** (India) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/ammit), [TG RansomFeedNews](https://t.me/RansomFeedNews/18470)
 - 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - ammit | **Workmate + ITVis** (Chile) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/ammit), [TG RansomFeedNews](https://t.me/RansomFeedNews/18461)
-- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **YONGLI Belting** (China) | Stolen: employee/HR data (60 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18455)
+- 2026-12-25 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **YONGLI Belting** (China) | Stolen: employee/HR data (60 GB) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18455), [ransomware.live](https://www.ransomware.live/id/WU9OR0xJIEJlbHRpbmdAdGhlZ2VudGxlbWVu)
 
 </details>
 
