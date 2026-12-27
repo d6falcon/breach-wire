@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-27 00:31 UTC** - last 14 days - 52 confirmed, 95 reported, 1159 claimed
+Last run **2026-12-27 04:31 UTC** - last 14 days - 52 confirmed, 95 reported, 1159 claimed
 
 | Status | Meaning |
 |---|---|
@@ -52,7 +52,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - rx00rx | **DENTONS/SIROTE** (USA) | Stolen: data (13.26 GB) | via [RansomLook](https://www.ransomlook.io/group/rx00rx), [TG RansomFeedNews](https://t.me/RansomFeedNews/18529)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - vantacore | **Dnkom** (Russia) | Stolen: customer data, personal data (PII), employee/HR data, databases/backups (13 GB) | via [RansomLook](https://www.ransomlook.io/group/vantacore), [TG RansomFeedNews](https://t.me/RansomFeedNews/18524)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - exodus | **DOCENTES CONALEP TAMAULIPAS** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/exodus)
-- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - osiris2026 | **Dosher Memorial Hospital** | Stolen: employee/HR data (156.61GB, 33,800,000 employees) | via [RansomLook](https://www.ransomlook.io/group/osiris2026)
+- 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - osiris2026 | **Dosher Memorial Hospital** (US, Healthcare) | Stolen: employee/HR data (156.61GB, 33,800,000 employees) | via [RansomLook](https://www.ransomlook.io/group/osiris2026), [ransomware.live](https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw==)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - exodus | **DTN CHIAPAS WEBSHELL** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/exodus)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **durq.com.tw** (Taiwan) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [TG RansomFeedNews](https://t.me/RansomFeedNews/18475), [ransomware.live](https://www.ransomware.live/id/ZHVycS5jb20udHdAbG9ja2JpdDU=)
 - 2026-12-26 | CLAIMED | Exfiltration + extortion \[T1657\] - redwire | **Eating Recovery Center** (US, Healthcare) | Stolen: customer data, health data, financial data | via [RansomLook](https://www.ransomlook.io/group/redwire), [ransomware.live](https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl)
@@ -225,7 +225,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Raines Feldman Littrell LLP** (Professional Services) | Stolen: customer data, financial data, contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/UmFpbmVzIEZlbGRtYW4gTGl0dHJlbGwgTExQQGV2ZXJlc3Q=)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Reddy Neumann Brown PC** (Professional Services) | Stolen: contracts/internal docs | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/UmVkZHkgTmV1bWFubiBCcm93biBQQ0BldmVyZXN0)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - vexy | **Regard Caméra** (France) | Stolen: data (5.66 GiB) | via [RansomLook](https://www.ransomlook.io/group/vexy), [TG RansomFeedNews](https://t.me/RansomFeedNews/18422), [ransomware.live](https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl)
-- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - Redwire | **Regence** (US, Healthcare) | Stolen: health data, student records | via [ransomware.live](https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl), [RansomLook](https://www.ransomlook.io/group/redwire), [TG RansomFeedNews](https://t.me/RansomFeedNews/18504)
+- 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - Redwire | **Regence** (US, Healthcare) | Stolen: health data, student records, customer data (13 GB) | via [ransomware.live](https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl), [RansomLook](https://www.ransomlook.io/group/redwire), [TG RansomFeedNews](https://t.me/RansomFeedNews/18504)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Shanghai Yutian Guanjia Technology** (China) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse), [TG RansomFeedNews](https://t.me/RansomFeedNews/18419), [ransomware.live](https://www.ransomware.live/id/U2hhbmdoYWkgWXV0aWFuIEd1YW5qaWEgVGVjaG5vbG9neSAoIk1vYml0ZWNoIilARWNsaXBzZQ==)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Southern Oak Insurance** (Financial Services) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0)
 - 2026-12-24 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **SouthGobi Resources** (Hong Kong) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18415)
