@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-28 16:31 UTC** - 65 exploited or zero-day, 56 critical or high
+Last run **2026-12-28 19:17 UTC** - 66 exploited or zero-day, 56 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,8 +12,9 @@ Last run **2026-12-28 16:31 UTC** - 65 exploited or zero-day, 56 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (65)
+## Exploited or zero-day (66)
 
+- 2026-12-28 | **ZERO-DAY** | no CVE yet | **Halo2Shell**: ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and Mor | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
 - 2026-12-25 | **ZERO-DAY** (EPSS 84%) | CVE-2026-82078, CVE-2026-81578 | PaperCut MF/NG | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities)
 - 2026-12-24 | **EXPLOITED** (EPSS 0.8%) | CVE-2026-107101 | Trellix HX Console, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
 - 2026-12-23 | **EXPLOITED** (KEV, EPSS 82%) | CVE-2026-125615 | Six Apart Movable Type, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-26 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615), [Vendor advisory](https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html)
