@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-28 19:17 UTC** - 66 exploited or zero-day, 56 critical or high
+Last run **2026-12-28 20:31 UTC** - 69 exploited or zero-day, 57 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,8 +12,11 @@ Last run **2026-12-28 19:17 UTC** - 66 exploited or zero-day, 56 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (66)
+## Exploited or zero-day (69)
 
+- 2026-12-28 | **EXPLOITED** (KEV, EPSS 2%) | CVE-2026-139968 | Six Apart Movable Type, code injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-31 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968), [Vendor advisory](https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html)
+- 2026-12-28 | **EXPLOITED** (KEV, EPSS 2%) | CVE-2026-152654 | SonicWall SMA1000 Appliances, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-12-31 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654), [Vendor advisory](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024)
+- 2026-12-28 | **EXPLOITED** (KEV, EPSS 0.6%) | CVE-2026-155261 | Rocket Terminal Emulator, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-12-31 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261), [Vendor advisory](https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712)
 - 2026-12-28 | **ZERO-DAY** | no CVE yet | **Halo2Shell**: ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and Mor | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)
 - 2026-12-25 | **ZERO-DAY** (EPSS 84%) | CVE-2026-82078, CVE-2026-81578 | PaperCut MF/NG | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities)
 - 2026-12-24 | **EXPLOITED** (EPSS 0.8%) | CVE-2026-107101 | Trellix HX Console, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
@@ -81,10 +84,11 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 64%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
 
-## Critical and high, not known exploited (56)
+## Critical and high, not known exploited (57)
 
 <details><summary>Show</summary>
 
+- 2026-12-28 | CRITICAL | GHSA-h42g-x9f9-rgvr | maven/nu.validator:validator, npm/vnu-jar, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vnu-jar to 26.12.22 | via [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
 - 2026-12-25 | HIGH (EPSS 0.4%) | CVE-2026-159651 | itzur Anacron | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor)
 - 2026-12-23 | CRITICAL (EPSS 100%) | CVE-2026-111497 | Palo Alto Portfolio Status | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-111497)
 - 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-145650 | npm/pnpm, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade pnpm to 12.10.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-jg5c-8mvg-5wph)
