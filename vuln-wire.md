@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-27 20:50 UTC** - 68 exploited or zero-day, 56 critical or high
+Last run **2026-12-28 00:31 UTC** - 65 exploited or zero-day, 56 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,7 +12,7 @@ Last run **2026-12-27 20:50 UTC** - 68 exploited or zero-day, 56 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (68)
+## Exploited or zero-day (65)
 
 - 2026-12-25 | **ZERO-DAY** (EPSS 84%) | CVE-2026-82078, CVE-2026-81578 | PaperCut MF/NG | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities)
 - 2026-12-24 | **EXPLOITED** (EPSS 0.8%) | CVE-2026-107101 | Trellix HX Console, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [The Hacker News](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
@@ -79,9 +79,6 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-01 | **EXPLOITED** (EPSS 100%) | CVE-2026-114938, CVE-2026-109618 (+1) | **Java4Shell**: Palo Alto Portfolio Status, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-114938), [Tenable](https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies), [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 64%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
-- 2026-11-27 | **EXPLOITED** (KEV, EPSS 72%) | CVE-2026-120705 | OSGeo GeoServer, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705), [Vendor advisory](https://geoserver.org/vulnerability/2026/11/23/cve-update.html)
-- 2026-11-27 | **EXPLOITED** (KEV, EPSS 65%) | CVE-2026-136716 | Drupal Core | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716), [Vendor advisory](https://www.drupal.org/sa-core-2026-019)
-- 2026-11-27 | **EXPLOITED** (KEV, EPSS 40%) | CVE-2026-129243 | OSGeo GeoServer, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-11-30 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243), [Vendor advisory](https://geoserver.org/vulnerability/2026/11/23/cve-update.html)
 
 ## Critical and high, not known exploited (56)
 
