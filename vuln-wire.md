@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-29 20:31 UTC** - 75 exploited or zero-day, 57 critical or high
+Last run **2026-12-29 22:17 UTC** - 75 exploited or zero-day, 57 critical or high
 
 | Status | Meaning |
 |---|---|
