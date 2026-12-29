@@ -3378,6 +3378,90 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-29",
+"title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+"text": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175",
+"cves": [
+"CVE-2020-15175"
+],
+"nick": "",
+"product": "GLPI",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-01",
+"ransomware": false
+},
+"extra_link": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-29",
+"title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+"text": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358",
+"cves": [
+"CVE-2026-149358"
+],
+"nick": "",
+"product": "CAREL boss Supervisors",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-01",
+"ransomware": false
+},
+"extra_link": "https://cmslr.carel.com/documents/d/global/202673_security_advisory"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-29",
+"title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+"text": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
+"cves": [
+"CVE-2026-161211"
+],
+"nick": "",
+"product": "Validator Nu.Validator",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-01",
+"ransomware": false
+},
+"extra_link": "https://github.com/validator/validator/releases/tag/26.12.22"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-29",
+"title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+"text": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728",
+"cves": [
+"CVE-2026-52728"
+],
+"nick": "",
+"product": "pluginsGLPI GenericObject",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-01",
+"ransomware": false
+},
+"extra_link": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+},
+{
 "src": "SecurityWeek",
 "date": "2026-12-29",
 "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",

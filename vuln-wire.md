@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-29 16:31 UTC** - 71 exploited or zero-day, 58 critical or high
+Last run **2026-12-29 20:31 UTC** - 75 exploited or zero-day, 57 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,10 +12,14 @@ Last run **2026-12-29 16:31 UTC** - 71 exploited or zero-day, 58 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (71)
+## Exploited or zero-day (75)
 
+- 2026-12-29 | **EXPLOITED** (KEV, EPSS 70%) | CVE-2020-15175 | GLPI | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175), [Vendor advisory](https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp)
+- 2026-12-29 | **EXPLOITED** (KEV, EPSS 0.7%) | CVE-2026-52728 | pluginsGLPI GenericObject, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728), [Vendor advisory](https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5)
 - 2026-12-29 | **EXPLOITED** (EPSS 0.5%) | CVE-2026-81735 | bytedance UI-TARS-desktop, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
+- 2026-12-29 | **EXPLOITED** (KEV) | CVE-2026-149358 | CAREL boss Supervisors | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358), [Vendor advisory](https://cmslr.carel.com/documents/d/global/202673_security_advisory)
 - 2026-12-28 | **EXPLOITED** (KEV, EPSS 9%) | CVE-2026-139968 | Six Apart Movable Type, code injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-31 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968), [Vendor advisory](https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html)
+- 2026-12-28 | **EXPLOITED** (KEV, EPSS 3%) | CVE-2026-161211 | Validator Nu.Validator, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vnu-jar to 26.12.22; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211), [Vendor advisory](https://github.com/validator/validator/releases/tag/26.12.22), [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
 - 2026-12-28 | **EXPLOITED** (KEV, EPSS 3%) | CVE-2026-152654 | SonicWall SMA1000 Appliances, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-12-31 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654), [Vendor advisory](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024)
 - 2026-12-28 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-155261 | Rocket Terminal Emulator, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2026-12-31 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261), [Vendor advisory](https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712)
 - 2026-12-28 | **ZERO-DAY** | no CVE yet | **Halo2Shell**: ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html), [SecurityWeek](https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/)
@@ -86,11 +90,10 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 64%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
 
-## Critical and high, not known exploited (58)
+## Critical and high, not known exploited (57)
 
 <details><summary>Show</summary>
 
-- 2026-12-28 | CRITICAL (EPSS 3%) | CVE-2026-161211 | maven/nu.validator:validator, npm/vnu-jar, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vnu-jar to 26.12.22 | via [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
 - 2026-12-28 | CRITICAL | GHSA-h42g-x9f9-rgvr | maven/nu.validator:validator, npm/vnu-jar, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vnu-jar to 26.12.22 | via [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
 - 2026-12-25 | HIGH (EPSS 0.4%) | CVE-2026-159651 | itzur Anacron | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor)
 - 2026-12-23 | CRITICAL (EPSS 100%) | CVE-2026-111497 | Palo Alto Portfolio Status | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-111497)
