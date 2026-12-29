@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-28 20:31 UTC** - 69 exploited or zero-day, 57 critical or high
+Last run **2026-12-29 00:31 UTC** - 69 exploited or zero-day, 58 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -84,11 +84,12 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 64%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
 
-## Critical and high, not known exploited (57)
+## Critical and high, not known exploited (58)
 
 <details><summary>Show</summary>
 
 - 2026-12-28 | CRITICAL | GHSA-h42g-x9f9-rgvr | maven/nu.validator:validator, npm/vnu-jar, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vnu-jar to 26.12.22 | via [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
+- 2026-12-28 | CRITICAL | CVE-2026-161211 | maven/nu.validator:validator, npm/vnu-jar, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vnu-jar to 26.12.22 | via [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
 - 2026-12-25 | HIGH (EPSS 0.4%) | CVE-2026-159651 | itzur Anacron | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor)
 - 2026-12-23 | CRITICAL (EPSS 100%) | CVE-2026-111497 | Palo Alto Portfolio Status | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-111497)
 - 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-145650 | npm/pnpm, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade pnpm to 12.10.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-jg5c-8mvg-5wph)
