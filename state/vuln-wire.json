@@ -3378,6 +3378,22 @@
 "extra_link": ""
 },
 {
+"src": "SecurityWeek",
+"date": "2026-12-29",
+"title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+"text": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+"link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+"cves": [],
+"nick": "Halo2Shell",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": true,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-29",
 "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
