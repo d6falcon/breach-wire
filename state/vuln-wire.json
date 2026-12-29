@@ -3212,6 +3212,25 @@
 "src": "Tenable",
 "date": "2026-12-25",
 "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+"text": "Zero-day vulnerabilities in PaperCut NG/MF have been exploited in targeted attacks on internet-facing servers. PaperCut released fixes on December 28 and published seven CVEs. It advises customers to upgrade and to keep internet access to these servers blocked until they have upgraded. Change log Update December 28: The blog has been updated to include the seven CVEs PaperCut published, the fixed versions, new indicators of compromise and updated credits for the vulnerabilities. Click here to review the change log history Update December 28: The blog has been updated to include the seven CVEs PaperCut published, the fixed versions, new indicators of compromise and updated credits for the vulnerabilities. Update December 25: The blog has been updated to include Tenable plugins that identify",
+"link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+"cves": [
+"CVE-2026-160619",
+"CVE-2026-160620"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": true,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Tenable",
+"date": "2026-12-25",
+"title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
 "text": "Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then. Change log Update December 25: The blog has been updated to include Tenable plugins that identify PaperCut NG/MF versions without the upcoming fixes. Click here to review the change log history Update December 25: The blog has been updated to include Tenable plugins that identify PaperCut NG/MF versions without the upcoming fixes. December 24: Original publication. Key takeaways PaperCut says it knows of targeted attacks on internet-facing NG/MF servers. It has not published CVE identifiers or technical details. The fixes have not been released yet. Versions 26",
 "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
 "cves": [
@@ -3330,7 +3349,7 @@
 "src": "The Hacker News",
 "date": "2026-12-28",
 "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-"text": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+"text": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
 "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
 "cves": [],
 "nick": "React2Shell",
@@ -3345,7 +3364,7 @@
 {
 "src": "The Hacker News",
 "date": "2026-12-28",
-"title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+"title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
 "text": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
 "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
 "cves": [],
@@ -3354,6 +3373,40 @@
 "fix": "",
 "sev": "",
 "zeroday": true,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-29",
+"title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+"text": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+"cves": [
+"CVE-2026-81735"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-29",
+"title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+"text": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+"link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+"cves": [],
+"nick": "Halo2Shell",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": false,
 "exploited": false,
 "kev": null,
 "extra_link": ""
@@ -3411,9 +3464,17 @@
 "product": "itzur Anacron",
 "title": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux"
 },
+"CVE-2026-160619": {
+"product": "PaperCut NG, MF",
+"title": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server."
+},
 "CVE-2026-58072": {
 "product": "Veeam Service Provider Console",
 "title": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
+},
+"CVE-2026-81735": {
+"product": "bytedance UI-TARS-desktop",
+"title": "UI-TARS-desktop @agent-infra MCP Servers Bind Every Interface Without Authentication, Exposing Arbitrary Command Execution"
 },
 "CVE-2026-82078": {
 "product": "PaperCut MF/NG",
