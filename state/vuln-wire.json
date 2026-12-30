@@ -3548,6 +3548,174 @@
 "extra_link": ""
 },
 {
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+"text": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101",
+"cves": [
+"CVE-2026-107101"
+],
+"nick": "",
+"product": "Trellix HX Console",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"extra_link": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+"text": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
+"cves": [
+"CVE-2026-107105"
+],
+"nick": "",
+"product": "Trellix HX Console",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"extra_link": "https://www.trellix.com/trust/information-security/security-advisory/"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+"text": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403",
+"cves": [
+"CVE-2026-13403"
+],
+"nick": "",
+"product": "Trellix HX Console",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"extra_link": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+"text": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566",
+"cves": [
+"CVE-2026-149566"
+],
+"nick": "",
+"product": "Broadcom VMware vCenter",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"extra_link": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+"text": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160616",
+"cves": [
+"CVE-2026-160616"
+],
+"nick": "",
+"product": "PaperCut NG/MF",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-13",
+"ransomware": false
+},
+"extra_link": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "PaperCut MF External Control of File Name or Path Vulnerability",
+"text": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160618",
+"cves": [
+"CVE-2026-160618"
+],
+"nick": "",
+"product": "PaperCut NG/MF",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-13",
+"ransomware": false
+},
+"extra_link": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+"text": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160619",
+"cves": [
+"CVE-2026-160619"
+],
+"nick": "",
+"product": "PaperCut MF",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"extra_link": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+},
+{
+"src": "CISA KEV",
+"date": "2026-12-30",
+"title": "PaperCut NG/MF Weak Authentication Vulnerability",
+"text": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182",
+"cves": [
+"CVE-2026-94182"
+],
+"nick": "",
+"product": "PaperCut NG/MF",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": {
+"due": "2027-01-02",
+"ransomware": false
+},
+"extra_link": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-30",
 "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
