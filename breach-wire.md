@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-30 06:56 UTC** - last 14 days - 59 confirmed, 97 reported, 1153 claimed
+Last run **2026-12-30 08:31 UTC** - last 14 days - 59 confirmed, 99 reported, 1154 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,13 +16,15 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-30 | **REPORTED** | not disclosed | ? "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials" | Stolen: personal data (PII), credentials, databases/backups | via [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 - 2026-12-30 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+- 2026-12-30 | **REPORTED** | not disclosed | ? "ezTaxReturn Data Breach Impacts 2.6 Million People" | Stolen: financial data (2.6 Million people) | via [SecurityWeek](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
+- 2026-12-30 | **REPORTED** | not disclosed | ? "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (12)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (13)</summary>
 
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Illinois** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18660)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Montana** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18661)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Texas** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18663)
-- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Illinois** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Illinois** (US, Healthcare) | Stolen: health data, customer data, credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgSWxsaW5vaXNATjBu)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Montana** (US, Healthcare) | Stolen: health data, customer data, credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4=)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Texas** (US, Healthcare) | Stolen: health data, customer data, personal data (PII), credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross Blue Shield of Arizona** (USA) | Stolen: health data, customer data, personal data (PII), credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [TG RansomFeedNews](https://t.me/RansomFeedNews/18659), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg==)
@@ -30,7 +32,8 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - obsoft | **CommonSpirit** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/obsoft), [TG RansomFeedNews](https://t.me/RansomFeedNews/18664)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Fujifilm** | Stolen: data (17.5 GB) | via [RansomLook](https://www.ransomlook.io/group/climax)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **S\_\_\_ L\_\_** | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E=)
-- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - majinahanashi | **UNIS LLC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/majinahanashi)
+- 2026-12-30 | CLAIMED | Defacement \[T1491.002\] - exodus | **Softok2** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/exodus)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - majinahanashi | **UNIS LLC** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/majinahanashi), [TG RansomFeedNews](https://t.me/RansomFeedNews/18665)
 
 </details>
 
