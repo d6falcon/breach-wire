@@ -3716,6 +3716,24 @@
 "extra_link": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-30",
+"title": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+"text": "# Responsible-disclosure draft — AVideo\n\n**Title:** Incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()`\n\n**Summary**\n\nThe remediation for CVE-2026-45578 (GHSA-xw67-cg5f-4m2r) replaced unsafe single-quote interpolation in `plugin/Live/on_publish.php` with `escapeshellarg()` per token — the primitive the advisory recommended and that the project already uses in ~137 places. However, the patched code forwards the assembled command to the shared helper `execAsync()` (`objects/functionsExec.php`), which re-embeds the whole string inside an **outer double-quoted** `sh -c`:\n\n```php\n$command = addcslashes($command, '\"');   // escapes only \"\n$cmd = \"nohup sh -c \\\"$command & echo \\\\$!\\\" > /dev/null ",
+"link": "https://github.com/advisories/GHSA-rc5x-vh5v-473f",
+"cves": [
+"CVE-2026-64625"
+],
+"nick": "",
+"product": "composer/wwbn/avideo",
+"fix": "upgrade wwbn/avideo to 29.1.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "The Hacker News",
 "date": "2026-12-30",
 "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
