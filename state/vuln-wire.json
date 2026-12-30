@@ -3718,6 +3718,42 @@
 {
 "src": "GitHub Advisory",
 "date": "2026-12-30",
+"title": "debug: Remote debugger cookie is not checked for some kinds of clients",
+"text": "### Impact\n\nWhen the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), the cookie is not checked for some kinds of clients. Such a client can connect without the cookie and execute arbitrary Ruby code in the debuggee process.\n\nThis issue is limited to the following situation. You are affected only if you rely on the cookie to keep other people out of the debugger, **and** one of these is true:\n\n* the debugger listens on TCP/IP, and users you do not trust can reach that port (for example, other users on the same host or on the same internal network); or\n* the debugger listens on TCP/IP on an interface reachable from outside (for example, an external network or the Internet).\n\nMost deployments are not affected:",
+"link": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf",
+"cves": [
+"CVE-2026-162279"
+],
+"nick": "",
+"product": "rubygems/debug",
+"fix": "upgrade debug to 1.11.2",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-30",
+"title": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+"text": "### Summary\n\nSGLang's weight-transfer endpoints let an HTTP caller do two things:\n\n- enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it;\n- push weights into the served model.\n\nBefore 1.0.0 these endpoints needed no credential on servers started without API keys (the default), so anyone who could reach the HTTP port could use them.\n\nCVE-2026-15978 covers weight disclosure through the two broadcast endpoints. This advisory also covers related access to read and replace weights through three other endpoints fixed in the same release, which is why it includes an integrity impact.\n\n### Details\n\nAffected endpoints:\n\n- `/init_weights_send_group_for_remote_instance` and `/send_weights_to_remote_instance` (from 0.5",
+"link": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+"cves": [
+"CVE-2026-15978"
+],
+"nick": "",
+"product": "pip/sglang",
+"fix": "upgrade sglang to 1.0.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-30",
 "title": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
 "text": "# Responsible-disclosure draft — AVideo\n\n**Title:** Incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()`\n\n**Summary**\n\nThe remediation for CVE-2026-45578 (GHSA-xw67-cg5f-4m2r) replaced unsafe single-quote interpolation in `plugin/Live/on_publish.php` with `escapeshellarg()` per token — the primitive the advisory recommended and that the project already uses in ~137 places. However, the patched code forwards the assembled command to the shared helper `execAsync()` (`objects/functionsExec.php`), which re-embeds the whole string inside an **outer double-quoted** `sh -c`:\n\n```php\n$command = addcslashes($command, '\"');   // escapes only \"\n$cmd = \"nohup sh -c \\\"$command & echo \\\\$!\\\" > /dev/null ",
 "link": "https://github.com/advisories/GHSA-rc5x-vh5v-473f",
@@ -3727,6 +3763,24 @@
 "nick": "",
 "product": "composer/wwbn/avideo",
 "fix": "upgrade wwbn/avideo to 29.1.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-30",
+"title": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+"text": "### Impact\n\nWhen the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), a client can connect without knowing the cookie because of an improper check of the greeting message. The connected client gets a full debugger session and can execute arbitrary Ruby code in the debuggee process.\n\nThis issue is limited to the following situation. You are affected only if you rely on the cookie to keep other people out of the debugger, **and** one of these is true:\n\n* the debugger listens on TCP/IP, and users you do not trust can reach that port (for example, other users on the same host or on the same internal network); or\n* the debugger listens on TCP/IP on an interface reachable from outside (for example, an external net",
+"link": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25",
+"cves": [
+"CVE-2026-162280"
+],
+"nick": "",
+"product": "rubygems/debug",
+"fix": "upgrade debug to 1.11.2",
 "sev": "CRITICAL",
 "zeroday": false,
 "exploited": false,

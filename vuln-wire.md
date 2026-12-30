@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-30 20:31 UTC** - 81 exploited or zero-day, 60 critical or high
+Last run **2026-12-30 22:16 UTC** - 81 exploited or zero-day, 63 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -96,10 +96,13 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 64%) | CVE-2026-61500 | Rejetto HTTP File Server (HFS), RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500), [Vendor advisory](https://github.com/rejetto/hfs/releases/tag/v3.2.1)
 - 2026-11-30 | **EXPLOITED** (KEV, EPSS 0.9%) | CVE-2026-125160 | TYPO3 CMS, XSS | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-14 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160), [Vendor advisory](https://news.typo3.com/security/advisory/typo3-core-sa-2026-029)
 
-## Critical and high, not known exploited (60)
+## Critical and high, not known exploited (63)
 
 <details><summary>Show</summary>
 
+- 2026-12-30 | CRITICAL (EPSS 0.5%) | CVE-2026-15978 | pip/sglang | Exploit public-facing application \[T1190\] | Fix: upgrade sglang to 1.0.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-cpqq-22v3-2wfm)
+- 2026-12-30 | CRITICAL (EPSS 0.5%) | CVE-2026-162279 | rubygems/debug | Exploitation of remote services \[T1210\] | Fix: upgrade debug to 1.11.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-7r39-x8rp-x2hf)
+- 2026-12-30 | CRITICAL (EPSS 0.5%) | CVE-2026-162280 | rubygems/debug | Exploitation of remote services \[T1210\] | Fix: upgrade debug to 1.11.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-wg5r-4h8f-3w25)
 - 2026-12-30 | CRITICAL (EPSS 0.4%) | CVE-2026-64625 | composer/wwbn/avideo, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade wwbn/avideo to 29.1.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-rc5x-vh5v-473f)
 - 2026-12-29 | CRITICAL | GHSA-764j-84wf-2r33 | rust/brotlic-sys, RCE | Exploitation for client execution \[T1203\] | Fix: upgrade brotlic-sys to 0.2.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-764j-84wf-2r33)
 - 2026-12-29 | CRITICAL | GHSA-x524-jrqf-vwq6 | maven/com.aayushatharva.brotli4j:brotli4j, maven/com.aayushatharva.brotli4j:all, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade com.aayushatharva.brotli4j:brotli4j to 1.24.0; upgrade com.aayushatharva.brotli4j:all to 1.24.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-x524-jrqf-vwq6)
