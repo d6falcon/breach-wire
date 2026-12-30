@@ -3546,6 +3546,24 @@
 "exploited": false,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-30",
+"title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+"text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+"link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"cves": [
+"CVE-2020-15175"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "HIGH",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {

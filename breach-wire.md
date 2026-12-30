@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-30 04:31 UTC** - last 14 days - 59 confirmed, 96 reported, 1150 claimed
+Last run **2026-12-30 06:56 UTC** - last 14 days - 59 confirmed, 97 reported, 1153 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,18 +15,22 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-30
 
 - 2026-12-30 | **REPORTED** | not disclosed | ? "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials" | Stolen: personal data (PII), credentials, databases/backups | via [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+- 2026-12-30 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (9)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (12)</summary>
 
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Illinois** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18660)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Montana** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18661)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Texas** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18663)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Illinois** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n)
-- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Montana** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n)
-- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Texas** | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n)
-- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross Blue Shield of Arizona** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n), [TG RansomFeedNews](https://t.me/RansomFeedNews/18659)
-- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross Blue Shield of Oklahoma** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/n0n), [TG RansomFeedNews](https://t.me/RansomFeedNews/18662)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Montana** (US, Healthcare) | Stolen: health data, customer data, credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4=)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross and Blue Shield of Texas** (US, Healthcare) | Stolen: health data, customer data, personal data (PII), credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross Blue Shield of Arizona** (USA) | Stolen: health data, customer data, personal data (PII), credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [TG RansomFeedNews](https://t.me/RansomFeedNews/18659), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg==)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross Blue Shield of Oklahoma** (USA) | Stolen: health data, customer data, personal data (PII), credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [TG RansomFeedNews](https://t.me/RansomFeedNews/18662), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4=)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - obsoft | **CommonSpirit** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/obsoft), [TG RansomFeedNews](https://t.me/RansomFeedNews/18664)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Fujifilm** | Stolen: data (17.5 GB) | via [RansomLook](https://www.ransomlook.io/group/climax)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **S\_\_\_ L\_\_** | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E=)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - majinahanashi | **UNIS LLC** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/majinahanashi)
 
 </details>
 

@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-30 04:31 UTC** - 75 exploited or zero-day, 59 critical or high
+Last run **2026-12-30 06:56 UTC** - 75 exploited or zero-day, 59 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -14,7 +14,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 
 ## Exploited or zero-day (75)
 
-- 2026-12-29 | **EXPLOITED** (KEV, EPSS 70%) | CVE-2020-15175 | GLPI | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175), [Vendor advisory](https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp)
+- 2026-12-29 | **EXPLOITED** (KEV, EPSS 70%) | CVE-2020-15175 | GLPI | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175), [Vendor advisory](https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp), [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 - 2026-12-29 | **EXPLOITED** (KEV, EPSS 0.7%) | CVE-2026-52728 | pluginsGLPI GenericObject, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728), [Vendor advisory](https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5)
 - 2026-12-29 | **EXPLOITED** (EPSS 0.5%) | CVE-2026-81735 | bytedance UI-TARS-desktop, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)
 - 2026-12-29 | **EXPLOITED** (KEV) | CVE-2026-149358 | CAREL boss Supervisors | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-01 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358), [Vendor advisory](https://cmslr.carel.com/documents/d/global/202673_security_advisory)
