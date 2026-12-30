@@ -3462,6 +3462,42 @@
 "extra_link": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-29",
+"title": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+"text": "`brotlic-sys` bundles and compiles Google's brotli C library. All releases before 0.2.3 bundle a brotli version affected by CVE-2026-111497, an out-of-bounds write in the decoder's block-switch handling. A crafted brotli stream can corrupt memory, potentially leading to a crash or code execution in applications that decompress untrusted data.\n\nOnly decompression is affected: `BrotliDecoder`, `DecompressorReader`, `DecompressorWriter` and `decompress` in `brotlic`, and the raw decoder functions in `brotlic-sys`. Compression is not affected.\n\n### Patches\n\n`brotlic-sys` 0.2.3 bundles brotli 1.2.1, which contains the upstream fix. `brotlic` 0.8.3 requires `brotlic-sys` 0.2.3 or later.\n\n- `brotlic` 0.6.2 and later: `cargo update -p brotlic-sys`\n- `brotlic` 0.6.0 and 0.6.1: `cargo update -p brot",
+"link": "https://github.com/advisories/GHSA-764j-84wf-2r33",
+"cves": [
+"GHSA-764j-84wf-2r33"
+],
+"nick": "",
+"product": "rust/brotlic-sys",
+"fix": "upgrade brotlic-sys to 0.2.3",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "GitHub Advisory",
+"date": "2026-12-29",
+"title": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+"text": "### Impact\n\nBrotli4j bundles its own native build of the Brotli C library. Every release up to and including 1.23.0 ships a decoder from Brotli 1.0.9, 1.1.0 or 1.2.0. All of them contain CVE-2026-111497, an out-of-bounds write in the decoder. A crafted compressed stream can corrupt memory in the process that decodes it. Upstream rates this as critical and states it can lead to remote code execution.\n\nAny code path that decompresses untrusted data is exposed: Decoder, DirectDecompress, BrotliInputStream, BrotliDecoderChannel and DecoderJNI. Typical entry points are HTTP servers and clients that handle Content-Encoding: br through Netty or Apache HttpClient, and anything that parses untrusted files containing Brotli streams. The encoder is not affected.\n\nPatching the operating system's libbr",
+"link": "https://github.com/advisories/GHSA-x524-jrqf-vwq6",
+"cves": [
+"GHSA-x524-jrqf-vwq6"
+],
+"nick": "",
+"product": "maven/com.aayushatharva.brotli4j:brotli4j, maven/com.aayushatharva.brotli4j:all",
+"fix": "upgrade com.aayushatharva.brotli4j:brotli4j to 1.24.0; upgrade com.aayushatharva.brotli4j:all to 1.24.0",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "SecurityWeek",
 "date": "2026-12-29",
 "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
