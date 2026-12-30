@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-30 08:31 UTC** - last 14 days - 59 confirmed, 99 reported, 1154 claimed
+Last run **2026-12-30 12:31 UTC** - last 14 days - 59 confirmed, 102 reported, 1166 claimed
 
 | Status | Meaning |
 |---|---|
@@ -18,8 +18,11 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-30 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach" | Stolen: not disclosed | via [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
 - 2026-12-30 | **REPORTED** | not disclosed | ? "ezTaxReturn Data Breach Impacts 2.6 Million People" | Stolen: financial data (2.6 Million people) | via [SecurityWeek](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
 - 2026-12-30 | **REPORTED** | not disclosed | ? "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5)
+- 2026-12-30 | **REPORTED** | Third-party/trusted relationship \[T1199\] | ? "UK industrial supplier RS Group expects profit, sales hit after cyber security incident - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXAwMUczb0lZUkVicjNFUE95QV9zY1JMbFlNV1hHN25BTGhMeE0waUxTN1djLTM2MGd1TVdyYlBGNUFtV2k1N1J4YUJaV3lrWXRyTXpFdlJyZVhDaGpmWVlBdmFJYXlmenpZTGw0YUJmb0NmWDBmTDR1VlJ2MGtRampUR2VjdjNZRDJHeWNUR05wbGY4dzZZS0FnVkR6WF83TVRBRDR3NWNWSVVpVDhyblRWMGlKVTl2dXhiOUJ1QQ?oc=5)
+- 2026-12-30 | **REPORTED** | not disclosed | **India's Jio Financial Services** | Stolen: financial data | via [Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3JXdkJHcmhXTlRzM0RBMGxtNzlEYU00czA5SkhQa3Q4bmZHRzFfTVlCaGl6WjMzbmNXSWtnUnFrLXp0TWhxR3owQl9lTDh3YnQ0cm9jR1M2TnB1MGFudE81VkNtQmwxbTc1MlE2Nk5aa2JGSFl1S2NkY2UwM0VaLXFMTDdQYjZxYmtIWWtvZ1Q3Q1ZORXJDeVRmUEVrMzlvWXNuTmJ6eG5BQmJEaThfeUJVQ2V0QVFod3lKQkh5azVnQQ?oc=5)
+- 2026-12-30 | **REPORTED** | not disclosed | **Leaked.cx** | Stolen: personal data (PII), financial data, credentials, funds/crypto (325,000 accounts) | via [Security Affairs](https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (13)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (25)</summary>
 
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Illinois** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18660)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross & Blue Shield of Montana** (USA) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18661)
@@ -31,8 +34,20 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - n0n | **Blue Cross Blue Shield of Oklahoma** (USA) | Stolen: health data, customer data, personal data (PII), credentials | via [RansomLook](https://www.ransomlook.io/group/n0n), [TG RansomFeedNews](https://t.me/RansomFeedNews/18662), [ransomware.live](https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4=)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - obsoft | **CommonSpirit** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/obsoft), [TG RansomFeedNews](https://t.me/RansomFeedNews/18664)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - climax | **Fujifilm** | Stolen: data (17.5 GB) | via [RansomLook](https://www.ransomlook.io/group/climax)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - kodot | **interior.gov.kh** (Cambodia) | Stolen: government IDs | via [RansomLook](https://www.ransomlook.io/group/kodot), [TG RansomFeedNews](https://t.me/RansomFeedNews/18668)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - kodot | **moveciti.com** (Brazil) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/kodot), [TG RansomFeedNews](https://t.me/RansomFeedNews/18669)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - kodot | **mpwt.gov.kh** (Cambodia) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/kodot), [TG RansomFeedNews](https://t.me/RansomFeedNews/18667)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-007 Redacted** (Non Disponibile) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18678)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-008 Profex** (China) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18674)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-009 Chiesi** (Italy) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18673)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-010 AstraZeneca** (UK) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18672)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-011 Takeda** (Japan) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18671)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-012 Sanofi** (France) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18670)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-013 Redacted** (Non Disponibile) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18677)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-014 Redacted** (Non Disponibile) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18676)
+- 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - red john | **RJ-015 Redacted** (Non Disponibile) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/red%20john), [TG RansomFeedNews](https://t.me/RansomFeedNews/18675)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **S\_\_\_ L\_\_** | Stolen: not disclosed | via [ransomware.live](https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E=)
-- 2026-12-30 | CLAIMED | Defacement \[T1491.002\] - exodus | **Softok2** | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/exodus)
+- 2026-12-30 | CLAIMED | Defacement \[T1491.002\] - exodus | **Softok2** (MX, Technology) | Stolen: customer data | via [RansomLook](https://www.ransomlook.io/group/exodus), [ransomware.live](https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM=), [TG RansomFeedNews](https://t.me/RansomFeedNews/18666)
 - 2026-12-30 | CLAIMED | Exfiltration + extortion \[T1657\] - majinahanashi | **UNIS LLC** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/majinahanashi), [TG RansomFeedNews](https://t.me/RansomFeedNews/18665)
 
 </details>
