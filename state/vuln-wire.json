@@ -3415,7 +3415,7 @@
 "due": "2027-01-13",
 "ransomware": false
 },
-"extra_link": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+"extra_link": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
 },
 {
 "src": "CISA KEV",
@@ -3478,7 +3478,7 @@
 "due": "2027-01-02",
 "ransomware": false
 },
-"extra_link": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+"extra_link": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
 },
 {
 "src": "GitHub Advisory",
