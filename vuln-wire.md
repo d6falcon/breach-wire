@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-31 00:31 UTC** - 78 exploited or zero-day, 54 critical or high
+Last run **2026-12-31 04:31 UTC** - 79 exploited or zero-day, 54 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,8 +12,9 @@ Last run **2026-12-31 00:31 UTC** - 78 exploited or zero-day, 54 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (78)
+## Exploited or zero-day (79)
 
+- 2026-12-31 | **EXPLOITED** (EPSS 0.9%) | CVE-2026-136270, CVE-2026-157840 | The GNU C Library glibc, privilege escalation | Exploitation for privilege escalation \[T1068\] | Fix: apply vendor patch; limit local logon and watch for privilege escalation | via [Tenable](https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux)
 - 2026-12-30 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-149566 | Broadcom VMware vCenter, command injection | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-02 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566), [Vendor advisory](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937)
 - 2026-12-30 | **EXPLOITED** (KEV, EPSS 0.8%) | CVE-2026-107105 | Trellix HX Console, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2027-01-02 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105), [Vendor advisory](https://www.trellix.com/trust/information-security/security-advisory/)
 - 2026-12-30 | **EXPLOITED** (KEV, EPSS 0.8%) | CVE-2026-94182 | PaperCut NG/MF | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2027-01-02 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182), [Vendor advisory](https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/)

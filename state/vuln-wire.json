@@ -3569,6 +3569,41 @@
 "exploited": true,
 "kev": null,
 "extra_link": ""
+},
+{
+"src": "Tenable",
+"date": "2026-12-31",
+"title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+"text": "Four separate Linux flaws were disclosed in December 2026. Two kernel flaws can be reached over the network, and the flaws in glibc and rsyslog need local access. Exploit code is public for the glibc flaw, known as glib*hit, and a public repository claims to trigger the ConfusedTCP memory corruption. We have not verified that claim. We were not aware of exploitation of any of the four in the wild when this blog was published. Key takeaways glib*hit is a glibc flaw that can let a local user gain root. One of the researchers who found it published exploit code on December 30. Several major distributions, including Debian 12 and 13, have released updates. ConfusedTCP is a Linux kernel flaw that can let a remote, unauthenticated attacker corrupt kernel memory and crash a server. Six upstream k",
+"link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux",
+"cves": [
+"CVE-2026-136270",
+"CVE-2026-157840"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": true,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "The Hacker News",
+"date": "2026-12-31",
+"title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+"text": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+"link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+"cves": [],
+"nick": "Halo2Shell",
+"product": "",
+"fix": "",
+"sev": "",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
 }
 ],
 "cve_cache": {
@@ -3601,6 +3636,10 @@
 "CVE-2026-127507": {
 "product": "Oracle Database Server",
 "title": "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attac"
+},
+"CVE-2026-136270": {
+"product": "The GNU C Library glibc",
+"title": "Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
 },
 "CVE-2026-142748": {
 "product": "Microsoft .NET Framework 3.5",
