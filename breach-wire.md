@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-31 06:58 UTC** - last 14 days - 58 confirmed, 96 reported, 1025 claimed
+Last run **2026-12-31 08:31 UTC** - last 14 days - 58 confirmed, 96 reported, 1026 claimed
 
 | Status | Meaning |
 |---|---|
@@ -16,18 +16,19 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 - 2026-12-31 | **CONFIRMED** | Vishing/help-desk social engineering \[T1566.004\] | **Zoho** | Stolen: customer data, employee/HR data, financial data, credentials | via [The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (4)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (5)</summary>
 
 - 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **health & life AG** (Switzerland) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18697)
-- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **health and life AG** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest)
-- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Mr.Hi Smart+** (Thailand) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18698)
-- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - wasp | **Palm Beach County** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/wasp), [TG RansomFeedNews](https://t.me/RansomFeedNews/18696)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **health and life AG** (CH, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/aGVhbHRoIGFuZCBsaWZlIEFHQGV2ZXJlc3Q=)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Mr.Hi Smart+** (Thailand) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18698), [ransomware.live](https://www.ransomware.live/id/TXIuSGkgU21hcnQrQGV2ZXJlc3Q=)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - wasp | **Palm Beach County** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/wasp), [TG RansomFeedNews](https://t.me/RansomFeedNews/18696), [ransomware.live](https://www.ransomware.live/id/UGFsbSBCZWFjaCBDb3VudHlAV2FzcA==)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **tdk.com** | Stolen: customer data, employee/HR data, financial data (315 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher)
 
 </details>
 
 ## 2026-12-30
 
-- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Navient** | Stolen: student records | via [DataBreaches.net](https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Slovakia** | Stolen: not disclosed | via [The Record](https://therecord.media/slovakia-cyberattack-government-office)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **SYNLAB** | Stolen: health data, government IDs, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/)
