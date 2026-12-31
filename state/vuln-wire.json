@@ -1,278 +1,6 @@
 {
 "observations": [
 {
-"src": "BleepingComputer",
-"date": "2026-11-30",
-"title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-"text": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-"link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-"cves": [],
-"nick": "React2Keys",
-"product": "",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "CISA KEV",
-"date": "2026-11-30",
-"title": "TYPO3 CMS Information Disclosure Vulnerability",
-"text": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
-"cves": [
-"CVE-2026-125160"
-],
-"nick": "",
-"product": "TYPO3 CMS",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-12-14",
-"ransomware": false
-},
-"extra_link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029"
-},
-{
-"src": "CISA KEV",
-"date": "2026-11-30",
-"title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-"text": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-"link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500",
-"cves": [
-"CVE-2026-61500"
-],
-"nick": "",
-"product": "Rejetto HTTP File Server (HFS)",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": true,
-"kev": {
-"due": "2026-12-03",
-"ransomware": false
-},
-"extra_link": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
-"text": "### Summary\nPyTables stores non-primitive Python objects as pickled HDF5 attributes and, on read, auto-unpickles them using a heuristic (a `numpy.bytes_` scalar whose value ends in `b'.'` is treated as a pickle) with no allowlist and no safe unpickler. As a result, merely opening a malicious `.h5` file and reading a metadata attribute can execute attacker-controlled code. HDF5 is widely perceived as a safe, code-free data format (like `.npy` / Parquet), so consumers do not expect that reading metadata runs code.\n\n### Affected\n`tables` (PyTables) `<= 3.12`. `pandas.read_hdf()` builds on PyTables and reads node attributes, widening reach. v3.12 keeps automatic unpickling enabled by default for compatibility; see the workaround below.\n\n### Root cause (`tables/attributeset.py`)\n- `maybe_pickle",
-"link": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc",
-"cves": [
-"CVE-2026-134019"
-],
-"nick": "",
-"product": "pip/tables",
-"fix": "no patched version yet",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
-"text": "### Summary\nA stored-XSS vulnerability in the Contact module allows any unauthenticated user to inject malicious Javascript.\n\n### Details\nNukeViet's central input filter (`NukeViet\\Core\\Request::filterTags`), applied to virtually all `POST` data, is a denylist HTML sanitizer. Its most important rule strips any attribute whose name matches `/^on/i` (event handlers). This rule is bypassable through an **HTML parser differential**: the filter tokenizes a tag's attributes by splitting on ASCII space (`0x20`) only, whereas browsers also separate attributes on `/`. By inserting a `/` immediately before an event-handler name, the attacker makes the filter read the attribute name as `/onerror` — which does **not** start with `on`, so the denylist misses it — while the browser parses it as `onerror",
-"link": "https://github.com/advisories/GHSA-662q-v5rm-78gm",
-"cves": [
-"CVE-2026-94565"
-],
-"nick": "",
-"product": "composer/nukeviet/nukeviet",
-"fix": "upgrade nukeviet/nukeviet to 4.6.01",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
-"text": "### Summary\n\nPion DTLS did not consistently validate that a handshake signature scheme matched the certificate's public key type and required hash algorithm. An attacker could exploit this mismatch to bypass proof of possession of a certificate's private key and impersonate that certificate's owner.\n\nDiscovered by Anthropic's OSS Scanner, tracking ID `0Q4PYECH`.\n\n### Details\n\nThe vulnerable implementation selected the signature verification primitive from the certificate's public key type, while deriving the digest from the peer-controlled handshake signature scheme.\n\nA signature constructed solely from an ECDSA P-256 certificate's public key was accepted by both vulnerable verification functions:\n- verifyKeySignature, used for ServerKeyExchange.\n- verifyCertificateVerify, used for Certifi",
-"link": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf",
-"cves": [
-"CVE-2026-135388"
-],
-"nick": "",
-"product": "go/github.com/pion/dtls/v3, go/github.com/pion/dtls/v2",
-"fix": "upgrade github.com/pion/dtls/v3 to 3.1.13",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "Apache Struts: HTTP method restriction on action's default method not enforced",
-"text": "Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of ",
-"link": "https://github.com/advisories/GHSA-c4ww-8wjx-7f4w",
-"cves": [
-"CVE-2026-133644"
-],
-"nick": "",
-"product": "maven/org.apache.struts:struts2-core, maven/org.apache.struts:struts2-rest-plugin",
-"fix": "upgrade org.apache.struts:struts2-core to 7.5.0; upgrade org.apache.struts:struts2-rest-plugin to 7.5.0",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
-"text": "### Impact\n\nThis is a **stored cross-site scripting (XSS)** vulnerability. An uploaded SVG can carry a `<script>` element hidden inside an internal DTD entity; the server-side sanitizer never sees it, stores the file byte-for-byte, and serves it as `image/svg+xml`, so the script executes in the site's own origin when the file URL is opened in a browser.\n\nThe SVG sanitizer `sanitize_svg_dom()` enumerates elements with `DOMXPath::query('//*')` and rejects any tag outside an allow-list, so a plain scripted SVG is correctly blocked. The check is bypassed by declaring the script inside an internal DTD entity, because `DOMDocument` is loaded **without** `LIBXML_NOENT`; libxml therefore keeps the reference as a `DOMEntityReference` node (node type 5, not an element), `//*` never returns the `<scr",
-"link": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp",
-"cves": [
-"CVE-2026-94567"
-],
-"nick": "",
-"product": "composer/nukeviet/nukeviet",
-"fix": "upgrade nukeviet/nukeviet to 4.5.12",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
-"text": "## Summary\n\nThe fix for CVE-2026-77359/CVE-2026-77318 (GHSA-9x8x-crjq-g64h) added a middleware that checks whether `request.url.hostname` is `localhost`/`127.0.0.1`/`::1` before allowing access to the `/api/connect`, `/api/stop`, and `/api/healthz` management routes. That check reads Starlette's parsed URL, which is built from the client-supplied `Host` header whenever one is present - not from the actual TCP peer address. A single request with a forged `Host: localhost` header, regardless of where it actually originates, passes the check.\n\n## Details\n\n- `jupyter_mcp_server/server.py:105-169` - `ManagementRouteSecurityMiddleware.dispatch` and `_is_local_hostname` (lines 110-111) do a pure string comparison against the parsed Host header, never referencing `request.client` or `scope[\"client",
-"link": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
-"cves": [
-"CVE-2026-137189"
-],
-"nick": "",
-"product": "pip/jupyter-mcp-server",
-"fix": "upgrade jupyter-mcp-server to 2.1.3",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "Duplicate Advisory: SQL injection in mysql2 under the server's NO_BACKSLASH_ESCAPES SQL mode",
-"text": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-f763-mv98-7rv9. This link is maintained to preserve external references.\n\n## Original Description\nmysql2 before 3.25.0 contains an sql injection vulnerability in Connection.format() and Connection.escape() because quotes are always backslash-escaped regardless of session SQL mode. When NO_BACKSLASH_ESCAPES is enabled, attackers can pass crafted values through ? placeholders in connection.query() to close string literals and append SQL, disclosing or modifying data. Improper Neutralization of Special Elements used in an SQL Command",
-"link": "https://github.com/advisories/GHSA-fx9j-5664-pqx4",
-"cves": [
-"GHSA-fx9j-5664-pqx4"
-],
-"nick": "",
-"product": "npm/mysql2",
-"fix": "no patched version yet",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "Apache Struts: Path-based access control bypass via action path mapping",
-"text": "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action",
-"link": "https://github.com/advisories/GHSA-mxcr-j5q5-7m98",
-"cves": [
-"CVE-2026-133642"
-],
-"nick": "",
-"product": "maven/org.apache.struts:struts2-core",
-"fix": "upgrade org.apache.struts:struts2-core to 7.5.0; upgrade org.apache.struts:struts2-core to 6.13.0",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "Apache Struts: HTTP method restriction on an action class is not enforced",
-"text": "Incorrect authorization vulnerability in Apache Struts. Struts can restrict an action to a set of HTTP methods through annotations declared either on the action class or on the action method. In Struts 6.9.0 a restriction declared only on the action class is not enforced when the action configuration names the method to be invoked, so a request that uses a method the application intended to reject is accepted and the action runs. Applications that do not use these annotations are not affected. Neither are applications that declare the restriction on the invoked method, nor actions left to the default method. Struts 6.8.0 and earlier are not affected, and no release on the 7.x maintenance line is affected.\n\nThis issue affects Apache Struts: 6.9.0.\n\nUsers are recommended to upgrade to versio",
-"link": "https://github.com/advisories/GHSA-pjj3-3jg9-6632",
-"cves": [
-"CVE-2026-133649"
-],
-"nick": "",
-"product": "maven/org.apache.struts:struts2-core",
-"fix": "upgrade org.apache.struts:struts2-core to 6.10.0",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-11-30",
-"title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
-"text": "**Summary**\n\nTinyauth's Nginx forward-auth endpoint trusts the client-supplied `X-Original-URL` header when determining which application's access controls to enforce. This allows an attacker to bypass authentication by referencing another application's public path or bypass application-specific access restrictions by referencing an application they are authorized to access.\n\n**Who is impacted**\n\nInstances using Tinyauth's `/api/auth/nginx` endpoint with Nginx or Nginx Proxy Manager configurations that do not explicitly overwrite or remove the `X-Original-URL` header. Both unauthenticated users and authenticated users with restricted application access may exploit this vulnerability.\n\n**Temporary mitigation**\n\nAdministrators should configure Nginx to remove the client-supplied `X-Original-",
-"link": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf",
-"cves": [
-"CVE-2026-137182"
-],
-"nick": "",
-"product": "go/github.com/tinyauthapp/tinyauth",
-"fix": "upgrade github.com/tinyauthapp/tinyauth to 1.0.1-0.20260825140756-847d8325c70b",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "Rapid7",
-"date": "2026-11-30",
-"title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
-"text": "Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) On",
-"link": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
-"cves": [
-"CVE-2026-125958"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "The Hacker News",
-"date": "2026-11-30",
-"title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-"text": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
-"link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-"cves": [],
-"nick": "Weight2Shell",
-"product": "",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "GitHub Advisory",
 "date": "2026-12-01",
 "title": "cross-spawn: Command injection on Windows when spawning batch files",
@@ -1849,6 +1577,24 @@
 "extra_link": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9"
 },
 {
+"src": "GitHub Advisory",
+"date": "2026-12-15",
+"title": "Keycloak: Authentication bypass via Identity Provider brokering and password reset",
+"text": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA). Improper Enforcement of Behavioral Workflow",
+"link": "https://github.com/advisories/GHSA-rhfc-r2wr-85hh",
+"cves": [
+"CVE-2026-127227"
+],
+"nick": "",
+"product": "maven/org.keycloak:keycloak-services",
+"fix": "upgrade org.keycloak:keycloak-services to 26.8.3",
+"sev": "CRITICAL",
+"zeroday": false,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
 "src": "BleepingComputer",
 "date": "2026-12-16",
 "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -3212,6 +2958,25 @@
 "src": "Tenable",
 "date": "2026-12-25",
 "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+"text": "Zero-day vulnerabilities in PaperCut NG/MF have been exploited in targeted attacks on internet-facing servers. PaperCut released fixes on December 28 and published seven CVEs. It advises customers to upgrade and to keep internet access to these servers blocked until they have upgraded. Change log Update December 30: The blog has been updated to include four PaperCut NG/MF CVEs that CISA added to its Known Exploited Vulnerabilities (KEV) catalog. It also adds a new early indicator of compromise from PaperCut and two new Tenable Web App Scanning plugins. Click here to review the change log history Update December 30: The blog has been updated to include four PaperCut NG/MF CVEs that CISA added to its Known Exploited Vulnerabilities (KEV) catalog. It also adds a new early indicator of comprom",
+"link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+"cves": [
+"CVE-2026-160616",
+"CVE-2026-160618"
+],
+"nick": "",
+"product": "",
+"fix": "",
+"sev": "CRITICAL",
+"zeroday": true,
+"exploited": false,
+"kev": null,
+"extra_link": ""
+},
+{
+"src": "Tenable",
+"date": "2026-12-25",
+"title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
 "text": "Zero-day vulnerabilities in PaperCut NG/MF have been exploited in targeted attacks on internet-facing servers. PaperCut released fixes on December 28 and published seven CVEs. It advises customers to upgrade and to keep internet access to these servers blocked until they have upgraded. Change log Update December 28: The blog has been updated to include the seven CVEs PaperCut published, the fixed versions, new indicators of compromise and updated credits for the vulnerabilities. Click here to review the change log history Update December 28: The blog has been updated to include the seven CVEs PaperCut published, the fixed versions, new indicators of compromise and updated credits for the vulnerabilities. Update December 25: The blog has been updated to include Tenable plugins that identify",
 "link": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
 "cves": [
@@ -3832,10 +3597,6 @@
 "CVE-2026-124827": {
 "product": "djangoproject Django",
 "title": "Server-side file-write via RasterField assignment"
-},
-"CVE-2026-125958": {
-"product": "N-able N-central",
-"title": "Root RCE via unsigned NSP upgrade package upload"
 },
 "CVE-2026-127507": {
 "product": "Oracle Database Server",
