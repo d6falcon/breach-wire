@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-31 04:31 UTC** - last 14 days - 58 confirmed, 96 reported, 1025 claimed
+Last run **2026-12-31 06:58 UTC** - last 14 days - 58 confirmed, 96 reported, 1025 claimed
 
 | Status | Meaning |
 |---|---|
@@ -27,7 +27,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-30
 
-- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Navient** | Stolen: student records | via [DataBreaches.net](https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Slovakia** | Stolen: not disclosed | via [The Record](https://therecord.media/slovakia-cyberattack-government-office)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **SYNLAB** | Stolen: health data, government IDs, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/)
@@ -1138,7 +1138,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **VP Lending** (Non Disponibile) | Stolen: financial data | via [RansomLook](https://www.ransomlook.io/group/bavacai), [TG RansomFeedNews](https://t.me/RansomFeedNews/18264)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Water Resources Management Authority** (Zambia) | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/bavacai), [TG RansomFeedNews](https://t.me/RansomFeedNews/18262)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **Wi\_\_\_\_\_ Law Firm** (Professional Services) | Stolen: personal data (PII) | via [ransomware.live](https://www.ransomware.live/id/V2lfX19fXyBMYXcgRmlybUBTdWItUm9zYQ==)
-- 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **Wilshire Law Firm** (US, Professional Services) | Stolen: customer data, contracts/internal docs, mailboxes | via [ransomware.live](https://www.ransomware.live/id/V2lsc2hpcmUgTGF3IEZpcm1AU3ViLVJvc2E=), [RansomLook](https://www.ransomlook.io/group/sub-rosa)
+- 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - Sub-Rosa | **Wilshire Law Firm** (US, Professional Services) | Stolen: customer data, contracts/internal docs, mailboxes | via [ransomware.live](https://www.ransomware.live/id/V2lsc2hpcmUgTGF3IEZpcm1AU3ViLVJvc2E=), [RansomLook](https://www.ransomlook.io/group/sub-rosa), [TG RansomFeedNews](https://t.me/RansomFeedNews/18699)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **www.issep.be** (BE, Education) | Stolen: personal data (PII), health data (200 GB) | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [ransomware.live](https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t), [TG RansomFeedNews](https://t.me/RansomFeedNews/18270)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **YZGGZY Server Application Dump** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/bavacai)
 - 2026-12-18 | CLAIMED | Exfiltration + extortion \[T1657\] - bavacai | **Zambian organizational mixed document archive** | Stolen: employee/HR data | via [RansomLook](https://www.ransomlook.io/group/bavacai)
