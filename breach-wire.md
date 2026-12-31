@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-31 16:31 UTC** - last 14 days - 63 confirmed, 98 reported, 1029 claimed
+Last run **2026-12-31 16:35 UTC** - last 14 days - 63 confirmed, 98 reported, 1029 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,7 +15,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-31
 
 - 2026-12-31 | **CONFIRMED** | not disclosed | ? "Spanish soccer federation hit by cyberattack ahead of winter transfer window" | Stolen: not disclosed | via [The Record](https://therecord.media/spain-football-rfef-cyberattack)
-- 2026-12-31 | **CONFIRMED** | not disclosed | **Anthropic** | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+- 2026-12-31 | **CONFIRMED** | not disclosed | **Anthropic** | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/), [Reuters](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5)
 - 2026-12-31 | **CONFIRMED** | not disclosed | **Anthropic Also Faced** | Stolen: customer data, source code | via [The Hacker News](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 - 2026-12-31 | **CONFIRMED** | Ransomware \[T1486\] | **Brunello Cucinelli** | Stolen: not disclosed | via [The Record](https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom)
 - 2026-12-31 | **CONFIRMED** | Exploited public-facing app \[T1190\] | **ZeroTier** | Stolen: financial data, source code, databases/backups | via [The Hacker News](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
@@ -38,7 +38,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2026-12-30
 
-- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Navient** | Stolen: student records | via [DataBreaches.net](https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Slovakia** | Stolen: not disclosed | via [The Record](https://therecord.media/slovakia-cyberattack-government-office)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **SYNLAB** | Stolen: health data, government IDs, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/)
