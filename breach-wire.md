@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2026-12-31 16:35 UTC** - last 14 days - 63 confirmed, 98 reported, 1029 claimed
+Last run **2026-12-31 20:31 UTC** - last 14 days - 63 confirmed, 99 reported, 1032 claimed
 
 | Status | Meaning |
 |---|---|
@@ -15,30 +15,34 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-31
 
 - 2026-12-31 | **CONFIRMED** | not disclosed | ? "Spanish soccer federation hit by cyberattack ahead of winter transfer window" | Stolen: not disclosed | via [The Record](https://therecord.media/spain-football-rfef-cyberattack)
-- 2026-12-31 | **CONFIRMED** | not disclosed | **Anthropic** | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/), [Reuters](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5)
 - 2026-12-31 | **CONFIRMED** | not disclosed | **Anthropic Also Faced** | Stolen: customer data, source code | via [The Hacker News](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 - 2026-12-31 | **CONFIRMED** | Ransomware \[T1486\] | **Brunello Cucinelli** | Stolen: not disclosed | via [The Record](https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom)
 - 2026-12-31 | **CONFIRMED** | Exploited public-facing app \[T1190\] | **ZeroTier** | Stolen: financial data, source code, databases/backups | via [The Hacker News](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 - 2026-12-31 | **CONFIRMED** | Vishing/help-desk social engineering \[T1566.004\] | **Zoho** | Stolen: customer data, employee/HR data, financial data, credentials | via [The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+- 2026-12-31 | **REPORTED** | not disclosed | ? "France suspends ID agency's online services until Monday after data breach - Reuters" | Stolen: not disclosed | via [Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5)
 - 2026-12-31 | **REPORTED** | not disclosed | **ARTEX** | Stolen: employee/HR data, health data | via [DataBreaches.net](https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/)
 - 2026-12-31 | **REPORTED** | not disclosed | **Vail Resorts** | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (8)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (11)</summary>
 
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - iah647 | **freshedgefood** | Stolen: data (349.6 GiB) | via [RansomLook](https://www.ransomlook.io/group/iah647)
 - 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **health & life AG** (Switzerland) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18697)
 - 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **health and life AG** (CH, Healthcare) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/everest), [ransomware.live](https://www.ransomware.live/id/aGVhbHRoIGFuZCBsaWZlIEFHQGV2ZXJlc3Q=)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - kodot | **medsimple.com** (Brazil) | Stolen: health data, financial data, student records | via [RansomLook](https://www.ransomlook.io/group/kodot), [TG RansomFeedNews](https://t.me/RansomFeedNews/18704)
 - 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - everest | **Mr.Hi Smart+** (Thailand) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/everest), [TG RansomFeedNews](https://t.me/RansomFeedNews/18698), [ransomware.live](https://www.ransomware.live/id/TXIuSGkgU21hcnQrQGV2ZXJlc3Q=)
 - 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - wasp | **Palm Beach County** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/wasp), [TG RansomFeedNews](https://t.me/RansomFeedNews/18696), [ransomware.live](https://www.ransomware.live/id/UGFsbSBCZWFjaCBDb3VudHlAV2FzcA==)
-- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **profileproducts.com.au** (Australia) | Stolen: customer data (365 GB) | via [RansomLook](https://www.ransomlook.io/group/m3rx), [TG RansomFeedNews](https://t.me/RansomFeedNews/18701)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - m3rx | **profileproducts.com.au** (Australia) | Stolen: customer data (365 GB) | via [RansomLook](https://www.ransomlook.io/group/m3rx), [TG RansomFeedNews](https://t.me/RansomFeedNews/18701), [ransomware.live](https://www.ransomware.live/id/cHJvZmlsZXByb2R1Y3RzLmNvbS5hdUBtM3J4)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - blackledger | **ShopWeDo** (Belgium) | Stolen: customer data, personal data (PII), financial data (3.32 GB) | via [RansomLook](https://www.ransomlook.io/group/blackledger), [TG RansomFeedNews](https://t.me/RansomFeedNews/18705)
 - 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - brain cipher | **tdk.com** (JP, Manufacturing) | Stolen: customer data, employee/HR data, financial data (315 GB) | via [RansomLook](https://www.ransomlook.io/group/brain%20cipher), [ransomware.live](https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg==), [TG RansomFeedNews](https://t.me/RansomFeedNews/18700)
 - 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Thrustmaster** (France) | Stolen: customer data, employee/HR data (34 GB) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [TG RansomFeedNews](https://t.me/RansomFeedNews/18703)
-- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **WorkWell** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/spirals), [TG RansomFeedNews](https://t.me/RansomFeedNews/18702)
+- 2026-12-31 | CLAIMED | Exfiltration + extortion \[T1657\] - spirals | **WorkWell** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/spirals), [TG RansomFeedNews](https://t.me/RansomFeedNews/18702), [ransomware.live](https://www.ransomware.live/id/V29ya1dlbGxAU3BpcmFscw==)
 
 </details>
 
 ## 2026-12-30
 
-- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+- 2026-12-30 | **CONFIRMED** | not disclosed | **Anthropic** | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/), [Reuters](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5), [Security Affairs](https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html)
+- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Navient** | Stolen: student records | via [DataBreaches.net](https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Slovakia** | Stolen: not disclosed | via [The Record](https://therecord.media/slovakia-cyberattack-government-office)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **SYNLAB** | Stolen: health data, government IDs, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/)
