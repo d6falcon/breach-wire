@@ -2,110 +2,6 @@
 "observations": [
 {
 "src": "GitHub Advisory",
-"date": "2026-12-01",
-"title": "cross-spawn: Command injection on Windows when spawning batch files",
-"text": "### Impact\n\nOn Windows, `cross-spawn` runs commands that aren't executables (`.exe` or `.com`), such as batch files (`.bat` or `.cmd`), through `cmd.exe`, and escapes the command and its arguments for it.\n\nA batch file that forwards its arguments, e.g. with `%*`, makes `cmd.exe` parse them a second time. `cross-spawn` only accounted for that second parse when the batch file was an npm cmd-shim located in `node_modules/.bin`. For any other batch file, such as `npm.cmd`, globally installed package shims or user batch files, a crafted argument could break out of its quotes and run arbitrary commands:\n\n```js\nconst spawn = require('cross-spawn');\n\n// Runs calc.exe on Windows\nspawn.sync('npm', ['\" & calc & \"']);\n```\n\nThe following were also affected:\n\n- Batch file detection could be bypassed wit",
-"link": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
-"cves": [
-"CVE-2026-137199"
-],
-"nick": "",
-"product": "npm/cross-spawn",
-"fix": "upgrade cross-spawn to 7.1.0; upgrade cross-spawn to 6.0.7",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-12-01",
-"title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-"text": "### Summary\n\nAn unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.\n\n### Details\n\nThe `websocket-driver` library supports earlier versions of the WebSocket protocol from before the RFC was standardised, particularly the `draft75` and `draft76` versions. There is a bug in the parsing of messages in these versions that can lead to the server duplicating received messages or crashing when a client sends a specific sequence of bytes over a connection being handled by this parser. No special conditions are required and the input message that triggers this behaviour is very short, so",
-"link": "https://github.com/advisories/GHSA-pf93-24xc-xgxc",
-"cves": [
-"CVE-2026-140016"
-],
-"nick": "",
-"product": "rubygems/websocket-driver",
-"fix": "upgrade websocket-driver to 0.9.0",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-12-01",
-"title": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-"text": "### Summary\n\nAn unauthenticated remote client can trigger message corruption and denial of service by starting a draft75 or draft76 WebSocket connection and sending a brief sequence of bytes. The byte sequence is parsed incorrectly and can lead to duplicate messages or server crash.\n\n### Details\n\nThe `websocket-driver` library supports earlier versions of the WebSocket protocol from before the RFC was standardised, particularly the `draft75` and `draft76` versions. There is a bug in the parsing of messages in these versions that can lead to the server duplicating received messages or crashing when a client sends a specific sequence of bytes over a connection being handled by this parser. No special conditions are required and the input message that triggers this behaviour is very short, so",
-"link": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
-"cves": [
-"CVE-2026-140004"
-],
-"nick": "",
-"product": "npm/websocket-driver",
-"fix": "upgrade websocket-driver to 0.8.0",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "Palo Alto",
-"date": "2026-12-01",
-"title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
-"text": "",
-"link": "https://security.paloaltonetworks.com/CVE-2026-114938",
-"cves": [
-"CVE-2026-114938"
-],
-"nick": "",
-"product": "Palo Alto Portfolio Status",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "SecurityWeek",
-"date": "2026-12-01",
-"title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-"text": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
-"link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-"cves": [],
-"nick": "React2Keys",
-"product": "",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "The Hacker News",
-"date": "2026-12-01",
-"title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-"text": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
-"link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-"cves": [],
-"nick": "USB2Shell",
-"product": "",
-"fix": "",
-"sev": "",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
 "date": "2026-12-02",
 "title": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
 "text": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe `range` and `in` lookups are subject to SQL injection in a query involving aliases or key transforms containing percent signs.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Cristian Panaro for reporting this issue. Improper Neutralization of Special Elements used in an SQL Command",
@@ -3595,7 +3491,7 @@
 "src": "Tenable",
 "date": "2026-12-31",
 "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
-"text": "Four separate Linux flaws were disclosed in December 2026, and two can be reached over the network. Exploit code is public for glib*hit, which can let a local user gain root. A public repository claims to trigger ConfusedTCP, but we have not verified it. We were not aware of any of the four being exploited in the wild when this blog was published. Change log Update December 30: The blog has been updated to include additional mitigation guidance for ConfusedTCP, BunkerBuster and RootRelic, along with the status of Ubuntu's cloud kernels for BunkerBuster. Click here to review the change log history Update December 30: The blog has been updated to include additional mitigation guidance for ConfusedTCP, BunkerBuster and RootRelic, along with the status of Ubuntu's cloud kernels for BunkerBuste",
+"text": "Four separate Linux flaws were disclosed in December 2026, and two can be reached over the network. Exploit code is public for glib*hit, which can let a local user gain root. A public repository claims to trigger ConfusedTCP, but we have not verified it. We were not aware of any of the four being exploited in the wild when this blog was published. Change log Update December 31: The blog has been updated to include the latest Ubuntu patch status for ConfusedTCP and BunkerBuster. It also clarifies that no exploitation in the wild has been confirmed for any of the four flaws. Click here to review the change log history Update December 31: The blog has been updated to include the latest Ubuntu patch status for ConfusedTCP and BunkerBuster. It also clarifies that no exploitation in the wild has",
 "link": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux",
 "cves": [
 "CVE-2026-136270",

@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2026-12-31 20:31 UTC** - 80 exploited or zero-day, 54 critical or high
+Last run **2027-01-01 00:31 UTC** - 80 exploited or zero-day, 51 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -93,9 +93,9 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 8%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-80326 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)
 - 2026-12-03 | **EXPLOITED** (KEV, EPSS 5%) | CVE-2026-87887 | Acronis Backup, info disclosure | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-17 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887), [Vendor advisory](https://security-advisory.acronis.com/advisories/SEC-12645)
-- 2026-12-01 | **EXPLOITED** (EPSS 100%) | CVE-2026-114938, CVE-2026-109618 (+1) | **Java4Shell**: Palo Alto Portfolio Status, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-114938), [Tenable](https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies), [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1)
+- 2026-12-02 | **EXPLOITED** (EPSS 100%) | CVE-2026-114938, CVE-2026-109618 (+1) | **Java4Shell**: Oracle Java SE, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies), [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1), [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-109618)
 
-## Critical and high, not known exploited (54)
+## Critical and high, not known exploited (51)
 
 <details><summary>Show</summary>
 
@@ -150,8 +150,5 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-02 | CRITICAL (EPSS 3%) | CVE-2026-124827 | **Django4Shell**: djangoproject Django, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html), [SecurityWeek](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
 - 2026-12-02 | CRITICAL (EPSS 2%) | CVE-2026-132092 | pip/Django, SQL injection | Exploit public-facing application \[T1190\] | Fix: upgrade Django to 5.2.20; upgrade Django to 6.0.11 | via [GitHub Advisory](https://github.com/advisories/GHSA-c7wh-8726-4mmj)
 - 2026-12-02 | CRITICAL (EPSS 0.8%) | CVE-2026-59414 | maven/org.springframework.boot:spring-boot-security, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade org.springframework.boot:spring-boot-security to 4.0.10; upgrade org.springframework.boot:spring-boot-security to 4.1.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-qrf8-rpgm-gx6r)
-- 2026-12-01 | CRITICAL (EPSS 1%) | CVE-2026-137199 | npm/cross-spawn, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade cross-spawn to 7.1.0; upgrade cross-spawn to 6.0.7 | via [GitHub Advisory](https://github.com/advisories/GHSA-ghv9-86vm-4v8m)
-- 2026-12-01 | CRITICAL (EPSS 1%) | CVE-2026-140016 | rubygems/websocket-driver, DoS | Application or system exploitation (DoS) \[T1499.004\] | Fix: upgrade websocket-driver to 0.9.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-pf93-24xc-xgxc)
-- 2026-12-01 | CRITICAL (EPSS 0.8%) | CVE-2026-140004 | npm/websocket-driver, DoS | Application or system exploitation (DoS) \[T1499.004\] | Fix: upgrade websocket-driver to 0.8.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-v36f-rjg3-3v46)
 
 </details>
