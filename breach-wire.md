@@ -2,7 +2,7 @@
 
 One line per incident: **date | status | TTP | company | what was stolen | sources**.
 
-Last run **2027-01-02 00:31 UTC** - last 14 days - 54 confirmed, 89 reported, 783 claimed
+Last run **2027-01-02 04:31 UTC** - last 14 days - 54 confirmed, 90 reported, 786 claimed
 
 | Status | Meaning |
 |---|---|
@@ -14,13 +14,14 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 
 ## 2027-01-02
 
+- 2027-01-02 | **REPORTED** | Exploited public-facing app \[T1190\] | ? "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction" | Stolen: data (27 users) | via [The Hacker News](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
 
 <details><summary>Claimed on leak sites / dark web / Telegram (4)</summary>
 
+- 2027-01-02 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Clayton Homes** (USA) | Stolen: customer data, personal data (PII), employee/HR data (15.4K rows) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [TG RansomFeedNews](https://t.me/RansomFeedNews/18760)
+- 2027-01-02 | CLAIMED | Exfiltration + extortion \[T1657\] - cuckleaks | **GreenFi** (USA) | Stolen: customer data, financial data | via [RansomLook](https://www.ransomlook.io/group/cuckleaks), [TG RansomFeedNews](https://t.me/RansomFeedNews/18759)
+- 2027-01-02 | CLAIMED | Exfiltration + extortion \[T1657\] - the gentlemen | **Movement Mortgage** (USA) | Stolen: customer data, employee/HR data, funds/crypto (324 GB, 3,500 employees) | via [RansomLook](https://www.ransomlook.io/group/the%20gentlemen), [TG RansomFeedNews](https://t.me/RansomFeedNews/18758)
 - 2027-01-02 | CLAIMED | Exfiltration + extortion \[T1657\] - h4x0r laab | **Sanlorenzoyacht.com** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/h4x0r%20laab)
-- 2027-01-02 | CLAIMED | Exfiltration + extortion \[T1657\] - h4x0r laab | **Sanlorenzoyacht.com (Appdealer customer records + Staff)** (Italy) | Stolen: not disclosed | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18754)
-- 2027-01-02 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Sovos** | Stolen: personal data (PII), financial data (26.5M records) | via [RansomLook](https://www.ransomlook.io/group/whitearmor)
-- 2027-01-02 | CLAIMED | Exfiltration + extortion \[T1657\] - h4x0r laab | **Y.CO** (Principaut de Monaco) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/h4x0r%20laab), [TG RansomFeedNews](https://t.me/RansomFeedNews/18755)
 
 </details>
 
@@ -31,7 +32,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2027-01-01 | **REPORTED** | not disclosed | ? "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters" | Stolen: customer data | via [Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5)
 - 2027-01-01 | **REPORTED** | not disclosed | **Sotheby** | Stolen: customer data | via [DataBreaches.net](https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/)
 
-<details><summary>Claimed on leak sites / dark web / Telegram (28)</summary>
+<details><summary>Claimed on leak sites / dark web / Telegram (31)</summary>
 
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - redpipe | **4633517D196712BB** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/redpipe)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - redpipe | **7E9DD91DDB8AAF78** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/redpipe)
@@ -43,7 +44,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - osiris2026 | **Carrington Colleges Group** (USA) | Stolen: employee/HR data (1.74GB, 95,800,000 employees) | via [RansomLook](https://www.ransomlook.io/group/osiris2026), [TG RansomFeedNews](https://t.me/RansomFeedNews/18733), [ransomware.live](https://www.ransomware.live/id/Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM=)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - Paradox | **Carter Ledyard & Milburn** (US, Professional Services) | Stolen: data (11.97 GB) | via [ransomware.live](https://www.ransomware.live/id/Q2FydGVyIExlZHlhcmQgJiBNaWxidXJuQFBhcmFkb3g=)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - blackledger | **CEVA Logistics** (France) | Stolen: data (10.3 GB) | via [RansomLook](https://www.ransomlook.io/group/blackledger), [TG RansomFeedNews](https://t.me/RansomFeedNews/18737)
-- 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - paradox | **Chartwell Law** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/paradox), [TG RansomFeedNews](https://t.me/RansomFeedNews/18749)
+- 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - paradox | **Chartwell Law** (USA) | Stolen: customer data, employee/HR data, health data, financial data (97.97 GB, 1,579 users) | via [RansomLook](https://www.ransomlook.io/group/paradox), [TG RansomFeedNews](https://t.me/RansomFeedNews/18749), [ransomware.live](https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - blackledger | **Dachser** (Germany) | Stolen: data (2.2 GB) | via [RansomLook](https://www.ransomlook.io/group/blackledger), [TG RansomFeedNews](https://t.me/RansomFeedNews/18736)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - inc ransom | **DFD Russell Medical** (USA) | Stolen: health data | via [RansomLook](https://www.ransomlook.io/group/inc%20ransom), [TG RansomFeedNews](https://t.me/RansomFeedNews/18731), [ransomware.live](https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20=)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - redpipe | **E4342E54E11C9AA7** | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/redpipe)
@@ -55,10 +56,13 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **posteitaliane.it** (IT, Transportation) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [ransomware.live](https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ==), [TG RansomFeedNews](https://t.me/RansomFeedNews/18745)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **Rishabh Instruments Pvt** (India) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse), [TG RansomFeedNews](https://t.me/RansomFeedNews/18739), [ransomware.live](https://www.ransomware.live/id/UmlzaGFiaCBJbnN0cnVtZW50cyBQdnRARWNsaXBzZQ==)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **RUMP STRAHLANLAGEN GmbH & Co. KG** (DE, Manufacturing) | Stolen: data (53 GB) | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/UlVNUCBTVFJBSExBTkxBR0VOIEdtYkggJiBDby4gS0dAcGF5bG9hZA==), [TG RansomFeedNews](https://t.me/RansomFeedNews/18751)
-- 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - kodot | **rupp.edu.kh** (KH, Education) | Stolen: student records, personal data (PII) | via [RansomLook](https://www.ransomlook.io/group/kodot), [ransomware.live](https://www.ransomware.live/id/cnVwcC5lZHUua2hAS29kb3Q=)
+- 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - kodot | **rupp.edu.kh** (KH, Education) | Stolen: student records, personal data (PII) (PII) | via [RansomLook](https://www.ransomlook.io/group/kodot), [ransomware.live](https://www.ransomware.live/id/cnVwcC5lZHUua2hAS29kb3Q=)
+- 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - h4x0r laab | **Sanlorenzoyacht.com (Appdealer customer records + Staff)** (Italy) | Stolen: customer data, personal data (PII), employee/HR data, credentials | via [TG RansomFeedNews](https://t.me/RansomFeedNews/18754), [ransomware.live](https://www.ransomware.live/id/U2FubG9yZW56b3lhY2h0LmNvbSAoQXBwZGVhbGVyIGN1c3RvbWVyIHJlY29yZHMgKyBTdGFmZilAaDR4MHIgTEFhQg==)
+- 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - whitearmor | **Sovos** (US, Professional Services) | Stolen: personal data (PII), financial data (26.5M records) | via [RansomLook](https://www.ransomlook.io/group/whitearmor), [ransomware.live](https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg==), [TG RansomFeedNews](https://t.me/RansomFeedNews/18757)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - payload | **Springer GmbH** (DE, Manufacturing) | Stolen: customer data (70 GB) | via [RansomLook](https://www.ransomlook.io/group/payload), [ransomware.live](https://www.ransomware.live/id/U3ByaW5nZXIgR21iSEBwYXlsb2Fk), [TG RansomFeedNews](https://t.me/RansomFeedNews/18750)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - lockbit5 | **tokengroup.com** (CN, Technology) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/lockbit5), [ransomware.live](https://www.ransomware.live/id/dG9rZW5ncm91cC5jb21AbG9ja2JpdDU=), [TG RansomFeedNews](https://t.me/RansomFeedNews/18746)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - wasp | **Volvo Car Retail Solutions** (Sweden) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/wasp), [TG RansomFeedNews](https://t.me/RansomFeedNews/18729), [ransomware.live](https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA==)
+- 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - h4x0r laab | **Y.CO** (Principaut de Monaco) | Stolen: customer data, personal data (PII) (452 individuals) | via [RansomLook](https://www.ransomlook.io/group/h4x0r%20laab), [TG RansomFeedNews](https://t.me/RansomFeedNews/18755), [ransomware.live](https://www.ransomware.live/id/WS5DTyAobW9vZGJvYXJkIFBJSSArIGdhdGVkIGludmVudG9yeSBleHBvc3VyZSlAaDR4MHIgTEFhQg==)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - osiris | **Yingli Green Energy Spain, S.L.U** (ES, Energy & Utilities) | Stolen: employee/HR data (1.34TB, 30,000,000 employees) | via [ransomware.live](https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz), [RansomLook](https://www.ransomlook.io/group/osiris2026), [TG RansomFeedNews](https://t.me/RansomFeedNews/18734)
 - 2027-01-01 | CLAIMED | Exfiltration + extortion \[T1657\] - eclipse | **YTI** (USA) | Stolen: not disclosed | via [RansomLook](https://www.ransomlook.io/group/eclipse), [TG RansomFeedNews](https://t.me/RansomFeedNews/18738), [ransomware.live](https://www.ransomware.live/id/WVRJQEVjbGlwc2U=)
 
@@ -115,7 +119,7 @@ TTPs are MITRE ATT&CK Enterprise IDs inferred from headline and claim text: tria
 ## 2026-12-30
 
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Anthropic** | Stolen: not disclosed | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/), [Reuters](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5), [Security Affairs](https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html), [DataBreaches.net](https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/)
-- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
+- 2026-12-30 | **CONFIRMED** | not disclosed | **Apache Software Foundation** | Stolen: credentials, databases/backups, personal data (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) (PII) | via [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/), [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Navient** | Stolen: student records | via [DataBreaches.net](https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **Slovakia** | Stolen: not disclosed | via [The Record](https://therecord.media/slovakia-cyberattack-government-office)
 - 2026-12-30 | **CONFIRMED** | not disclosed | **SYNLAB** | Stolen: health data, government IDs, financial data | via [DataBreaches.net](https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/)
