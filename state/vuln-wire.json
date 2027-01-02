@@ -1,79 +1,6 @@
 {
 "observations": [
 {
-"src": "GitHub Advisory",
-"date": "2026-12-02",
-"title": "Django vulnerable to SQL injection in range and in lookups involving percent signs",
-"text": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe `range` and `in` lookups are subject to SQL injection in a query involving aliases or key transforms containing percent signs.\nEarlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.\nDjango would like to thank Cristian Panaro for reporting this issue. Improper Neutralization of Special Elements used in an SQL Command",
-"link": "https://github.com/advisories/GHSA-c7wh-8726-4mmj",
-"cves": [
-"CVE-2026-132092"
-],
-"nick": "",
-"product": "pip/Django",
-"fix": "upgrade Django to 5.2.20; upgrade Django to 6.0.11",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "GitHub Advisory",
-"date": "2026-12-02",
-"title": "Spring Boot request matchers may allow authorization bypass through trailing-slash path normalization",
-"text": "Request matchers created by EndpointRequest and PathRequest may not correctly handle paths with trailing slashes.\nThis may prevent security matching rules from having the intended effect and leave a path unintentionally unsecured. Improper Limitation of a Pathname to a Restricted Directory",
-"link": "https://github.com/advisories/GHSA-qrf8-rpgm-gx6r",
-"cves": [
-"CVE-2026-59414"
-],
-"nick": "",
-"product": "maven/org.springframework.boot:spring-boot-security",
-"fix": "upgrade org.springframework.boot:spring-boot-security to 4.0.10; upgrade org.springframework.boot:spring-boot-security to 4.1.3",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "Tenable",
-"date": "2026-12-02",
-"title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
-"text": "CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenable. Key takeaways BOD 26-04 replaces one flat deadline to remediate KEVs with four variables and five tiers, from three days with forensic triage to fix on system upgrade. Exposure is the one variable agencies control, and removing public exposure moves a finding to a longer window. The Dec. 7 deadline requires full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets. Tenable Security Center and Tenable One Vulnerability Management both support the directive, and Tenable One adds exposur",
-"link": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies",
-"cves": [
-"CVE-2026-114938",
-"CVE-2026-109618"
-],
-"nick": "",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": true,
-"kev": null,
-"extra_link": ""
-},
-{
-"src": "The Hacker News",
-"date": "2026-12-02",
-"title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-"text": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
-"link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-"cves": [
-"CVE-2026-124827"
-],
-"nick": "Django4Shell",
-"product": "",
-"fix": "",
-"sev": "CRITICAL",
-"zeroday": false,
-"exploited": false,
-"kev": null,
-"extra_link": ""
-},
-{
 "src": "CISA KEV",
 "date": "2026-12-03",
 "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
@@ -3564,10 +3491,6 @@
 "title": "sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters "
 },
 "CVE-2026-123903": {},
-"CVE-2026-124827": {
-"product": "djangoproject Django",
-"title": "Server-side file-write via RasterField assignment"
-},
 "CVE-2026-127507": {
 "product": "Oracle Database Server",
 "title": "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attac"

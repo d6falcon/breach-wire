@@ -2,7 +2,7 @@
 
 One line per vulnerability: **date | status | CVE | name | TTP | fix | sources**. Last 30 days.
 
-Last run **2027-01-01 22:23 UTC** - 80 exploited or zero-day, 51 critical or high
+Last run **2027-01-02 00:31 UTC** - 79 exploited or zero-day, 50 critical or high
 
 | Status | Meaning |
 |---|---|
@@ -12,7 +12,7 @@ Last run **2027-01-01 22:23 UTC** - 80 exploited or zero-day, 51 critical or hig
 
 EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MITRE ATT&CK Enterprise IDs inferred from the vulnerability type: triage hints, not attribution. Nicknames (e.g. Java4Shell) come from the sources. Fix versions are taken from the advisories; check the linked source before patching.
 
-## Exploited or zero-day (80)
+## Exploited or zero-day (79)
 
 - 2026-12-31 | **EXPLOITED** (KEV, EPSS 9%) | CVE-2026-160777 | HaloPSA, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials; CISA KEV due 2027-01-03 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777), [Vendor advisory](https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306)
 - 2026-12-31 | **EXPLOITED** (EPSS 2%) | CVE-2026-136270, CVE-2026-157840 | The GNU C Library glibc, privilege escalation | Exploitation for privilege escalation \[T1068\] | Fix: apply vendor patch; limit local logon and watch for privilege escalation | via [Tenable](https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux)
@@ -93,9 +93,8 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 8%) | CVE-2026-80325 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607), [The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 - 2026-12-04 | **EXPLOITED** (KEV, EPSS 1%) | CVE-2026-80326 | PingIDM | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-07 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326), [Vendor advisory](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)
 - 2026-12-03 | **EXPLOITED** (KEV, EPSS 5%) | CVE-2026-87887 | Acronis Backup, info disclosure | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise; CISA KEV due 2026-12-17 | via [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887), [Vendor advisory](https://security-advisory.acronis.com/advisories/SEC-12645)
-- 2026-12-02 | **EXPLOITED** (EPSS 100%) | CVE-2026-114938, CVE-2026-109618 (+1) | **Java4Shell**: Oracle Java SE, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies), [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1), [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-109618)
 
-## Critical and high, not known exploited (51)
+## Critical and high, not known exploited (50)
 
 <details><summary>Show</summary>
 
@@ -107,6 +106,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-29 | CRITICAL | GHSA-x524-jrqf-vwq6 | maven/com.aayushatharva.brotli4j:brotli4j, maven/com.aayushatharva.brotli4j:all, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade com.aayushatharva.brotli4j:brotli4j to 1.24.0; upgrade com.aayushatharva.brotli4j:all to 1.24.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-x524-jrqf-vwq6)
 - 2026-12-28 | CRITICAL | GHSA-h42g-x9f9-rgvr | maven/nu.validator:validator, npm/vnu-jar, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vnu-jar to 26.12.22 | via [GitHub Advisory](https://github.com/advisories/GHSA-h42g-x9f9-rgvr)
 - 2026-12-25 | HIGH (EPSS 0.4%) | CVE-2026-159651 | itzur Anacron | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Tenable](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor)
+- 2026-12-23 | CRITICAL (EPSS 100%) | CVE-2026-109618, CVE-2026-109619 | PHP, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-109618)
 - 2026-12-23 | CRITICAL (EPSS 100%) | CVE-2026-111497 | Palo Alto Portfolio Status | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Palo Alto](https://security.paloaltonetworks.com/CVE-2026-111497)
 - 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-145650 | npm/pnpm, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade pnpm to 12.10.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-jg5c-8mvg-5wph)
 - 2026-12-22 | CRITICAL (EPSS 1%) | CVE-2026-62261 | maven/org.openidentityplatform.openam:openam-scripting, command injection | Exploit public-facing application \[T1190\] | Fix: upgrade org.openidentityplatform.openam:openam-scripting to 16.1.2 | via [GitHub Advisory](https://github.com/advisories/GHSA-5hgj-6j53-p729)
@@ -115,6 +115,7 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-22 | CRITICAL (EPSS 0.6%) | CVE-2026-93603 | npm/vm2, RCE | Exploit public-facing application \[T1190\] | Fix: upgrade vm2 to 3.12.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-j89j-5m6r-cr2q)
 - 2026-12-22 | CRITICAL (EPSS 0.5%) | CVE-2026-93606 | npm/vm2 | Exploit public-facing application \[T1190\] | Fix: upgrade vm2 to 3.12.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-6454-5x88-m6jw)
 - 2026-12-17 | CRITICAL (EPSS 18%) | CVE-2026-143945 | npm/node, memory corruption | Exploit public-facing application \[T1190\] | Fix: upgrade node to 26.15.1 | via [GitHub Advisory](https://github.com/advisories/GHSA-x786-6gw9-p85p)
+- 2026-12-16 | CRITICAL (EPSS 86%) | CVE-2026-114938 | **Java4Shell**: Oracle Java SE, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [Cisco PSIRT](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1)
 - 2026-12-16 | CRITICAL (EPSS 78%) | CVE-2026-133968 | pip/monailabel, path traversal | Exploit public-facing application \[T1190\] | Fix: upgrade monailabel to 0.8.6 | via [GitHub Advisory](https://github.com/advisories/GHSA-qc22-rmgc-vg94)
 - 2026-12-15 | CRITICAL (EPSS 2%) | CVE-2026-127227 | maven/org.keycloak:keycloak-services, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade org.keycloak:keycloak-services to 26.8.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-rhfc-r2wr-85hh)
 - 2026-12-14 | HIGH (EPSS 92%) | CVE-2026-123158 | OpenBSD OpenSSH, auth bypass | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; restrict the management interface to trusted networks, then rotate sessions and credentials | via [Fortinet PSIRT](https://fortiguard.fortinet.com/psirt/FG-IR-26-297)
@@ -147,8 +148,5 @@ EPSS is FIRST.org's probability of exploitation in the next 30 days. TTPs are MI
 - 2026-12-04 | CRITICAL (EPSS 0.8%) | CVE-2026-68548 | go/github.com/xyproto/algernon, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/xyproto/algernon to 1.17.10 | via [GitHub Advisory](https://github.com/advisories/GHSA-vm84-8c4p-64hx)
 - 2026-12-03 | CRITICAL (EPSS 0.9%) | CVE-2026-135389 | go/github.com/pion/dtls/v2, go/github.com/pion/dtls/v3, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/pion/dtls/v3 to 3.1.14 | via [GitHub Advisory](https://github.com/advisories/GHSA-hhpj-h56m-9f2p)
 - 2026-12-03 | CRITICAL (EPSS 0.4%) | CVE-2026-65840 | go/github.com/getfider/fider | Exploit public-facing application \[T1190\] | Fix: upgrade github.com/getfider/fider to 0.36.0 | via [GitHub Advisory](https://github.com/advisories/GHSA-vxjw-gv4f-vq58)
-- 2026-12-02 | CRITICAL (EPSS 3%) | CVE-2026-124827 | **Django4Shell**: djangoproject Django, RCE | Exploit public-facing application \[T1190\] | Fix: apply vendor patch; until then remove internet exposure (allow-list or VPN) and check for compromise | via [The Hacker News](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html), [SecurityWeek](https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/)
-- 2026-12-02 | CRITICAL (EPSS 2%) | CVE-2026-132092 | pip/Django, SQL injection | Exploit public-facing application \[T1190\] | Fix: upgrade Django to 5.2.20; upgrade Django to 6.0.11 | via [GitHub Advisory](https://github.com/advisories/GHSA-c7wh-8726-4mmj)
-- 2026-12-02 | CRITICAL (EPSS 0.8%) | CVE-2026-59414 | maven/org.springframework.boot:spring-boot-security, auth bypass | Exploit public-facing application \[T1190\] | Fix: upgrade org.springframework.boot:spring-boot-security to 4.0.10; upgrade org.springframework.boot:spring-boot-security to 4.1.3 | via [GitHub Advisory](https://github.com/advisories/GHSA-qrf8-rpgm-gx6r)
 
 </details>
